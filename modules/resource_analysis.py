@@ -1,4 +1,9 @@
+import os
 import pandas as pd
+from modules import database
+
+PROCESSED = "data/processed/resource_data_combined.csv"  # real, cleaned data
+SAMPLE = "data/sample/demo_data_simulated.csv"          # labelled demo data
 
 REQUIRED_COLUMNS = {
     "date", "location", "resource_type", "category",
@@ -6,8 +11,12 @@ REQUIRED_COLUMNS = {
 }
 
 
-def load_data(path="data/processed/resource_data.csv",
-              loc_path="data/processed/locations.csv"):
+def load_data(path=None, loc_path="data/processed/locations.csv"):
+    """Use real processed data when it exists, otherwise the labelled demo data."""
+    if path is None:
+        if database.db_has_data():
+            return database.get_latest_snapshot()
+        path = PROCESSED if os.path.exists(PROCESSED) else SAMPLE
     df = pd.read_csv(path)
     missing = REQUIRED_COLUMNS - set(df.columns)
     if missing:

@@ -1,0 +1,11 @@
+date,location,resource_type,category,unit,available_quantity,required_quantity,source
+2026-10-01,Dakshina Kannada,water,reservoir,ML,190.5,104.6,SAMPLE
+2026-10-01,Dakshina Kannada,food,rice,tonnes,1733.0,427.7,SAMPLE
+2026-10-01,Udupi,water,reservoir,ML,137.1,86.3,SAMPLE
+2026-10-01,Udupi,food,rice,tonnes,283.7,378.1,SAMPLE
+2026-10-01,Mysuru,water,reservoir,ML,99.0,86.7,SAMPLE
+2026-10-01,Mysuru,food,rice,tonnes,1585.1,450.5,SAMPLE
+2026-10-01,Kodagu,water,reservoir,ML,130.9,65.5,SAMPLE
+2026-10-01,Kodagu,food,rice,tonnes,2067.3,199.9,SAMPLE
+2026-10-01,Hassan,water,reservoir,ML,81.7,83.4,SAMPLE
+2026-10-01,Hassan,food,rice,tonnes,109.5,287.4,SAMPLE

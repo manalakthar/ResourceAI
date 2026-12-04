@@ -39,3 +39,6 @@ td{padding:11px 12px;border-bottom:1px solid #eef2f1}
 @keyframes dash{to{stroke-dashoffset:-18}}
 @media (prefers-reduced-motion:reduce){.flow-line{animation:none}}
 @media (max-width:900px){body{flex-direction:column}.side{width:100%;height:auto;position:static;flex-direction:row;align-items:center;flex-wrap:wrap}.side-note{display:none}.grid{grid-template-columns:1fr}main{padding:20px 16px}}
+.chart-box.short{height:300px}
+.panel.warn[hidden],#content[hidden]{display:none}
+#msg{background:#fcf0da;color:#8a5a0a;border-color:#f0d9a8}

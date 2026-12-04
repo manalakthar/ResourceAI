@@ -2,6 +2,7 @@ import json
 from flask import Flask, render_template, request, jsonify
 from modules.resource_analysis import load_data, calculate_balance
 from modules.redistribution import recommend_transfers
+from modules.prediction import train_for_resource
 
 app = Flask(__name__)
 
@@ -34,6 +35,22 @@ def api_dashboard():
         "sources": sorted(df["source"].unique().tolist()),
         "date": str(df["date"].max()) if len(df) else None,
     })
+
+
+@app.route("/prediction")
+def prediction():
+    return render_template("prediction.html")
+
+
+@app.route("/api/prediction")
+def api_prediction():
+    rtype = request.args.get("type", "water")
+    if rtype not in ("food", "water"):
+        rtype = "water"
+    try:
+        return jsonify(train_for_resource(rtype))
+    except Exception as e:  # show a readable message on the page instead of crashing
+        return jsonify({"error": str(e)}), 400
 
 
 @app.route("/resource-data")
