@@ -19,6 +19,8 @@ async function load(type) {
     `Predicting shortage ${d.horizon} · best model: ${d.best}` +
     (demo ? ' · trained on SIMULATED data: shows the pipeline works, not real accuracy' : '');
 
+  const riskBox = document.getElementById('risk').parentElement;
+  riskBox.style.height = Math.max(300, d.predictions.length * 28) + 'px';
   if (riskChart) riskChart.destroy();
   riskChart = new Chart(document.getElementById('risk'), {
     type: 'bar',
@@ -26,7 +28,8 @@ async function load(type) {
       datasets: [{data: d.predictions.map(p => Math.round(p.probability * 100)),
         backgroundColor: d.predictions.map(p => colorFor(p.probability)), borderRadius: 4}]},
     options: {indexAxis: 'y', maintainAspectRatio: false, plugins: {legend: {display: false}},
-      scales: {x: {min: 0, max: 100, title: {display: true, text: 'Probability (%)'}}}}
+      scales: {x: {min: 0, max: 100, title: {display: true, text: 'Probability (%)'}},
+        y: {ticks: {autoSkip: false}}}}
   });
   if (impChart) impChart.destroy();
   impChart = new Chart(document.getElementById('imp'), {

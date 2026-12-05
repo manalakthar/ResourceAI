@@ -11,12 +11,42 @@ MONTHS = pd.date_range("2022-01-01", "2026-10-01", freq="MS")
 RAIN_SHAPE = [2, 3, 8, 30, 90, 520, 780, 520, 260, 150, 50, 8]  # mm by month, monsoon peak Jun-Sep
 YEAR_FACTOR = {2022: 1.0, 2023: 0.65, 2024: 1.05, 2025: 0.9, 2026: 0.8}  # 2023 = weak monsoon
 # name: (rain scale, water demand ML/month, reservoir cap ML, rice demand tonnes/month, rice supply factor)
+# The first five stay in this order so the fixed seed reproduces their history.
 D = {
     "Dakshina Kannada": (1.00, 100, 260, 420, 1.00),
     "Udupi":            (1.10, 85, 215, 380, 0.93),
     "Mysuru":           (0.15, 95, 200, 450, 1.00),
     "Kodagu":           (1.00, 70, 250, 200, 1.12),
     "Hassan":           (0.25, 80, 170, 300, 0.92),
+    # coastal
+    "Uttara Kannada":   (1.05, 90, 245, 280, 1.04),
+    # hills
+    "Chikkamagaluru":   (0.95, 72, 235, 230, 1.08),
+    "Shivamogga":       (0.88, 86, 225, 310, 1.02),
+    # south interior
+    "Mandya":           (0.20, 105, 175, 500, 1.12),
+    "Chamarajanagara":  (0.16, 74, 125, 230, 0.84),
+    "Tumakuru":         (0.18, 100, 145, 300, 0.86),
+    "Bengaluru Urban":  (0.22, 210, 125, 160, 0.50),
+    "Bengaluru Rural":  (0.20, 95, 135, 240, 0.82),
+    "Ramanagara":       (0.18, 72, 125, 200, 0.88),
+    "Kolar":            (0.12, 85, 100, 160, 0.70),
+    "Chikkaballapura":  (0.14, 74, 108, 155, 0.76),
+    # north dry
+    "Ballari":          (0.12, 105, 125, 270, 0.78),
+    "Koppal":           (0.10, 70, 100, 200, 0.72),
+    "Raichur":          (0.11, 92, 155, 290, 0.95),
+    "Yadgir":           (0.09, 68, 90, 185, 0.68),
+    "Kalaburagi":       (0.12, 115, 120, 250, 0.74),
+    "Bidar":            (0.15, 78, 115, 200, 0.78),
+    "Vijayapura":       (0.08, 95, 105, 210, 0.66),
+    "Bagalkote":        (0.10, 82, 150, 255, 0.88),
+    "Gadag":            (0.09, 62, 92, 165, 0.70),
+    "Dharwad":          (0.32, 88, 150, 235, 0.90),
+    "Belagavi":         (0.42, 115, 185, 350, 0.96),
+    "Haveri":           (0.28, 76, 145, 265, 0.93),
+    "Davanagere":       (0.22, 94, 160, 330, 1.00),
+    "Chitradurga":      (0.13, 74, 115, 195, 0.76),
 }
 rows = []
 for loc, (scale, w_dem, cap, r_dem, r_sup) in D.items():

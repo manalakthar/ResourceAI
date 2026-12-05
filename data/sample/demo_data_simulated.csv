@@ -9,3 +9,53 @@ date,location,resource_type,category,unit,available_quantity,required_quantity,s
 2026-10-01,Kodagu,food,rice,tonnes,2067.3,199.9,SAMPLE
 2026-10-01,Hassan,water,reservoir,ML,81.7,83.4,SAMPLE
 2026-10-01,Hassan,food,rice,tonnes,109.5,287.4,SAMPLE
+2026-10-01,Uttara Kannada,water,reservoir,ML,156.4,93.5,SAMPLE
+2026-10-01,Uttara Kannada,food,rice,tonnes,1621.5,279.7,SAMPLE
+2026-10-01,Chikkamagaluru,water,reservoir,ML,145.3,76.5,SAMPLE
+2026-10-01,Chikkamagaluru,food,rice,tonnes,1585.3,218.3,SAMPLE
+2026-10-01,Shivamogga,water,reservoir,ML,95.4,88.2,SAMPLE
+2026-10-01,Shivamogga,food,rice,tonnes,1429.6,313.1,SAMPLE
+2026-10-01,Mandya,water,reservoir,ML,103.9,108.3,SAMPLE
+2026-10-01,Mandya,food,rice,tonnes,4510.7,515.8,SAMPLE
+2026-10-01,Chamarajanagara,water,reservoir,ML,72.8,72.8,SAMPLE
+2026-10-01,Chamarajanagara,food,rice,tonnes,82.3,236.8,SAMPLE
+2026-10-01,Tumakuru,water,reservoir,ML,77.6,107.1,SAMPLE
+2026-10-01,Tumakuru,food,rice,tonnes,123.1,295.6,SAMPLE
+2026-10-01,Bengaluru Urban,water,reservoir,ML,62.1,204.9,SAMPLE
+2026-10-01,Bengaluru Urban,food,rice,tonnes,0.0,166.6,SAMPLE
+2026-10-01,Bengaluru Rural,water,reservoir,ML,86.6,95.8,SAMPLE
+2026-10-01,Bengaluru Rural,food,rice,tonnes,118.6,239.7,SAMPLE
+2026-10-01,Ramanagara,water,reservoir,ML,71.3,70.6,SAMPLE
+2026-10-01,Ramanagara,food,rice,tonnes,124.9,196.0,SAMPLE
+2026-10-01,Kolar,water,reservoir,ML,47.7,88.5,SAMPLE
+2026-10-01,Kolar,food,rice,tonnes,34.8,170.7,SAMPLE
+2026-10-01,Chikkaballapura,water,reservoir,ML,44.9,70.4,SAMPLE
+2026-10-01,Chikkaballapura,food,rice,tonnes,53.0,155.8,SAMPLE
+2026-10-01,Ballari,water,reservoir,ML,57.0,103.8,SAMPLE
+2026-10-01,Ballari,food,rice,tonnes,78.8,276.3,SAMPLE
+2026-10-01,Koppal,water,reservoir,ML,63.2,68.7,SAMPLE
+2026-10-01,Koppal,food,rice,tonnes,45.9,199.2,SAMPLE
+2026-10-01,Raichur,water,reservoir,ML,86.9,87.8,SAMPLE
+2026-10-01,Raichur,food,rice,tonnes,424.5,288.0,SAMPLE
+2026-10-01,Yadgir,water,reservoir,ML,59.9,70.2,SAMPLE
+2026-10-01,Yadgir,food,rice,tonnes,23.5,182.9,SAMPLE
+2026-10-01,Kalaburagi,water,reservoir,ML,55.5,117.5,SAMPLE
+2026-10-01,Kalaburagi,food,rice,tonnes,38.6,243.0,SAMPLE
+2026-10-01,Bidar,water,reservoir,ML,68.3,80.0,SAMPLE
+2026-10-01,Bidar,food,rice,tonnes,92.0,196.7,SAMPLE
+2026-10-01,Vijayapura,water,reservoir,ML,67.8,88.6,SAMPLE
+2026-10-01,Vijayapura,food,rice,tonnes,33.6,203.1,SAMPLE
+2026-10-01,Bagalkote,water,reservoir,ML,80.4,82.8,SAMPLE
+2026-10-01,Bagalkote,food,rice,tonnes,117.8,254.6,SAMPLE
+2026-10-01,Gadag,water,reservoir,ML,42.3,61.1,SAMPLE
+2026-10-01,Gadag,food,rice,tonnes,39.6,160.3,SAMPLE
+2026-10-01,Dharwad,water,reservoir,ML,79.3,89.8,SAMPLE
+2026-10-01,Dharwad,food,rice,tonnes,113.8,223.2,SAMPLE
+2026-10-01,Belagavi,water,reservoir,ML,69.7,114.5,SAMPLE
+2026-10-01,Belagavi,food,rice,tonnes,904.9,340.1,SAMPLE
+2026-10-01,Haveri,water,reservoir,ML,89.4,78.4,SAMPLE
+2026-10-01,Haveri,food,rice,tonnes,128.8,256.0,SAMPLE
+2026-10-01,Davanagere,water,reservoir,ML,93.6,95.6,SAMPLE
+2026-10-01,Davanagere,food,rice,tonnes,1090.8,311.8,SAMPLE
+2026-10-01,Chitradurga,water,reservoir,ML,71.7,73.8,SAMPLE
+2026-10-01,Chitradurga,food,rice,tonnes,47.8,187.0,SAMPLE
