@@ -49,12 +49,21 @@ def train_for_resource(resource_type):
     hist = database.get_history()
     hist = hist[hist["resource_type"] == resource_type]
     feats = build_features(hist)
-    cols = FEATURES + [c for c in EXTRA[resource_type] if feats[c].notna().any()]
+    latest_all = feats[feats["date"] == feats["date"].max()]
+    labeled = feats[feats["label"].notna()]
+    cols = FEATURES + [
+        c for c in EXTRA[resource_type]
+        if labeled[c].notna().any() and latest_all[c].notna().any()
+    ]
     data = feats.dropna(subset=cols + ["label"])  # missing values are dropped, not zero-filled
     dates = sorted(data["date"].unique())
+    if len(dates) < 4:
+        raise ValueError("Not enough historical months with complete features to train.")
     test_cut = dates[int(len(dates) * 0.75)]
     train_all, test = data[data["date"] < test_cut], data[data["date"] >= test_cut]  # chronological split
     tdates = sorted(train_all["date"].unique())
+    if len(tdates) < 2:
+        raise ValueError("Not enough training months to split train and validation sets.")
     val_cut = tdates[int(len(tdates) * 0.85)]
     fit, val = train_all[train_all["date"] < val_cut], train_all[train_all["date"] >= val_cut]
     if min(fit["label"].nunique(), train_all["label"].nunique(), test["label"].nunique()) < 2 or val.empty:

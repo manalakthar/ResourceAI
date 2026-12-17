@@ -12,6 +12,7 @@ let shapes = null;
 let fitted = false;
 let showRoutes = true;
 let renderToken = 0;
+let loadToken = 0;
 let current = null;
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -106,11 +107,10 @@ function ensureGeo() {
 function drawRoute(t, route) {
   const road = route && route.coords;
   const latlngs = road ? route.coords : [[t.from_lat, t.from_lng], [t.to_lat, t.to_lng]];
-  const tip = road
-    ? `${esc(t.from)} (${esc(t.label)}) to closest district ${esc(t.to)} (${esc(t.closestLabel)}), ${route.km} km by road`
-    : `${esc(t.from)} (${esc(t.label)}) to closest district ${esc(t.to)} (${esc(t.closestLabel)}), ${t.distance_km} km`;
+  const km = road ? `${route.km} km by road` : `${t.distance_km} km`;
+  const tip = `${esc(t.from)} → ${esc(t.to)}: ${t.quantity} ${esc(t.unit)} (${km})`;
   L.polyline(latlngs, {
-    color: t.color || '#1f7a8c', weight: 3, opacity: .9, className: 'flow-line'
+    color: t.color || '#1f7a8c', weight: 2 + Math.min(t.quantity / 15, 6), opacity: .9, className: 'flow-line'
   }).bindTooltip(tip, {sticky: true}).addTo(routeLayer);
 }
 
@@ -174,27 +174,28 @@ function loadRoutes(transfers, token) {
 }
 
 async function load(type) {
-  const [dashRes, predRes] = await Promise.all([
-    fetch('/api/dashboard?type=' + type, {cache: 'no-store'}),
-    fetch('/api/prediction?type=' + type, {cache: 'no-store'})
-  ]);
-  const d = await dashRes.json();
-  const pred = await predRes.json();
-  if (!predRes.ok) {
-    document.getElementById('meta').textContent = pred.error || 'Prediction failed';
-    return;
-  }
-  const byLoc = {};
-  pred.predictions.forEach(row => { byLoc[row.location] = row; });
-  d.locations.forEach(loc => {
-    const row = byLoc[loc.location];
-    if (!row) return;
-    loc.probability = row.probability;
-    loc.band = shortageBand(row.probability);
-  });
-  d.transfers = closestSupplyRoutes(d.locations);
-  d.unmet = [];
+  const myLoad = ++loadToken;
+  document.getElementById('meta').textContent = `Loading ${type} data...`;
+  const dashPromise = fetch('/api/dashboard?type=' + type, {cache: 'no-store'}).then(r => r.json());
+  const predPromise = fetch('/api/prediction?type=' + type, {cache: 'no-store'}).then(async r => ({ok: r.ok, body: await r.json()}));
+
+  const d = await dashPromise;
+  if (myLoad !== loadToken) return;
   render(d);
+
+  const pred = await predPromise;
+  if (myLoad !== loadToken) return;
+  if (pred.ok && pred.body && Array.isArray(pred.body.predictions)) {
+    const byLoc = {};
+    pred.body.predictions.forEach(row => { byLoc[row.location] = row; });
+    d.locations.forEach(loc => {
+      const row = byLoc[loc.location];
+      if (!row) return;
+      loc.probability = row.probability;
+      loc.band = shortageBand(row.probability);
+    });
+    render(d);
+  }
 }
 
 function render(d) {
@@ -208,9 +209,10 @@ function render(d) {
   document.getElementById('meta').textContent =
     `${d.type === 'water' ? 'Water' : 'Food'} · prediction for next month, from ${d.date} · source: ${d.sources.join(', ')}` +
     (d.sources.includes('SAMPLE') ? ' (demo data, not real observations)' : '');
+  const moved = d.transfers.reduce((a, t) => a + t.quantity, 0);
   document.getElementById('cards').innerHTML = [
     ['Shortage likely', likely, 'red'], ['Possible shortage', possible, 'medium'],
-    ['No shortage expected', clear, 'green'], ['Routes', d.transfers.length, '']
+    ['No shortage expected', clear, 'green'], ['Suggested to move', `${moved} ${unit}`, '']
   ].map(c => `<div class="card ${c[2]}"><span>${c[0]}</span><b>${esc(c[1])}</b></div>`).join('');
 
   ensureGeo().then(() => {
@@ -232,16 +234,17 @@ function render(d) {
 
   const tbl = document.getElementById('tbl');
   tbl.innerHTML = d.transfers.length
-    ? '<tr><th>District</th><th>Prediction for next month</th><th>Closest district</th><th>Its prediction</th><th>Distance</th><th>Road distance</th></tr>' +
+    ? '<tr><th>From</th><th>To</th><th>Category</th><th>Quantity</th><th>Distance</th><th>Road distance</th></tr>' +
       d.transfers.map(t => {
         const key = routeKey(t);
         const cached = routeCache.get(key);
         const road = cached ? (cached.km != null ? cached.km + ' km' : '—') : '…';
-        return `<tr><td>${esc(t.from)}</td><td>${esc(t.label)}</td><td>${esc(t.to)}</td><td>${esc(t.closestLabel)}</td>` +
-          `<td>${t.distance_km} km</td><td class="road-km" data-key="${esc(key)}">${road}</td></tr>`;
+        return `<tr><td>${esc(t.from)}</td><td>${esc(t.to)}</td><td>${esc(t.category)}</td>` +
+          `<td>${t.quantity} ${esc(t.unit)}</td><td>${t.distance_km} km</td><td class="road-km" data-key="${esc(key)}">${road}</td></tr>`;
       }).join('')
-    : '<tr><td>No routes: no district is predicted to have a shortage.</td></tr>';
-  document.getElementById('unmet').textContent = '';
+    : '<tr><td>No transfers needed: there is no surplus or no deficit.</td></tr>';
+  document.getElementById('unmet').textContent = d.unmet && d.unmet.length
+    ? 'Still unmet after transfers: ' + d.unmet.map(u => `${u.location} (${u.quantity} ${u.unit})`).join(', ') : '';
 
   if (d.transfers.length) loadRoutes(d.transfers, token);
 }

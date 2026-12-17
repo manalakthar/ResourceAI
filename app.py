@@ -1,5 +1,7 @@
 import json
+import pandas as pd
 from flask import Flask, render_template, request, jsonify
+from modules import database
 from modules.resource_analysis import load_data, calculate_balance
 from modules.redistribution import recommend_transfers
 from modules.prediction import train_for_resource
@@ -101,6 +103,27 @@ def admin_undo():
     state = data_upload.page_state()
     state["errors"] = outcome["errors"]
     state["success"] = outcome["message"]
+    return render_template("admin.html", **state)
+
+
+@app.route("/admin/bulk-upload", methods=["POST"])
+def admin_bulk_upload():
+    file = request.files.get("file")
+    mode = request.form.get("mode", "replace")
+    state = data_upload.page_state()
+    if not file or not file.filename:
+        state["errors"] = ["Choose a .csv file."]
+        return render_template("admin.html", **state)
+    if not file.filename.lower().endswith(".csv"):
+        state["errors"] = ["File must end with .csv."]
+        return render_template("admin.html", **state)
+    try:
+        df = pd.read_csv(file)
+        count = database.import_dataframe(df, mode=mode)
+        state = data_upload.page_state()
+        state["success"] = f"Imported {count} rows into {database.backend_label()} ({mode})."
+    except Exception as exc:
+        state["errors"] = [str(exc)]
     return render_template("admin.html", **state)
 
 

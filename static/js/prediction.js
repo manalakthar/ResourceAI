@@ -1,10 +1,13 @@
-let riskChart = null, impChart = null;
+let riskChart = null, impChart = null, loadToken = 0;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct = v => Math.round(Number(v) * 100) + '%';
 
 async function load(type) {
+  const myLoad = ++loadToken;
+  document.getElementById('meta').textContent = `Training ${type} models...`;
   const res = await fetch('/api/prediction?type=' + type, {cache: 'no-store'});
   const d = await res.json();
+  if (myLoad !== loadToken) return;
   const msg = document.getElementById('msg'), content = document.getElementById('content');
   if (!res.ok) {
     msg.hidden = false; content.hidden = true;

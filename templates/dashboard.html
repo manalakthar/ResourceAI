@@ -32,8 +32,8 @@
 </section>
 
 <section class="panel">
-  <h2>Closest district</h2>
-  <p class="muted small">Each red or orange district is linked to the district closest to it. The line follows the road when that route is available.</p>
+  <h2>Suggested transfers</h2>
+  <p class="muted small">Calculated with Minimum-Cost Flow. The line follows the road when that route is available.</p>
   <div class="scroll"><table id="tbl"></table></div>
   <p class="small warn" id="unmet"></p>
 </section>
@@ -42,5 +42,5 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script src="{{ url_for('static', filename='js/shortage.js', v=1) }}"></script>
-<script src="{{ url_for('static', filename='js/dashboard.js', v=3) }}"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js', v=5) }}"></script>
 {% endblock %}
