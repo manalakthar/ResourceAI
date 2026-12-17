@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block title %}Add a month - ResourceAI{% endblock %}
+{% block content %}
+<header class="top">
+  <div>
+    <h1>Add a month</h1>
+    <p class="muted">Check a file, then confirm it. Public pages stay read-only.</p>
+  </div>
+</header>
+
+<section class="panel">
+  <h2>Status</h2>
+  <p>Latest month: <b>{{ latest }}</b></p>
+  <p>Total rows: <b>{{ total_rows }}</b></p>
+  <p>Districts: <b>{{ districts }}</b></p>
+</section>
+
+{% if success %}
+<section class="panel msg-ok"><p>{{ success }}</p></section>
+{% endif %}
+
+{% if errors %}
+<section class="panel">
+  <h2>Problems</h2>
+  <ul class="problems">
+    {% for error in errors %}<li>{{ error }}</li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if preview %}
+<section class="panel">
+  <h2>Preview</h2>
+  <p>{{ preview.filename }}: month {{ preview.month }}, {{ preview.rows }} rows.</p>
+  <div class="scroll">
+    <table>
+      <tr>{% for col in preview.columns %}<th>{{ col }}</th>{% endfor %}</tr>
+      {% for row in preview.table %}
+      <tr>{% for col in preview.columns %}<td>{{ row[col] }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </table>
+  </div>
+  <div class="admin-actions">
+    <form method="post" action="{{ url_for('admin_confirm') }}">
+      <button type="submit">Confirm and add</button>
+    </form>
+    <form method="post" action="{{ url_for('admin_cancel') }}">
+      <button type="submit" class="secondary">Cancel</button>
+    </form>
+  </div>
+</section>
+{% else %}
+<section class="panel">
+  <h2>Upload</h2>
+  <form method="post" action="{{ url_for('admin_check') }}" enctype="multipart/form-data" class="admin-actions">
+    <input type="file" name="file" accept=".csv" required>
+    <button type="submit">Check file</button>
+  </form>
+</section>
+{% endif %}
+
+<section class="panel">
+  <h2>Undo last upload</h2>
+  <p class="muted">Removes the most recent upload that is still applied. The original data is left as it is.</p>
+  <form method="post" action="{{ url_for('admin_undo') }}" class="admin-actions">
+    <button type="submit">Undo last upload</button>
+  </form>
+</section>
+
+<section class="panel">
+  <h2>Upload history</h2>
+  <div class="scroll">
+    <table>
+      <tr><th>Filename</th><th>Month</th><th>Rows</th><th>Time</th><th>Status</th></tr>
+      {% for item in history %}
+      <tr>
+        <td>{{ item.filename }}</td>
+        <td>{{ item.month }}</td>
+        <td>{{ item.rows }}</td>
+        <td>{{ item.uploaded_at }}</td>
+        <td>{{ item.status }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="5">No uploads yet.</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+</section>
+{% endblock %}

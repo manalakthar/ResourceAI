@@ -43,3 +43,9 @@ td{padding:11px 12px;border-bottom:1px solid #eef2f1}
 .chart-box.short{height:300px}
 .panel.warn[hidden],#content[hidden]{display:none}
 #msg{background:#fcf0da;color:#8a5a0a;border-color:#f0d9a8}
+.admin-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.admin-actions button{font:inherit;font-weight:600;background:var(--deep);color:#fff;border:0;border-radius:8px;padding:8px 16px;cursor:pointer}
+.admin-actions button.secondary{background:#dfe8e7;color:var(--deep)}
+.problems{margin:0;padding-left:1.2rem}
+.problems li{margin:6px 0}
+.msg-ok{background:#e6f3ee;color:#23684f;border-color:#b7dfd0}

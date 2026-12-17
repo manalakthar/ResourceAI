@@ -16,6 +16,8 @@ CREATE TABLE predictions (
 CREATE TABLE allocations (
   allocation_id INTEGER PRIMARY KEY AUTOINCREMENT, source_location TEXT, destination_location TEXT,
   resource_type TEXT, category TEXT, quantity REAL, estimated_cost REAL, status TEXT DEFAULT 'proposed');
+CREATE TABLE upload_log (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, filename TEXT, month TEXT, rows INTEGER, uploaded_at TEXT, status TEXT);
 """
 EXTRA_COLS = ["rainfall_mm", "reservoir_pct", "groundwater_level_m", "production_t"]
 REQUIRED = {"date", "location", "resource_type", "category", "unit",
@@ -24,6 +26,33 @@ REQUIRED = {"date", "location", "resource_type", "category", "unit",
 
 def connect():
     return sqlite3.connect(DB_PATH)
+
+
+def ensure_upload_log():
+    """Create upload_log on an existing database that was built before this table existed."""
+    con = connect()
+    try:
+        con.execute(
+            "CREATE TABLE IF NOT EXISTS upload_log ("
+            "id INTEGER PRIMARY KEY AUTOINCREMENT, filename TEXT, month TEXT, "
+            "rows INTEGER, uploaded_at TEXT, status TEXT)")
+        con.commit()
+    finally:
+        con.close()
+
+
+def add_month_rows(con, rows):
+    """Insert one month of resource_data rows on the caller's connection (one transaction)."""
+    con.executemany(
+        "INSERT INTO resource_data (location_id, resource_type, category, unit, date, available_quantity, "
+        "required_quantity, rainfall_mm, reservoir_pct, groundwater_level_m, production_t, source) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+        rows)
+
+
+def delete_month_rows(con, date):
+    """Delete resource_data rows for one date (YYYY-MM-DD). Returns how many were deleted."""
+    return con.execute("DELETE FROM resource_data WHERE date = ?", (date,)).rowcount
 
 
 def build_db(history_csv, locations_csv="data/processed/locations.csv"):
@@ -41,7 +70,7 @@ def build_db(history_csv, locations_csv="data/processed/locations.csv"):
         raise ValueError(f"Add these to locations.csv first: {sorted(unknown)}")
     hist = hist.merge(locs[["location_id", "location"]], on="location")
     with connect() as con:
-        con.executescript("DROP TABLE IF EXISTS allocations; DROP TABLE IF EXISTS predictions; "
+        con.executescript("DROP TABLE IF EXISTS upload_log; DROP TABLE IF EXISTS allocations; DROP TABLE IF EXISTS predictions; "
                           "DROP TABLE IF EXISTS resource_data; DROP TABLE IF EXISTS locations;" + SCHEMA)
         locs.to_sql("locations", con, if_exists="append", index=False)
         hist[["location_id", "resource_type", "category", "unit", "date", "available_quantity", "required_quantity"] + EXTRA_COLS + ["source"]].to_sql("resource_data", con, if_exists="append", index=False)

@@ -3,6 +3,7 @@ from flask import Flask, render_template, request, jsonify
 from modules.resource_analysis import load_data, calculate_balance
 from modules.redistribution import recommend_transfers
 from modules.prediction import train_for_resource
+from modules import data_upload
 
 app = Flask(__name__)
 
@@ -61,6 +62,44 @@ def resource_data():
         df = df[df["resource_type"] == rtype]
     rows = json.loads(df.drop(columns=["lat", "lng"]).to_json(orient="records"))
     return render_template("resource_data.html", rows=rows, selected=rtype)
+
+
+@app.route("/admin")
+def admin():
+    return render_template("admin.html", **data_upload.page_state())
+
+
+@app.route("/admin/check", methods=["POST"])
+def admin_check():
+    state = data_upload.page_state()
+    outcome = data_upload.check_upload(request.files.get("file"))
+    state["errors"] = outcome["errors"]
+    state["preview"] = outcome["preview"]
+    return render_template("admin.html", **state)
+
+
+@app.route("/admin/confirm", methods=["POST"])
+def admin_confirm():
+    outcome = data_upload.confirm_pending()
+    state = data_upload.page_state()
+    state["errors"] = outcome["errors"]
+    state["success"] = outcome["message"]
+    return render_template("admin.html", **state)
+
+
+@app.route("/admin/cancel", methods=["POST"])
+def admin_cancel():
+    data_upload.cancel_pending()
+    return render_template("admin.html", **data_upload.page_state())
+
+
+@app.route("/admin/undo", methods=["POST"])
+def admin_undo():
+    outcome = data_upload.undo_last()
+    state = data_upload.page_state()
+    state["errors"] = outcome["errors"]
+    state["success"] = outcome["message"]
+    return render_template("admin.html", **state)
 
 
 if __name__ == "__main__":
