@@ -86,7 +86,7 @@ def train_for_resource(resource_type):
     proba = models[best].predict_proba(latest[cols])[:, 1]
     preds = [{"location": r.location, "category": r.category, "unit": r.unit,
               "data_date": str(r.date.date()), "available": float(r.available_quantity),
-              "required": float(r.required_quantity), "probability": round(float(p), 3),
+              "required": float(r.required_quantity), "probability": float(p),
               "predicted_shortage": bool(p >= 0.5)}
              for r, p in zip(latest.itertuples(), proba)]
     database.save_predictions(resource_type, preds, best, HORIZON)

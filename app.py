@@ -49,7 +49,9 @@ def api_prediction():
     if rtype not in ("food", "water"):
         rtype = "water"
     try:
-        return jsonify(train_for_resource(rtype))
+        resp = jsonify(train_for_resource(rtype))
+        resp.headers["Cache-Control"] = "no-store"
+        return resp
     except Exception as e:  # show a readable message on the page instead of crashing
         return jsonify({"error": str(e)}), 400
 

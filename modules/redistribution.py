@@ -13,7 +13,8 @@ def haversine_km(lat1, lng1, lat2, lng2):
 def _solve_group(rows, resource_type, category):
     """Minimum-Cost Flow for one resource category. Cost = straight-line km."""
     sup = [r for r in rows if r["balance"] > 0]
-    dem = [r for r in rows if r["balance"] < 0]
+    # Ignore a shortage smaller than 1% of what that district requires.
+    dem = [r for r in rows if r["balance"] < 0 and -r["balance"] >= 0.01 * (r["required_quantity"] or 0)]
     if not sup or not dem:
         return [], []
     total_s = sum(int(round(r["balance"])) for r in sup)

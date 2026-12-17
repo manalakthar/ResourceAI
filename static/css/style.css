@@ -35,6 +35,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
 th{text-align:left;color:var(--muted);font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line)}
 td{padding:11px 12px;border-bottom:1px solid #eef2f1}
 .badge{padding:3px 10px;border-radius:20px;font-size:.78rem;font-weight:600;background:#e6f3ee;color:#23684f}
+.badge.low{background:#e6f3ee;color:#23684f}
 .badge.high{background:#fbe5e4;color:#a83a36}.badge.medium{background:#fcf0da;color:#8a5a0a}
 .flow-line{stroke-dasharray:9 9;animation:dash 1.2s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-18}}
