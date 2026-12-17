@@ -1,0 +1,3970 @@
+year,district,crop,crop_type,area_ha,production_t,yield_t_per_ha
+2000,Bagalkote,rice,cereal,73071,326106,4.46
+2001,Bagalkote,rice,cereal,74348,326586,4.39
+2002,Bagalkote,rice,cereal,75517,362543,4.8
+2003,Bagalkote,rice,cereal,75985,340945,4.49
+2004,Bagalkote,rice,cereal,75590,351763,4.65
+2005,Bagalkote,rice,cereal,77738,390803,5.03
+2006,Bagalkote,rice,cereal,79026,409467,5.18
+2007,Bagalkote,rice,cereal,77769,381076,4.9
+2008,Bagalkote,rice,cereal,77967,358029,4.59
+2009,Bagalkote,rice,cereal,79430,409005,5.15
+2010,Bagalkote,rice,cereal,77262,393543,5.09
+2011,Bagalkote,rice,cereal,78443,408977,5.21
+2012,Bagalkote,rice,cereal,77720,387260,4.98
+2013,Bagalkote,rice,cereal,79376,438258,5.52
+2014,Bagalkote,rice,cereal,78979,392887,4.97
+2015,Bagalkote,rice,cereal,77351,392764,5.08
+2016,Bagalkote,rice,cereal,76854,404814,5.27
+2017,Bagalkote,rice,cereal,80391,463903,5.77
+2018,Bagalkote,rice,cereal,82867,516584,6.23
+2019,Bagalkote,rice,cereal,83886,472902,5.64
+2020,Bagalkote,rice,cereal,81880,456756,5.58
+2021,Bagalkote,rice,cereal,82596,480618,5.82
+2022,Bagalkote,rice,cereal,81843,480890,5.88
+2023,Bagalkote,rice,cereal,80488,422517,5.25
+2024,Bagalkote,rice,cereal,86119,550356,6.39
+2025,Bagalkote,rice,cereal,81946,454603,5.55
+2026,Bagalkote,rice,cereal,83000,487584,5.87
+2000,Bagalkote,jowar,cereal,189040,193018,1.02
+2001,Bagalkote,jowar,cereal,196480,216623,1.1
+2002,Bagalkote,jowar,cereal,203184,219068,1.08
+2003,Bagalkote,jowar,cereal,205134,249918,1.22
+2004,Bagalkote,jowar,cereal,201226,220232,1.09
+2005,Bagalkote,jowar,cereal,214569,284348,1.33
+2006,Bagalkote,jowar,cereal,222081,296425,1.33
+2007,Bagalkote,jowar,cereal,212330,283071,1.33
+2008,Bagalkote,jowar,cereal,212442,305063,1.44
+2009,Bagalkote,jowar,cereal,221145,306744,1.39
+2010,Bagalkote,jowar,cereal,205210,242766,1.18
+2011,Bagalkote,jowar,cereal,211996,261338,1.23
+2012,Bagalkote,jowar,cereal,205862,245551,1.19
+2013,Bagalkote,jowar,cereal,215871,309115,1.43
+2014,Bagalkote,jowar,cereal,211953,282029,1.33
+2015,Bagalkote,jowar,cereal,199678,218118,1.09
+2016,Bagalkote,jowar,cereal,195082,215660,1.11
+2017,Bagalkote,jowar,cereal,217847,303346,1.39
+2018,Bagalkote,jowar,cereal,233424,387762,1.66
+2019,Bagalkote,jowar,cereal,239106,398661,1.67
+2020,Bagalkote,jowar,cereal,224271,343915,1.53
+2021,Bagalkote,jowar,cereal,227902,354333,1.55
+2022,Bagalkote,jowar,cereal,221564,305591,1.38
+2023,Bagalkote,jowar,cereal,211149,271579,1.29
+2024,Bagalkote,jowar,cereal,248123,482241,1.94
+2025,Bagalkote,jowar,cereal,218585,321121,1.47
+2026,Bagalkote,jowar,cereal,224505,346526,1.54
+2000,Bagalkote,maize,cereal,76574,284074,3.71
+2001,Bagalkote,maize,cereal,78730,294078,3.74
+2002,Bagalkote,maize,cereal,80682,329223,4.08
+2003,Bagalkote,maize,cereal,81319,319369,3.93
+2004,Bagalkote,maize,cereal,80334,333112,4.15
+2005,Bagalkote,maize,cereal,84125,380551,4.52
+2006,Bagalkote,maize,cereal,86300,421361,4.88
+2007,Bagalkote,maize,cereal,83699,359382,4.29
+2008,Bagalkote,maize,cereal,83827,379860,4.53
+2009,Bagalkote,maize,cereal,86333,412784,4.78
+2010,Bagalkote,maize,cereal,82019,361320,4.41
+2011,Bagalkote,maize,cereal,83994,383263,4.56
+2012,Bagalkote,maize,cereal,82394,354832,4.31
+2013,Bagalkote,maize,cereal,85261,409993,4.81
+2014,Bagalkote,maize,cereal,84273,338547,4.02
+2015,Bagalkote,maize,cereal,80973,331915,4.1
+2016,Bagalkote,maize,cereal,79798,310792,3.89
+2017,Bagalkote,maize,cereal,86196,427947,4.96
+2018,Bagalkote,maize,cereal,90604,471916,5.21
+2019,Bagalkote,maize,cereal,92274,517767,5.61
+2020,Bagalkote,maize,cereal,88265,445083,5.04
+2021,Bagalkote,maize,cereal,89367,480341,5.37
+2022,Bagalkote,maize,cereal,87710,450622,5.14
+2023,Bagalkote,maize,cereal,84924,396271,4.67
+2024,Bagalkote,maize,cereal,95254,569778,5.98
+2025,Bagalkote,maize,cereal,87176,430989,4.94
+2026,Bagalkote,maize,cereal,88912,450001,5.06
+2000,Bagalkote,wheat,cereal,50580,61821,1.22
+2001,Bagalkote,wheat,cereal,51290,62902,1.23
+2002,Bagalkote,wheat,cereal,51943,60080,1.16
+2003,Bagalkote,wheat,cereal,52236,68389,1.31
+2004,Bagalkote,wheat,cereal,52085,65348,1.25
+2005,Bagalkote,wheat,cereal,53243,73050,1.37
+2006,Bagalkote,wheat,cereal,53958,69497,1.29
+2007,Bagalkote,wheat,cereal,53362,73722,1.38
+2008,Bagalkote,wheat,cereal,53516,75662,1.41
+2009,Bagalkote,wheat,cereal,54322,82030,1.51
+2010,Bagalkote,wheat,cereal,53257,74118,1.39
+2011,Bagalkote,wheat,cereal,53917,72440,1.34
+2012,Bagalkote,wheat,cereal,53596,75419,1.41
+2013,Bagalkote,wheat,cereal,54501,73263,1.34
+2014,Bagalkote,wheat,cereal,54348,72999,1.34
+2015,Bagalkote,wheat,cereal,53561,76522,1.43
+2016,Bagalkote,wheat,cereal,53357,76759,1.44
+2017,Bagalkote,wheat,cereal,55230,84298,1.53
+2018,Bagalkote,wheat,cereal,56558,94228,1.67
+2019,Bagalkote,wheat,cereal,57134,95900,1.68
+2020,Bagalkote,wheat,cereal,56153,90482,1.61
+2021,Bagalkote,wheat,cereal,56573,84699,1.5
+2022,Bagalkote,wheat,cereal,56237,86737,1.54
+2023,Bagalkote,wheat,cereal,55591,86935,1.56
+2024,Bagalkote,wheat,cereal,58544,95145,1.63
+2025,Bagalkote,wheat,cereal,56446,86336,1.53
+2026,Bagalkote,wheat,cereal,57040,88111,1.54
+2000,Bagalkote,tur,pulse,119366,78700,0.66
+2001,Bagalkote,tur,pulse,123166,80801,0.66
+2002,Bagalkote,tur,pulse,126599,89694,0.71
+2003,Bagalkote,tur,pulse,127670,91302,0.72
+2004,Bagalkote,tur,pulse,125829,93263,0.74
+2005,Bagalkote,tur,pulse,132563,101695,0.77
+2006,Bagalkote,tur,pulse,136398,118237,0.87
+2007,Bagalkote,tur,pulse,131653,103457,0.79
+2008,Bagalkote,tur,pulse,131811,106709,0.81
+2009,Bagalkote,tur,pulse,136238,121744,0.89
+2010,Bagalkote,tur,pulse,128420,99040,0.77
+2011,Bagalkote,tur,pulse,131894,113680,0.86
+2012,Bagalkote,tur,pulse,128947,100195,0.78
+2013,Bagalkote,tur,pulse,134023,103248,0.77
+2014,Bagalkote,tur,pulse,132177,108698,0.82
+2015,Bagalkote,tur,pulse,126178,92225,0.73
+2016,Bagalkote,tur,pulse,123995,85107,0.69
+2017,Bagalkote,tur,pulse,135412,115119,0.85
+2018,Bagalkote,tur,pulse,143255,132554,0.93
+2019,Bagalkote,tur,pulse,146182,148573,1.02
+2020,Bagalkote,tur,pulse,138910,127560,0.92
+2021,Bagalkote,tur,pulse,140816,136339,0.97
+2022,Bagalkote,tur,pulse,137768,126708,0.92
+2023,Bagalkote,tur,pulse,132693,113292,0.85
+2024,Bagalkote,tur,pulse,151171,153939,1.02
+2025,Bagalkote,tur,pulse,136592,119771,0.88
+2026,Bagalkote,tur,pulse,139636,119593,0.86
+2000,Ballari,rice,cereal,86145,369636,4.29
+2001,Ballari,rice,cereal,82247,327056,3.98
+2002,Ballari,rice,cereal,79453,283969,3.57
+2003,Ballari,rice,cereal,83721,359599,4.3
+2004,Ballari,rice,cereal,82380,303794,3.69
+2005,Ballari,rice,cereal,87566,419005,4.79
+2006,Ballari,rice,cereal,87175,382425,4.39
+2007,Ballari,rice,cereal,84176,348799,4.14
+2008,Ballari,rice,cereal,82283,340766,4.14
+2009,Ballari,rice,cereal,83824,354181,4.23
+2010,Ballari,rice,cereal,88025,399553,4.54
+2011,Ballari,rice,cereal,86097,387537,4.5
+2012,Ballari,rice,cereal,83644,380388,4.55
+2013,Ballari,rice,cereal,85654,379681,4.43
+2014,Ballari,rice,cereal,86632,374335,4.32
+2015,Ballari,rice,cereal,88710,457471,5.16
+2016,Ballari,rice,cereal,84308,354186,4.2
+2017,Ballari,rice,cereal,88348,419708,4.75
+2018,Ballari,rice,cereal,88634,450999,5.09
+2019,Ballari,rice,cereal,89925,458182,5.1
+2020,Ballari,rice,cereal,89528,457324,5.11
+2021,Ballari,rice,cereal,97987,590913,6.03
+2022,Ballari,rice,cereal,89517,441410,4.93
+2023,Ballari,rice,cereal,85878,409419,4.77
+2024,Ballari,rice,cereal,92508,500594,5.41
+2025,Ballari,rice,cereal,93795,489081,5.21
+2026,Ballari,rice,cereal,90034,471383,5.24
+2000,Ballari,jowar,cereal,162208,242744,1.5
+2001,Ballari,jowar,cereal,144007,154413,1.07
+2002,Ballari,jowar,cereal,130707,116844,0.89
+2003,Ballari,jowar,cereal,148790,185700,1.25
+2004,Ballari,jowar,cereal,141951,159253,1.12
+2005,Ballari,jowar,cereal,164110,243591,1.48
+2006,Ballari,jowar,cereal,161491,240192,1.49
+2007,Ballari,jowar,cereal,147282,173343,1.18
+2008,Ballari,jowar,cereal,137990,143056,1.04
+2009,Ballari,jowar,cereal,143953,176893,1.23
+2010,Ballari,jowar,cereal,161741,229701,1.42
+2011,Ballari,jowar,cereal,152291,224536,1.47
+2012,Ballari,jowar,cereal,140508,155080,1.1
+2013,Ballari,jowar,cereal,148556,188160,1.27
+2014,Ballari,jowar,cereal,152023,205068,1.35
+2015,Ballari,jowar,cereal,160370,248416,1.55
+2016,Ballari,jowar,cereal,139929,153518,1.1
+2017,Ballari,jowar,cereal,157000,212422,1.35
+2018,Ballari,jowar,cereal,157389,225282,1.43
+2019,Ballari,jowar,cereal,162243,262942,1.62
+2020,Ballari,jowar,cereal,159597,239010,1.5
+2021,Ballari,jowar,cereal,196301,416855,2.12
+2022,Ballari,jowar,cereal,157782,237411,1.5
+2023,Ballari,jowar,cereal,140730,164472,1.17
+2024,Ballari,jowar,cereal,169309,285820,1.69
+2025,Ballari,jowar,cereal,174142,331392,1.9
+2026,Ballari,jowar,cereal,156548,223010,1.42
+2000,Ballari,maize,cereal,87213,417763,4.79
+2001,Ballari,maize,cereal,80263,337575,4.21
+2002,Ballari,maize,cereal,75210,264582,3.52
+2003,Ballari,maize,cereal,82310,353256,4.29
+2004,Ballari,maize,cereal,79759,332043,4.16
+2005,Ballari,maize,cereal,88438,462052,5.22
+2006,Ballari,maize,cereal,87521,426087,4.87
+2007,Ballari,maize,cereal,82117,362963,4.42
+2008,Ballari,maize,cereal,78616,320023,4.07
+2009,Ballari,maize,cereal,81023,343480,4.24
+2010,Ballari,maize,cereal,88008,453552,5.15
+2011,Ballari,maize,cereal,84447,431849,5.11
+2012,Ballari,maize,cereal,79981,370699,4.63
+2013,Ballari,maize,cereal,83195,353536,4.25
+2014,Ballari,maize,cereal,84636,408303,4.82
+2015,Ballari,maize,cereal,87966,454423,5.17
+2016,Ballari,maize,cereal,80148,362039,4.52
+2017,Ballari,maize,cereal,86856,444152,5.11
+2018,Ballari,maize,cereal,87104,435919,5.0
+2019,Ballari,maize,cereal,89081,504013,5.66
+2020,Ballari,maize,cereal,88154,478726,5.43
+2021,Ballari,maize,cereal,102464,674472,6.58
+2022,Ballari,maize,cereal,87646,439713,5.02
+2023,Ballari,maize,cereal,81141,374478,4.62
+2024,Ballari,maize,cereal,92305,537918,5.83
+2025,Ballari,maize,cereal,94275,549636,5.83
+2026,Ballari,maize,cereal,87559,465839,5.32
+2000,Ballari,wheat,cereal,49475,57063,1.15
+2001,Ballari,wheat,cereal,47827,52450,1.1
+2002,Ballari,wheat,cereal,46659,45976,0.99
+2003,Ballari,wheat,cereal,48564,54554,1.12
+2004,Ballari,wheat,cereal,48029,49979,1.04
+2005,Ballari,wheat,cereal,50333,61406,1.22
+2006,Ballari,wheat,cereal,50211,62279,1.24
+2007,Ballari,wheat,cereal,48954,60585,1.24
+2008,Ballari,wheat,cereal,48178,51231,1.06
+2009,Ballari,wheat,cereal,48897,55834,1.14
+2010,Ballari,wheat,cereal,50773,67084,1.32
+2011,Ballari,wheat,cereal,49982,63821,1.28
+2012,Ballari,wheat,cereal,48962,58052,1.19
+2013,Ballari,wheat,cereal,49885,67104,1.35
+2014,Ballari,wheat,cereal,50359,63035,1.25
+2015,Ballari,wheat,cereal,51310,70716,1.38
+2016,Ballari,wheat,cereal,49443,63436,1.28
+2017,Ballari,wheat,cereal,51249,63740,1.24
+2018,Ballari,wheat,cereal,51422,70668,1.37
+2019,Ballari,wheat,cereal,52031,73063,1.4
+2020,Ballari,wheat,cereal,51906,68079,1.31
+2021,Ballari,wheat,cereal,55634,93905,1.69
+2022,Ballari,wheat,cereal,51997,71717,1.38
+2023,Ballari,wheat,cereal,50462,70720,1.4
+2024,Ballari,wheat,cereal,53395,74094,1.39
+2025,Ballari,wheat,cereal,54002,79103,1.46
+2026,Ballari,wheat,cereal,52414,76438,1.46
+2000,Ballari,tur,pulse,100833,91146,0.9
+2001,Ballari,tur,pulse,91684,68262,0.74
+2002,Ballari,tur,pulse,85018,55768,0.66
+2003,Ballari,tur,pulse,94257,69559,0.74
+2004,Ballari,tur,pulse,90865,66968,0.74
+2005,Ballari,tur,pulse,102169,103518,1.01
+2006,Ballari,tur,pulse,100917,101371,1.0
+2007,Ballari,tur,pulse,93791,70896,0.76
+2008,Ballari,tur,pulse,89156,62839,0.7
+2009,Ballari,tur,pulse,92252,67973,0.74
+2010,Ballari,tur,pulse,101342,94396,0.93
+2011,Ballari,tur,pulse,96627,86901,0.9
+2012,Ballari,tur,pulse,90730,71427,0.79
+2013,Ballari,tur,pulse,94883,76668,0.81
+2014,Ballari,tur,pulse,96714,81517,0.84
+2015,Ballari,tur,pulse,101019,90026,0.89
+2016,Ballari,tur,pulse,90735,67203,0.74
+2017,Ballari,tur,pulse,99460,94622,0.95
+2018,Ballari,tur,pulse,99732,94017,0.94
+2019,Ballari,tur,pulse,102267,104653,1.02
+2020,Ballari,tur,pulse,101000,100608,1.0
+2021,Ballari,tur,pulse,119675,164745,1.38
+2022,Ballari,tur,pulse,100229,98619,0.98
+2023,Ballari,tur,pulse,91663,69749,0.76
+2024,Ballari,tur,pulse,106220,117007,1.1
+2025,Ballari,tur,pulse,108744,116709,1.07
+2026,Ballari,tur,pulse,99902,86821,0.87
+2000,Belagavi,rice,cereal,95667,381608,3.99
+2001,Belagavi,rice,cereal,97185,426425,4.39
+2002,Belagavi,rice,cereal,92592,383824,4.15
+2003,Belagavi,rice,cereal,92925,368908,3.97
+2004,Belagavi,rice,cereal,95586,431908,4.52
+2005,Belagavi,rice,cereal,99530,453773,4.56
+2006,Belagavi,rice,cereal,98653,469394,4.76
+2007,Belagavi,rice,cereal,97488,443151,4.55
+2008,Belagavi,rice,cereal,95428,408191,4.28
+2009,Belagavi,rice,cereal,95205,398567,4.19
+2010,Belagavi,rice,cereal,96264,451935,4.69
+2011,Belagavi,rice,cereal,97836,454251,4.64
+2012,Belagavi,rice,cereal,96948,413366,4.26
+2013,Belagavi,rice,cereal,101673,505480,4.97
+2014,Belagavi,rice,cereal,96483,420735,4.36
+2015,Belagavi,rice,cereal,100382,491128,4.89
+2016,Belagavi,rice,cereal,96394,464803,4.82
+2017,Belagavi,rice,cereal,101830,540365,5.31
+2018,Belagavi,rice,cereal,104042,569492,5.47
+2019,Belagavi,rice,cereal,106787,597875,5.6
+2020,Belagavi,rice,cereal,103955,579289,5.57
+2021,Belagavi,rice,cereal,101306,534828,5.28
+2022,Belagavi,rice,cereal,105883,616829,5.83
+2023,Belagavi,rice,cereal,102330,514024,5.02
+2024,Belagavi,rice,cereal,102104,544296,5.33
+2025,Belagavi,rice,cereal,105032,611365,5.82
+2026,Belagavi,rice,cereal,105231,560976,5.33
+2000,Belagavi,jowar,cereal,229062,313409,1.37
+2001,Belagavi,jowar,cereal,236646,352487,1.49
+2002,Belagavi,jowar,cereal,208333,240504,1.15
+2003,Belagavi,jowar,cereal,208961,250435,1.2
+2004,Belagavi,jowar,cereal,223257,309085,1.38
+2005,Belagavi,jowar,cereal,245096,406951,1.66
+2006,Belagavi,jowar,cereal,238611,372545,1.56
+2007,Belagavi,jowar,cereal,230439,365431,1.59
+2008,Belagavi,jowar,cereal,217002,271343,1.25
+2009,Belagavi,jowar,cereal,214365,260391,1.21
+2010,Belagavi,jowar,cereal,219255,303850,1.39
+2011,Belagavi,jowar,cereal,227155,328987,1.45
+2012,Belagavi,jowar,cereal,220606,292167,1.32
+2013,Belagavi,jowar,cereal,247035,428150,1.73
+2014,Belagavi,jowar,cereal,215212,280478,1.3
+2015,Belagavi,jowar,cereal,236785,362154,1.53
+2016,Belagavi,jowar,cereal,212024,265378,1.25
+2017,Belagavi,jowar,cereal,242626,416873,1.72
+2018,Belagavi,jowar,cereal,254292,460296,1.81
+2019,Belagavi,jowar,cereal,269085,592463,2.2
+2020,Belagavi,jowar,cereal,251115,432448,1.72
+2021,Belagavi,jowar,cereal,234221,356640,1.52
+2022,Belagavi,jowar,cereal,259775,525092,2.02
+2023,Belagavi,jowar,cereal,237572,396907,1.67
+2024,Belagavi,jowar,cereal,234914,367722,1.57
+2025,Belagavi,jowar,cereal,250784,476086,1.9
+2026,Belagavi,jowar,cereal,250620,442909,1.77
+2000,Belagavi,maize,cereal,120289,523441,4.35
+2001,Belagavi,maize,cereal,123244,598804,4.86
+2002,Belagavi,maize,cereal,112880,422886,3.75
+2003,Belagavi,maize,cereal,113254,450102,3.97
+2004,Belagavi,maize,cereal,118700,560040,4.72
+2005,Belagavi,maize,cereal,126945,629003,4.95
+2006,Belagavi,maize,cereal,124680,587529,4.71
+2007,Belagavi,maize,cereal,121788,556872,4.57
+2008,Belagavi,maize,cereal,116944,480116,4.11
+2009,Belagavi,maize,cereal,116107,499501,4.3
+2010,Belagavi,maize,cereal,118062,518736,4.39
+2011,Belagavi,maize,cereal,121135,591892,4.89
+2012,Belagavi,maize,cereal,118846,570102,4.8
+2013,Belagavi,maize,cereal,128793,660643,5.13
+2014,Belagavi,maize,cereal,117127,536178,4.58
+2015,Belagavi,maize,cereal,125272,709285,5.66
+2016,Belagavi,maize,cereal,116226,506899,4.36
+2017,Belagavi,maize,cereal,127722,703821,5.51
+2018,Belagavi,maize,cereal,132192,781879,5.91
+2019,Belagavi,maize,cereal,137822,848287,6.15
+2020,Belagavi,maize,cereal,131296,709626,5.4
+2021,Belagavi,maize,cereal,125168,647002,5.17
+2022,Belagavi,maize,cereal,134792,755098,5.6
+2023,Belagavi,maize,cereal,126694,689733,5.44
+2024,Belagavi,maize,cereal,125849,649791,5.16
+2025,Belagavi,maize,cereal,131879,783329,5.94
+2026,Belagavi,maize,cereal,131959,759668,5.76
+2000,Belagavi,wheat,cereal,76719,87631,1.14
+2001,Belagavi,wheat,cereal,77710,89620,1.15
+2002,Belagavi,wheat,cereal,75015,79443,1.06
+2003,Belagavi,wheat,cereal,75292,84202,1.12
+2004,Belagavi,wheat,cereal,76973,85961,1.12
+2005,Belagavi,wheat,cereal,79429,93744,1.18
+2006,Belagavi,wheat,cereal,78976,95345,1.21
+2007,Belagavi,wheat,cereal,78349,93436,1.19
+2008,Belagavi,wheat,cereal,77182,86666,1.12
+2009,Belagavi,wheat,cereal,77124,93119,1.21
+2010,Belagavi,wheat,cereal,77839,85055,1.09
+2011,Belagavi,wheat,cereal,78863,99472,1.26
+2012,Belagavi,wheat,cereal,78403,98162,1.25
+2013,Belagavi,wheat,cereal,81330,109242,1.34
+2014,Belagavi,wheat,cereal,78275,98556,1.26
+2015,Belagavi,wheat,cereal,80703,104420,1.29
+2016,Belagavi,wheat,cereal,78373,93059,1.19
+2017,Belagavi,wheat,cereal,81729,120261,1.47
+2018,Belagavi,wheat,cereal,83140,122863,1.48
+2019,Belagavi,wheat,cereal,84872,122513,1.44
+2020,Belagavi,wheat,cereal,83239,115343,1.39
+2021,Belagavi,wheat,cereal,81717,109635,1.34
+2022,Belagavi,wheat,cereal,84554,122427,1.45
+2023,Belagavi,wheat,cereal,82486,123821,1.5
+2024,Belagavi,wheat,cereal,82426,116766,1.42
+2025,Belagavi,wheat,cereal,84269,117765,1.4
+2026,Belagavi,wheat,cereal,84465,120689,1.43
+2000,Belagavi,tur,pulse,168894,115558,0.68
+2001,Belagavi,tur,pulse,173527,119348,0.69
+2002,Belagavi,tur,pulse,156854,95133,0.61
+2003,Belagavi,tur,pulse,157358,98478,0.63
+2004,Belagavi,tur,pulse,165975,107363,0.65
+2005,Belagavi,tur,pulse,179070,133539,0.75
+2006,Belagavi,tur,pulse,175352,134102,0.76
+2007,Belagavi,tur,pulse,170634,127313,0.75
+2008,Belagavi,tur,pulse,162790,102257,0.63
+2009,Belagavi,tur,pulse,161356,104968,0.65
+2010,Belagavi,tur,pulse,164391,113010,0.69
+2011,Belagavi,tur,pulse,169211,114382,0.68
+2012,Belagavi,tur,pulse,165456,105446,0.64
+2013,Belagavi,tur,pulse,181275,150026,0.83
+2014,Belagavi,tur,pulse,162518,111679,0.69
+2015,Belagavi,tur,pulse,175454,128364,0.73
+2016,Belagavi,tur,pulse,160889,106708,0.66
+2017,Belagavi,tur,pulse,179184,142739,0.8
+2018,Belagavi,tur,pulse,186241,164868,0.89
+2019,Belagavi,tur,pulse,195153,194010,0.99
+2020,Belagavi,tur,pulse,184619,155258,0.84
+2021,Belagavi,tur,pulse,174723,124204,0.71
+2022,Belagavi,tur,pulse,190022,167621,0.88
+2023,Belagavi,tur,pulse,176976,136720,0.77
+2024,Belagavi,tur,pulse,175529,140817,0.8
+2025,Belagavi,tur,pulse,185081,156247,0.84
+2026,Belagavi,tur,pulse,185115,154694,0.84
+2000,Bengaluru Rural,rice,cereal,14578,63160,4.33
+2001,Bengaluru Rural,rice,cereal,14369,59377,4.13
+2002,Bengaluru Rural,rice,cereal,13901,56286,4.05
+2003,Bengaluru Rural,rice,cereal,13926,53226,3.82
+2004,Bengaluru Rural,rice,cereal,14435,59308,4.11
+2005,Bengaluru Rural,rice,cereal,14194,52657,3.71
+2006,Bengaluru Rural,rice,cereal,14876,62870,4.23
+2007,Bengaluru Rural,rice,cereal,13900,55154,3.97
+2008,Bengaluru Rural,rice,cereal,14618,59485,4.07
+2009,Bengaluru Rural,rice,cereal,14693,61734,4.2
+2010,Bengaluru Rural,rice,cereal,14773,67803,4.59
+2011,Bengaluru Rural,rice,cereal,14646,64514,4.4
+2012,Bengaluru Rural,rice,cereal,14228,60742,4.27
+2013,Bengaluru Rural,rice,cereal,14844,67942,4.58
+2014,Bengaluru Rural,rice,cereal,14748,67623,4.59
+2015,Bengaluru Rural,rice,cereal,14812,68979,4.66
+2016,Bengaluru Rural,rice,cereal,14480,64053,4.42
+2017,Bengaluru Rural,rice,cereal,15089,72336,4.79
+2018,Bengaluru Rural,rice,cereal,14890,67650,4.54
+2019,Bengaluru Rural,rice,cereal,15192,72363,4.76
+2020,Bengaluru Rural,rice,cereal,16388,95380,5.82
+2021,Bengaluru Rural,rice,cereal,15902,87065,5.48
+2022,Bengaluru Rural,rice,cereal,15343,76411,4.98
+2023,Bengaluru Rural,rice,cereal,15050,69107,4.59
+2024,Bengaluru Rural,rice,cereal,15750,82267,5.22
+2025,Bengaluru Rural,rice,cereal,15609,79981,5.12
+2026,Bengaluru Rural,rice,cereal,15490,75197,4.85
+2000,Bengaluru Rural,ragi,cereal,33643,56470,1.68
+2001,Bengaluru Rural,ragi,cereal,32440,50536,1.56
+2002,Bengaluru Rural,ragi,cereal,29937,42971,1.44
+2003,Bengaluru Rural,ragi,cereal,29903,42044,1.41
+2004,Bengaluru Rural,ragi,cereal,32295,49046,1.52
+2005,Bengaluru Rural,ragi,cereal,30930,46250,1.5
+2006,Bengaluru Rural,ragi,cereal,34192,63284,1.85
+2007,Bengaluru Rural,ragi,cereal,29144,35263,1.21
+2008,Bengaluru Rural,ragi,cereal,32584,52061,1.6
+2009,Bengaluru Rural,ragi,cereal,32799,59331,1.81
+2010,Bengaluru Rural,ragi,cereal,33043,54353,1.64
+2011,Bengaluru Rural,ragi,cereal,32251,50275,1.56
+2012,Bengaluru Rural,ragi,cereal,29996,40946,1.37
+2013,Bengaluru Rural,ragi,cereal,32930,57465,1.75
+2014,Bengaluru Rural,ragi,cereal,32289,55143,1.71
+2015,Bengaluru Rural,ragi,cereal,32453,51972,1.6
+2016,Bengaluru Rural,ragi,cereal,30627,46882,1.53
+2017,Bengaluru Rural,ragi,cereal,33523,57865,1.73
+2018,Bengaluru Rural,ragi,cereal,32369,54728,1.69
+2019,Bengaluru Rural,ragi,cereal,33724,63693,1.89
+2020,Bengaluru Rural,ragi,cereal,39563,93670,2.37
+2021,Bengaluru Rural,ragi,cereal,36970,74233,2.01
+2022,Bengaluru Rural,ragi,cereal,34010,60623,1.78
+2023,Bengaluru Rural,ragi,cereal,32385,56075,1.73
+2024,Bengaluru Rural,ragi,cereal,35733,71841,2.01
+2025,Bengaluru Rural,ragi,cereal,34868,73580,2.11
+2026,Bengaluru Rural,ragi,cereal,34113,66954,1.96
+2000,Bengaluru Rural,jowar,cereal,3400,5069,1.49
+2001,Bengaluru Rural,jowar,cereal,3265,4881,1.49
+2002,Bengaluru Rural,jowar,cereal,2984,3508,1.18
+2003,Bengaluru Rural,jowar,cereal,2979,3388,1.14
+2004,Bengaluru Rural,jowar,cereal,3244,4837,1.49
+2005,Bengaluru Rural,jowar,cereal,3091,4176,1.35
+2006,Bengaluru Rural,jowar,cereal,3453,5603,1.62
+2007,Bengaluru Rural,jowar,cereal,2889,3257,1.13
+2008,Bengaluru Rural,jowar,cereal,3271,4592,1.4
+2009,Bengaluru Rural,jowar,cereal,3294,4689,1.42
+2010,Bengaluru Rural,jowar,cereal,3319,4743,1.43
+2011,Bengaluru Rural,jowar,cereal,3230,4838,1.5
+2012,Bengaluru Rural,jowar,cereal,2977,3477,1.17
+2013,Bengaluru Rural,jowar,cereal,3303,5167,1.56
+2014,Bengaluru Rural,jowar,cereal,3230,4657,1.44
+2015,Bengaluru Rural,jowar,cereal,3247,5035,1.55
+2016,Bengaluru Rural,jowar,cereal,3042,4075,1.34
+2017,Bengaluru Rural,jowar,cereal,3363,5186,1.54
+2018,Bengaluru Rural,jowar,cereal,3233,4464,1.38
+2019,Bengaluru Rural,jowar,cereal,3383,5353,1.58
+2020,Bengaluru Rural,jowar,cereal,4033,8975,2.23
+2021,Bengaluru Rural,jowar,cereal,3742,7085,1.89
+2022,Bengaluru Rural,jowar,cereal,3410,5768,1.69
+2023,Bengaluru Rural,jowar,cereal,3228,4700,1.46
+2024,Bengaluru Rural,jowar,cereal,3600,6276,1.74
+2025,Bengaluru Rural,jowar,cereal,3502,5957,1.7
+2026,Bengaluru Rural,jowar,cereal,3416,5206,1.52
+2000,Bengaluru Rural,maize,cereal,14104,51570,3.66
+2001,Bengaluru Rural,maize,cereal,13718,46824,3.41
+2002,Bengaluru Rural,maize,cereal,12903,39555,3.07
+2003,Bengaluru Rural,maize,cereal,12903,37327,2.89
+2004,Bengaluru Rural,maize,cereal,13706,49613,3.62
+2005,Bengaluru Rural,maize,cereal,13267,43190,3.26
+2006,Bengaluru Rural,maize,cereal,14357,54216,3.78
+2007,Bengaluru Rural,maize,cereal,12700,36748,2.89
+2008,Bengaluru Rural,maize,cereal,13849,47485,3.43
+2009,Bengaluru Rural,maize,cereal,13932,48757,3.5
+2010,Bengaluru Rural,maize,cereal,14025,51031,3.64
+2011,Bengaluru Rural,maize,cereal,13775,48971,3.56
+2012,Bengaluru Rural,maize,cereal,13041,43997,3.37
+2013,Bengaluru Rural,maize,cereal,14023,50640,3.61
+2014,Bengaluru Rural,maize,cereal,13823,49696,3.6
+2015,Bengaluru Rural,maize,cereal,13889,49695,3.58
+2016,Bengaluru Rural,maize,cereal,13298,45912,3.45
+2017,Bengaluru Rural,maize,cereal,14267,56137,3.93
+2018,Bengaluru Rural,maize,cereal,13897,48981,3.52
+2019,Bengaluru Rural,maize,cereal,14357,52651,3.67
+2020,Bengaluru Rural,maize,cereal,16300,81582,5.01
+2021,Bengaluru Rural,maize,cereal,15454,69905,4.52
+2022,Bengaluru Rural,maize,cereal,14488,57313,3.96
+2023,Bengaluru Rural,maize,cereal,13962,49063,3.51
+2024,Bengaluru Rural,maize,cereal,15081,67752,4.49
+2025,Bengaluru Rural,maize,cereal,14807,63101,4.26
+2026,Bengaluru Rural,maize,cereal,14570,57871,3.97
+2000,Bengaluru Rural,tur,pulse,5261,3818,0.73
+2001,Bengaluru Rural,tur,pulse,5095,3692,0.72
+2002,Bengaluru Rural,tur,pulse,4746,2967,0.63
+2003,Bengaluru Rural,tur,pulse,4744,3130,0.66
+2004,Bengaluru Rural,tur,pulse,5081,3529,0.69
+2005,Bengaluru Rural,tur,pulse,4892,3058,0.63
+2006,Bengaluru Rural,tur,pulse,5351,3943,0.74
+2007,Bengaluru Rural,tur,pulse,4647,2607,0.56
+2008,Bengaluru Rural,tur,pulse,5130,3772,0.74
+2009,Bengaluru Rural,tur,pulse,5163,3652,0.71
+2010,Bengaluru Rural,tur,pulse,5199,4045,0.78
+2011,Bengaluru Rural,tur,pulse,5090,3817,0.75
+2012,Bengaluru Rural,tur,pulse,4777,3030,0.63
+2013,Bengaluru Rural,tur,pulse,5190,3771,0.73
+2014,Bengaluru Rural,tur,pulse,5102,3818,0.75
+2015,Bengaluru Rural,tur,pulse,5127,3889,0.76
+2016,Bengaluru Rural,tur,pulse,4874,2964,0.61
+2017,Bengaluru Rural,tur,pulse,5281,4410,0.83
+2018,Bengaluru Rural,tur,pulse,5122,3605,0.7
+2019,Bengaluru Rural,tur,pulse,5314,4375,0.82
+2020,Bengaluru Rural,tur,pulse,6133,6254,1.02
+2021,Bengaluru Rural,tur,pulse,5773,5342,0.93
+2022,Bengaluru Rural,tur,pulse,5361,4252,0.79
+2023,Bengaluru Rural,tur,pulse,5136,3708,0.72
+2024,Bengaluru Rural,tur,pulse,5606,4901,0.87
+2025,Bengaluru Rural,tur,pulse,5487,4755,0.87
+2026,Bengaluru Rural,tur,pulse,5384,4671,0.87
+2000,Bengaluru Urban,rice,cereal,5036,17490,3.47
+2001,Bengaluru Urban,rice,cereal,4917,16773,3.41
+2002,Bengaluru Urban,rice,cereal,5167,17981,3.48
+2003,Bengaluru Urban,rice,cereal,5096,17465,3.43
+2004,Bengaluru Urban,rice,cereal,5254,19857,3.78
+2005,Bengaluru Urban,rice,cereal,5310,19720,3.71
+2006,Bengaluru Urban,rice,cereal,5284,18852,3.57
+2007,Bengaluru Urban,rice,cereal,5117,18003,3.52
+2008,Bengaluru Urban,rice,cereal,5458,22209,4.07
+2009,Bengaluru Urban,rice,cereal,5343,22285,4.17
+2010,Bengaluru Urban,rice,cereal,5404,21891,4.05
+2011,Bengaluru Urban,rice,cereal,5259,20877,3.97
+2012,Bengaluru Urban,rice,cereal,5199,19709,3.79
+2013,Bengaluru Urban,rice,cereal,5280,19863,3.76
+2014,Bengaluru Urban,rice,cereal,5346,22143,4.14
+2015,Bengaluru Urban,rice,cereal,5491,22470,4.09
+2016,Bengaluru Urban,rice,cereal,5209,20814,4.0
+2017,Bengaluru Urban,rice,cereal,5519,23708,4.3
+2018,Bengaluru Urban,rice,cereal,5695,25897,4.55
+2019,Bengaluru Urban,rice,cereal,5646,26662,4.72
+2020,Bengaluru Urban,rice,cereal,5760,26550,4.61
+2021,Bengaluru Urban,rice,cereal,5743,27415,4.77
+2022,Bengaluru Urban,rice,cereal,5776,27677,4.79
+2023,Bengaluru Urban,rice,cereal,5519,23163,4.2
+2024,Bengaluru Urban,rice,cereal,5526,22996,4.16
+2025,Bengaluru Urban,rice,cereal,5577,24637,4.42
+2026,Bengaluru Urban,rice,cereal,5458,23469,4.3
+2000,Bengaluru Urban,ragi,cereal,8716,15225,1.75
+2001,Bengaluru Urban,ragi,cereal,8199,11556,1.41
+2002,Bengaluru Urban,ragi,cereal,9151,16894,1.85
+2003,Bengaluru Urban,ragi,cereal,8822,16098,1.82
+2004,Bengaluru Urban,ragi,cereal,9404,19911,2.12
+2005,Bengaluru Urban,ragi,cereal,9584,22179,2.31
+2006,Bengaluru Urban,ragi,cereal,9436,18936,2.01
+2007,Bengaluru Urban,ragi,cereal,8720,15882,1.82
+2008,Bengaluru Urban,ragi,cereal,10035,22895,2.28
+2009,Bengaluru Urban,ragi,cereal,9534,21085,2.21
+2010,Bengaluru Urban,ragi,cereal,9731,21838,2.24
+2011,Bengaluru Urban,ragi,cereal,9106,18280,2.01
+2012,Bengaluru Urban,ragi,cereal,8821,15870,1.8
+2013,Bengaluru Urban,ragi,cereal,9100,16691,1.83
+2014,Bengaluru Urban,ragi,cereal,9315,19904,2.14
+2015,Bengaluru Urban,ragi,cereal,9852,21765,2.21
+2016,Bengaluru Urban,ragi,cereal,8678,15155,1.75
+2017,Bengaluru Urban,ragi,cereal,9873,21087,2.14
+2018,Bengaluru Urban,ragi,cereal,10526,27061,2.57
+2019,Bengaluru Urban,ragi,cereal,10286,27158,2.64
+2020,Bengaluru Urban,ragi,cereal,10696,28195,2.64
+2021,Bengaluru Urban,ragi,cereal,10583,27941,2.64
+2022,Bengaluru Urban,ragi,cereal,10669,27820,2.61
+2023,Bengaluru Urban,ragi,cereal,9599,21118,2.2
+2024,Bengaluru Urban,ragi,cereal,9580,21331,2.23
+2025,Bengaluru Urban,ragi,cereal,9740,21878,2.25
+2026,Bengaluru Urban,ragi,cereal,9217,18487,2.01
+2000,Bengaluru Urban,jowar,cereal,1078,1170,1.09
+2001,Bengaluru Urban,jowar,cereal,1006,1048,1.04
+2002,Bengaluru Urban,jowar,cereal,1137,1443,1.27
+2003,Bengaluru Urban,jowar,cereal,1091,1314,1.2
+2004,Bengaluru Urban,jowar,cereal,1171,1664,1.42
+2005,Bengaluru Urban,jowar,cereal,1195,1636,1.37
+2006,Bengaluru Urban,jowar,cereal,1174,1652,1.41
+2007,Bengaluru Urban,jowar,cereal,1075,1222,1.14
+2008,Bengaluru Urban,jowar,cereal,1256,2020,1.61
+2009,Bengaluru Urban,jowar,cereal,1186,1604,1.35
+2010,Bengaluru Urban,jowar,cereal,1213,1947,1.6
+2011,Bengaluru Urban,jowar,cereal,1126,1529,1.36
+2012,Bengaluru Urban,jowar,cereal,1086,1273,1.17
+2013,Bengaluru Urban,jowar,cereal,1124,1404,1.25
+2014,Bengaluru Urban,jowar,cereal,1154,1596,1.38
+2015,Bengaluru Urban,jowar,cereal,1227,1863,1.52
+2016,Bengaluru Urban,jowar,cereal,1065,1230,1.16
+2017,Bengaluru Urban,jowar,cereal,1229,1916,1.56
+2018,Bengaluru Urban,jowar,cereal,1319,2411,1.83
+2019,Bengaluru Urban,jowar,cereal,1285,2209,1.72
+2020,Bengaluru Urban,jowar,cereal,1341,2417,1.8
+2021,Bengaluru Urban,jowar,cereal,1325,2522,1.9
+2022,Bengaluru Urban,jowar,cereal,1336,2475,1.85
+2023,Bengaluru Urban,jowar,cereal,1188,1685,1.42
+2024,Bengaluru Urban,jowar,cereal,1185,1803,1.52
+2025,Bengaluru Urban,jowar,cereal,1207,1952,1.62
+2026,Bengaluru Urban,jowar,cereal,1134,1578,1.39
+2000,Bengaluru Urban,maize,cereal,4058,12456,3.07
+2001,Bengaluru Urban,maize,cereal,3877,10507,2.71
+2002,Bengaluru Urban,maize,cereal,4222,14228,3.37
+2003,Bengaluru Urban,maize,cereal,4107,13769,3.35
+2004,Bengaluru Urban,maize,cereal,4320,15422,3.57
+2005,Bengaluru Urban,maize,cereal,4388,16099,3.67
+2006,Bengaluru Urban,maize,cereal,4339,15791,3.64
+2007,Bengaluru Urban,maize,cereal,4086,13446,3.29
+2008,Bengaluru Urban,maize,cereal,4561,17723,3.89
+2009,Bengaluru Urban,maize,cereal,4385,17149,3.91
+2010,Bengaluru Urban,maize,cereal,4460,16447,3.69
+2011,Bengaluru Urban,maize,cereal,4239,14563,3.44
+2012,Bengaluru Urban,maize,cereal,4141,14128,3.41
+2013,Bengaluru Urban,maize,cereal,4244,15664,3.69
+2014,Bengaluru Urban,maize,cereal,4325,15986,3.7
+2015,Bengaluru Urban,maize,cereal,4521,20175,4.46
+2016,Bengaluru Urban,maize,cereal,4104,13167,3.21
+2017,Bengaluru Urban,maize,cereal,4536,19903,4.39
+2018,Bengaluru Urban,maize,cereal,4774,22040,4.62
+2019,Bengaluru Urban,maize,cereal,4692,19936,4.25
+2020,Bengaluru Urban,maize,cereal,4843,20855,4.31
+2021,Bengaluru Urban,maize,cereal,4806,22304,4.64
+2022,Bengaluru Urban,maize,cereal,4841,21429,4.43
+2023,Bengaluru Urban,maize,cereal,4461,16878,3.78
+2024,Bengaluru Urban,maize,cereal,4458,18027,4.04
+2025,Bengaluru Urban,maize,cereal,4519,18533,4.1
+2026,Bengaluru Urban,maize,cereal,4335,16933,3.91
+2000,Bengaluru Urban,tur,pulse,1597,1097,0.69
+2001,Bengaluru Urban,tur,pulse,1514,914,0.6
+2002,Bengaluru Urban,tur,pulse,1669,1165,0.7
+2003,Bengaluru Urban,tur,pulse,1616,1079,0.67
+2004,Bengaluru Urban,tur,pulse,1711,1284,0.75
+2005,Bengaluru Urban,tur,pulse,1741,1350,0.78
+2006,Bengaluru Urban,tur,pulse,1718,1445,0.84
+2007,Bengaluru Urban,tur,pulse,1603,1061,0.66
+2008,Bengaluru Urban,tur,pulse,1817,1545,0.85
+2009,Bengaluru Urban,tur,pulse,1736,1332,0.77
+2010,Bengaluru Urban,tur,pulse,1769,1390,0.79
+2011,Bengaluru Urban,tur,pulse,1668,1258,0.75
+2012,Bengaluru Urban,tur,pulse,1623,1030,0.63
+2013,Bengaluru Urban,tur,pulse,1669,1274,0.76
+2014,Bengaluru Urban,tur,pulse,1704,1275,0.75
+2015,Bengaluru Urban,tur,pulse,1792,1715,0.96
+2016,Bengaluru Urban,tur,pulse,1603,1109,0.69
+2017,Bengaluru Urban,tur,pulse,1797,1562,0.87
+2018,Bengaluru Urban,tur,pulse,1904,1868,0.98
+2019,Bengaluru Urban,tur,pulse,1865,1679,0.9
+2020,Bengaluru Urban,tur,pulse,1933,2014,1.04
+2021,Bengaluru Urban,tur,pulse,1915,1881,0.98
+2022,Bengaluru Urban,tur,pulse,1930,1977,1.02
+2023,Bengaluru Urban,tur,pulse,1757,1547,0.88
+2024,Bengaluru Urban,tur,pulse,1755,1546,0.88
+2025,Bengaluru Urban,tur,pulse,1781,1593,0.89
+2026,Bengaluru Urban,tur,pulse,1697,1405,0.83
+2000,Bidar,rice,cereal,56320,237494,4.22
+2001,Bidar,rice,cereal,57067,243949,4.27
+2002,Bidar,rice,cereal,55875,243374,4.36
+2003,Bidar,rice,cereal,55875,241623,4.32
+2004,Bidar,rice,cereal,58747,273581,4.66
+2005,Bidar,rice,cereal,62147,317987,5.12
+2006,Bidar,rice,cereal,61970,319111,5.15
+2007,Bidar,rice,cereal,63717,371331,5.83
+2008,Bidar,rice,cereal,60562,314854,5.2
+2009,Bidar,rice,cereal,58840,287142,4.88
+2010,Bidar,rice,cereal,60410,298499,4.94
+2011,Bidar,rice,cereal,61980,324778,5.24
+2012,Bidar,rice,cereal,58296,279027,4.79
+2013,Bidar,rice,cereal,62154,330013,5.31
+2014,Bidar,rice,cereal,60422,304103,5.03
+2015,Bidar,rice,cereal,61776,311151,5.04
+2016,Bidar,rice,cereal,58687,265356,4.52
+2017,Bidar,rice,cereal,61682,341005,5.53
+2018,Bidar,rice,cereal,64871,389203,6.0
+2019,Bidar,rice,cereal,64800,409969,6.33
+2020,Bidar,rice,cereal,62962,342048,5.43
+2021,Bidar,rice,cereal,62728,335573,5.35
+2022,Bidar,rice,cereal,62928,346858,5.51
+2023,Bidar,rice,cereal,62909,351884,5.59
+2024,Bidar,rice,cereal,63767,376701,5.91
+2025,Bidar,rice,cereal,64754,391080,6.04
+2026,Bidar,rice,cereal,63757,346319,5.43
+2000,Bidar,jowar,cereal,127426,123292,0.97
+2001,Bidar,jowar,cereal,131040,133614,1.02
+2002,Bidar,jowar,cereal,123121,107455,0.87
+2003,Bidar,jowar,cereal,122293,109100,0.89
+2004,Bidar,jowar,cereal,138540,166348,1.2
+2005,Bidar,jowar,cereal,157923,245195,1.55
+2006,Bidar,jowar,cereal,156042,242458,1.55
+2007,Bidar,jowar,cereal,165601,279647,1.69
+2008,Bidar,jowar,cereal,146011,191036,1.31
+2009,Bidar,jowar,cereal,134942,158012,1.17
+2010,Bidar,jowar,cereal,143450,183458,1.28
+2011,Bidar,jowar,cereal,151954,224958,1.48
+2012,Bidar,jowar,cereal,129222,128891,1.0
+2013,Bidar,jowar,cereal,151329,233439,1.54
+2014,Bidar,jowar,cereal,140201,184167,1.31
+2015,Bidar,jowar,cereal,147420,201861,1.37
+2016,Bidar,jowar,cereal,128228,131417,1.02
+2017,Bidar,jowar,cereal,145205,204820,1.41
+2018,Bidar,jowar,cereal,163332,290865,1.78
+2019,Bidar,jowar,cereal,162080,266495,1.64
+2020,Bidar,jowar,cereal,150323,222095,1.48
+2021,Bidar,jowar,cereal,148101,227478,1.54
+2022,Bidar,jowar,cereal,148461,214185,1.44
+2023,Bidar,jowar,cereal,147520,205909,1.4
+2024,Bidar,jowar,cereal,151794,226379,1.49
+2025,Bidar,jowar,cereal,156831,261614,1.67
+2026,Bidar,jowar,cereal,150075,223930,1.49
+2000,Bidar,maize,cereal,52374,231131,4.41
+2001,Bidar,maize,cereal,53454,237687,4.45
+2002,Bidar,maize,cereal,51299,209867,4.09
+2003,Bidar,maize,cereal,51133,222411,4.35
+2004,Bidar,maize,cereal,55758,271740,4.87
+2005,Bidar,maize,cereal,61262,391451,6.39
+2006,Bidar,maize,cereal,60801,360080,5.92
+2007,Bidar,maize,cereal,63549,418245,6.58
+2008,Bidar,maize,cereal,58120,332780,5.73
+2009,Bidar,maize,cereal,55081,292100,5.3
+2010,Bidar,maize,cereal,57534,329432,5.73
+2011,Bidar,maize,cereal,59986,351286,5.86
+2012,Bidar,maize,cereal,53676,267514,4.98
+2013,Bidar,maize,cereal,59944,366929,6.12
+2014,Bidar,maize,cereal,56889,302504,5.32
+2015,Bidar,maize,cereal,58980,370017,6.27
+2016,Bidar,maize,cereal,53663,264933,4.94
+2017,Bidar,maize,cereal,58492,357216,6.11
+2018,Bidar,maize,cereal,63644,437625,6.88
+2019,Bidar,maize,cereal,63359,427183,6.74
+2020,Bidar,maize,cereal,60127,355548,5.91
+2021,Bidar,maize,cereal,59571,366007,6.14
+2022,Bidar,maize,cereal,59738,343910,5.76
+2023,Bidar,maize,cereal,59540,366905,6.16
+2024,Bidar,maize,cereal,60806,373666,6.15
+2025,Bidar,maize,cereal,62286,424716,6.82
+2026,Bidar,maize,cereal,60457,385585,6.38
+2000,Bidar,wheat,cereal,40132,37800,0.94
+2001,Bidar,wheat,cereal,40569,43297,1.07
+2002,Bidar,wheat,cereal,39978,38488,0.96
+2003,Bidar,wheat,cereal,40020,43909,1.1
+2004,Bidar,wheat,cereal,41583,44268,1.06
+2005,Bidar,wheat,cereal,43427,51217,1.18
+2006,Bidar,wheat,cereal,43374,53829,1.24
+2007,Bidar,wheat,cereal,44341,59366,1.34
+2008,Bidar,wheat,cereal,42710,50289,1.18
+2009,Bidar,wheat,cereal,41838,47415,1.13
+2010,Bidar,wheat,cereal,42712,50201,1.18
+2011,Bidar,wheat,cereal,43585,54335,1.25
+2012,Bidar,wheat,cereal,41673,45132,1.08
+2013,Bidar,wheat,cereal,43759,51283,1.17
+2014,Bidar,wheat,cereal,42882,49987,1.17
+2015,Bidar,wheat,cereal,43641,54518,1.25
+2016,Bidar,wheat,cereal,42045,46319,1.1
+2017,Bidar,wheat,cereal,43674,53574,1.23
+2018,Bidar,wheat,cereal,45405,63596,1.4
+2019,Bidar,wheat,cereal,45409,60274,1.33
+2020,Bidar,wheat,cereal,44475,56935,1.28
+2021,Bidar,wheat,cereal,44392,56678,1.28
+2022,Bidar,wheat,cereal,44539,58292,1.31
+2023,Bidar,wheat,cereal,44571,55116,1.24
+2024,Bidar,wheat,cereal,45067,59984,1.33
+2025,Bidar,wheat,cereal,45631,60739,1.33
+2026,Bidar,wheat,cereal,45144,58856,1.3
+2000,Bidar,tur,pulse,75188,46792,0.62
+2001,Bidar,tur,pulse,76929,48959,0.64
+2002,Bidar,tur,pulse,73318,44263,0.6
+2003,Bidar,tur,pulse,72998,45318,0.62
+2004,Bidar,tur,pulse,80603,56560,0.7
+2005,Bidar,tur,pulse,89663,75024,0.84
+2006,Bidar,tur,pulse,88855,78391,0.88
+2007,Bidar,tur,pulse,93355,89674,0.96
+2008,Bidar,tur,pulse,84327,69451,0.82
+2009,Bidar,tur,pulse,79254,60010,0.76
+2010,Bidar,tur,pulse,83267,65578,0.79
+2011,Bidar,tur,pulse,87278,79835,0.91
+2012,Bidar,tur,pulse,76792,51944,0.68
+2013,Bidar,tur,pulse,87116,75455,0.87
+2014,Bidar,tur,pulse,82016,65766,0.8
+2015,Bidar,tur,pulse,85430,73851,0.86
+2016,Bidar,tur,pulse,76587,52391,0.68
+2017,Bidar,tur,pulse,84531,69679,0.82
+2018,Bidar,tur,pulse,93008,100298,1.08
+2019,Bidar,tur,pulse,92491,96224,1.04
+2020,Bidar,tur,pulse,87099,83486,0.96
+2021,Bidar,tur,pulse,86132,75149,0.87
+2022,Bidar,tur,pulse,86363,82677,0.96
+2023,Bidar,tur,pulse,85990,76473,0.89
+2024,Bidar,tur,pulse,88038,83679,0.95
+2025,Bidar,tur,pulse,90440,83900,0.93
+2026,Bidar,tur,pulse,87369,84767,0.97
+2000,Chamarajanagara,rice,cereal,40684,148550,3.65
+2001,Chamarajanagara,rice,cereal,40632,153582,3.78
+2002,Chamarajanagara,rice,cereal,39951,155955,3.9
+2003,Chamarajanagara,rice,cereal,40154,162236,4.04
+2004,Chamarajanagara,rice,cereal,41180,165367,4.02
+2005,Chamarajanagara,rice,cereal,41590,175900,4.23
+2006,Chamarajanagara,rice,cereal,41525,181214,4.36
+2007,Chamarajanagara,rice,cereal,42264,182762,4.32
+2008,Chamarajanagara,rice,cereal,41651,180789,4.34
+2009,Chamarajanagara,rice,cereal,40710,161216,3.96
+2010,Chamarajanagara,rice,cereal,42798,190773,4.46
+2011,Chamarajanagara,rice,cereal,42476,171869,4.05
+2012,Chamarajanagara,rice,cereal,43214,201177,4.66
+2013,Chamarajanagara,rice,cereal,44169,202425,4.58
+2014,Chamarajanagara,rice,cereal,44276,219003,4.95
+2015,Chamarajanagara,rice,cereal,42282,186465,4.41
+2016,Chamarajanagara,rice,cereal,42069,184658,4.39
+2017,Chamarajanagara,rice,cereal,42941,206902,4.82
+2018,Chamarajanagara,rice,cereal,43932,191338,4.36
+2019,Chamarajanagara,rice,cereal,44737,226268,5.06
+2020,Chamarajanagara,rice,cereal,44273,216798,4.9
+2021,Chamarajanagara,rice,cereal,45957,250746,5.46
+2022,Chamarajanagara,rice,cereal,44711,219225,4.9
+2023,Chamarajanagara,rice,cereal,42765,193149,4.52
+2024,Chamarajanagara,rice,cereal,44516,217633,4.89
+2025,Chamarajanagara,rice,cereal,43371,211827,4.88
+2026,Chamarajanagara,rice,cereal,44253,224583,5.08
+2000,Chamarajanagara,ragi,cereal,84702,173740,2.05
+2001,Chamarajanagara,ragi,cereal,84039,167921,2.0
+2002,Chamarajanagara,ragi,cereal,80435,139591,1.74
+2003,Chamarajanagara,ragi,cereal,80961,152506,1.88
+2004,Chamarajanagara,ragi,cereal,85336,163276,1.91
+2005,Chamarajanagara,ragi,cereal,86829,165393,1.9
+2006,Chamarajanagara,ragi,cereal,86102,169328,1.97
+2007,Chamarajanagara,ragi,cereal,89133,201585,2.26
+2008,Chamarajanagara,ragi,cereal,85848,179374,2.09
+2009,Chamarajanagara,ragi,cereal,81029,147894,1.83
+2010,Chamarajanagara,ragi,cereal,90365,228892,2.53
+2011,Chamarajanagara,ragi,cereal,88436,196203,2.22
+2012,Chamarajanagara,ragi,cereal,91467,207897,2.27
+2013,Chamarajanagara,ragi,cereal,95508,257840,2.7
+2014,Chamarajanagara,ragi,cereal,95585,245353,2.57
+2015,Chamarajanagara,ragi,cereal,85843,172071,2.0
+2016,Chamarajanagara,ragi,cereal,84428,166983,1.98
+2017,Chamarajanagara,ragi,cereal,88080,195218,2.22
+2018,Chamarajanagara,ragi,cereal,92290,226931,2.46
+2019,Chamarajanagara,ragi,cereal,95629,244380,2.56
+2020,Chamarajanagara,ragi,cereal,93040,229187,2.46
+2021,Chamarajanagara,ragi,cereal,100490,269913,2.69
+2022,Chamarajanagara,ragi,cereal,94244,225588,2.39
+2023,Chamarajanagara,ragi,cereal,84729,179489,2.12
+2024,Chamarajanagara,ragi,cereal,92488,221277,2.39
+2025,Chamarajanagara,ragi,cereal,86720,193251,2.23
+2026,Chamarajanagara,ragi,cereal,90417,216394,2.39
+2000,Chamarajanagara,jowar,cereal,9691,11263,1.16
+2001,Chamarajanagara,jowar,cereal,9603,10416,1.08
+2002,Chamarajanagara,jowar,cereal,9141,9228,1.01
+2003,Chamarajanagara,jowar,cereal,9203,10032,1.09
+2004,Chamarajanagara,jowar,cereal,9755,12133,1.24
+2005,Chamarajanagara,jowar,cereal,9940,12231,1.23
+2006,Chamarajanagara,jowar,cereal,9844,12049,1.22
+2007,Chamarajanagara,jowar,cereal,10224,13871,1.36
+2008,Chamarajanagara,jowar,cereal,9803,12197,1.24
+2009,Chamarajanagara,jowar,cereal,9186,9776,1.06
+2010,Chamarajanagara,jowar,cereal,10368,14213,1.37
+2011,Chamarajanagara,jowar,cereal,10119,13729,1.36
+2012,Chamarajanagara,jowar,cereal,10500,15301,1.46
+2013,Chamarajanagara,jowar,cereal,11009,17230,1.57
+2014,Chamarajanagara,jowar,cereal,11014,18130,1.65
+2015,Chamarajanagara,jowar,cereal,9772,11001,1.13
+2016,Chamarajanagara,jowar,cereal,9588,12055,1.26
+2017,Chamarajanagara,jowar,cereal,10048,12576,1.25
+2018,Chamarajanagara,jowar,cereal,10578,15515,1.47
+2019,Chamarajanagara,jowar,cereal,10998,17223,1.57
+2020,Chamarajanagara,jowar,cereal,10665,15905,1.49
+2021,Chamarajanagara,jowar,cereal,11608,19677,1.7
+2022,Chamarajanagara,jowar,cereal,10810,16427,1.52
+2023,Chamarajanagara,jowar,cereal,9596,11327,1.18
+2024,Chamarajanagara,jowar,cereal,10578,16345,1.55
+2025,Chamarajanagara,jowar,cereal,9841,11969,1.22
+2026,Chamarajanagara,jowar,cereal,10306,15129,1.47
+2000,Chamarajanagara,maize,cereal,36344,142508,3.92
+2001,Chamarajanagara,maize,cereal,36155,144744,4.0
+2002,Chamarajanagara,maize,cereal,34983,116875,3.34
+2003,Chamarajanagara,maize,cereal,35191,137172,3.9
+2004,Chamarajanagara,maize,cereal,36685,147314,4.02
+2005,Chamarajanagara,maize,cereal,37216,162432,4.36
+2006,Chamarajanagara,maize,cereal,37005,149378,4.04
+2007,Chamarajanagara,maize,cereal,38050,164860,4.33
+2008,Chamarajanagara,maize,cereal,36985,152998,4.14
+2009,Chamarajanagara,maize,cereal,35407,136172,3.85
+2010,Chamarajanagara,maize,cereal,38558,188791,4.9
+2011,Chamarajanagara,maize,cereal,37946,165491,4.36
+2012,Chamarajanagara,maize,cereal,38990,199408,5.11
+2013,Chamarajanagara,maize,cereal,40372,224537,5.56
+2014,Chamarajanagara,maize,cereal,40431,202021,5.0
+2015,Chamarajanagara,maize,cereal,37208,166762,4.48
+2016,Chamarajanagara,maize,cereal,36768,152286,4.14
+2017,Chamarajanagara,maize,cereal,38020,172757,4.54
+2018,Chamarajanagara,maize,cereal,39458,186456,4.73
+2019,Chamarajanagara,maize,cereal,40606,215342,5.3
+2020,Chamarajanagara,maize,cereal,39773,204448,5.14
+2021,Chamarajanagara,maize,cereal,42294,243623,5.76
+2022,Chamarajanagara,maize,cereal,40240,213760,5.31
+2023,Chamarajanagara,maize,cereal,37094,160474,4.33
+2024,Chamarajanagara,maize,cereal,39718,192103,4.84
+2025,Chamarajanagara,maize,cereal,37823,178168,4.71
+2026,Chamarajanagara,maize,cereal,39090,183852,4.7
+2000,Chamarajanagara,tur,pulse,13661,10190,0.75
+2001,Chamarajanagara,tur,pulse,13572,9993,0.74
+2002,Chamarajanagara,tur,pulse,13061,9085,0.7
+2003,Chamarajanagara,tur,pulse,13142,9359,0.71
+2004,Chamarajanagara,tur,pulse,13776,10331,0.75
+2005,Chamarajanagara,tur,pulse,13996,10688,0.76
+2006,Chamarajanagara,tur,pulse,13898,11390,0.82
+2007,Chamarajanagara,tur,pulse,14339,11466,0.8
+2008,Chamarajanagara,tur,pulse,13874,11149,0.8
+2009,Chamarajanagara,tur,pulse,13189,9259,0.7
+2010,Chamarajanagara,tur,pulse,14534,13049,0.9
+2011,Chamarajanagara,tur,pulse,14263,12218,0.86
+2012,Chamarajanagara,tur,pulse,14704,12993,0.88
+2013,Chamarajanagara,tur,pulse,15289,14616,0.96
+2014,Chamarajanagara,tur,pulse,15307,13900,0.91
+2015,Chamarajanagara,tur,pulse,13915,11967,0.86
+2016,Chamarajanagara,tur,pulse,13718,11002,0.8
+2017,Chamarajanagara,tur,pulse,14248,11641,0.82
+2018,Chamarajanagara,tur,pulse,14858,14368,0.97
+2019,Chamarajanagara,tur,pulse,15343,15413,1.0
+2020,Chamarajanagara,tur,pulse,14978,14542,0.97
+2021,Chamarajanagara,tur,pulse,16052,18242,1.14
+2022,Chamarajanagara,tur,pulse,15162,16235,1.07
+2023,Chamarajanagara,tur,pulse,13804,11048,0.8
+2024,Chamarajanagara,tur,pulse,14923,13920,0.93
+2025,Chamarajanagara,tur,pulse,14102,11410,0.81
+2026,Chamarajanagara,tur,pulse,14638,14435,0.99
+2000,Chikkaballapura,rice,cereal,37903,133499,3.52
+2001,Chikkaballapura,rice,cereal,39649,162562,4.1
+2002,Chikkaballapura,rice,cereal,37857,141281,3.73
+2003,Chikkaballapura,rice,cereal,37447,137738,3.68
+2004,Chikkaballapura,rice,cereal,38367,146455,3.82
+2005,Chikkaballapura,rice,cereal,39281,163072,4.15
+2006,Chikkaballapura,rice,cereal,40084,166850,4.16
+2007,Chikkaballapura,rice,cereal,41049,172146,4.19
+2008,Chikkaballapura,rice,cereal,39491,160028,4.05
+2009,Chikkaballapura,rice,cereal,40285,181528,4.51
+2010,Chikkaballapura,rice,cereal,39675,167212,4.21
+2011,Chikkaballapura,rice,cereal,40340,170360,4.22
+2012,Chikkaballapura,rice,cereal,39555,169913,4.3
+2013,Chikkaballapura,rice,cereal,39246,159798,4.07
+2014,Chikkaballapura,rice,cereal,41765,191163,4.58
+2015,Chikkaballapura,rice,cereal,39427,153892,3.9
+2016,Chikkaballapura,rice,cereal,38966,144787,3.72
+2017,Chikkaballapura,rice,cereal,40167,171618,4.27
+2018,Chikkaballapura,rice,cereal,41721,194253,4.66
+2019,Chikkaballapura,rice,cereal,41857,185216,4.43
+2020,Chikkaballapura,rice,cereal,42130,209883,4.98
+2021,Chikkaballapura,rice,cereal,42353,211754,5.0
+2022,Chikkaballapura,rice,cereal,40877,195000,4.77
+2023,Chikkaballapura,rice,cereal,40206,169393,4.21
+2024,Chikkaballapura,rice,cereal,43067,220159,5.11
+2025,Chikkaballapura,rice,cereal,43097,229695,5.33
+2026,Chikkaballapura,rice,cereal,42443,201436,4.75
+2000,Chikkaballapura,ragi,cereal,68617,137032,2.0
+2001,Chikkaballapura,ragi,cereal,75474,177703,2.35
+2002,Chikkaballapura,ragi,cereal,67722,117090,1.73
+2003,Chikkaballapura,ragi,cereal,65679,111270,1.69
+2004,Chikkaballapura,ragi,cereal,69124,136181,1.97
+2005,Chikkaballapura,ragi,cereal,72547,159970,2.21
+2006,Chikkaballapura,ragi,cereal,75514,182724,2.42
+2007,Chikkaballapura,ragi,cereal,79150,188252,2.38
+2008,Chikkaballapura,ragi,cereal,72360,162501,2.25
+2009,Chikkaballapura,ragi,cereal,75288,183332,2.44
+2010,Chikkaballapura,ragi,cereal,72419,164712,2.27
+2011,Chikkaballapura,ragi,cereal,74812,180102,2.41
+2012,Chikkaballapura,ragi,cereal,71219,148096,2.08
+2013,Chikkaballapura,ragi,cereal,69590,144764,2.08
+2014,Chikkaballapura,ragi,cereal,79642,201681,2.53
+2015,Chikkaballapura,ragi,cereal,69634,143669,2.06
+2016,Chikkaballapura,ragi,cereal,67380,128526,1.91
+2017,Chikkaballapura,ragi,cereal,71988,147802,2.05
+2018,Chikkaballapura,ragi,cereal,78056,208206,2.67
+2019,Chikkaballapura,ragi,cereal,78263,202289,2.58
+2020,Chikkaballapura,ragi,cereal,79040,211441,2.68
+2021,Chikkaballapura,ragi,cereal,79610,213323,2.68
+2022,Chikkaballapura,ragi,cereal,73163,171567,2.34
+2023,Chikkaballapura,ragi,cereal,70038,150605,2.15
+2024,Chikkaballapura,ragi,cereal,81504,247798,3.04
+2025,Chikkaballapura,ragi,cereal,81277,215655,2.65
+2026,Chikkaballapura,ragi,cereal,78221,205930,2.63
+2000,Chikkaballapura,jowar,cereal,6937,8124,1.17
+2001,Chikkaballapura,jowar,cereal,7707,10945,1.42
+2002,Chikkaballapura,jowar,cereal,6830,7303,1.07
+2003,Chikkaballapura,jowar,cereal,6597,6910,1.05
+2004,Chikkaballapura,jowar,cereal,6982,7840,1.12
+2005,Chikkaballapura,jowar,cereal,7364,10435,1.42
+2006,Chikkaballapura,jowar,cereal,7695,11370,1.48
+2007,Chikkaballapura,jowar,cereal,8102,11917,1.47
+2008,Chikkaballapura,jowar,cereal,7334,9762,1.33
+2009,Chikkaballapura,jowar,cereal,7660,10031,1.31
+2010,Chikkaballapura,jowar,cereal,7334,9561,1.3
+2011,Chikkaballapura,jowar,cereal,7600,11275,1.48
+2012,Chikkaballapura,jowar,cereal,7192,8937,1.24
+2013,Chikkaballapura,jowar,cereal,7006,7739,1.1
+2014,Chikkaballapura,jowar,cereal,8135,13259,1.63
+2015,Chikkaballapura,jowar,cereal,7004,8011,1.14
+2016,Chikkaballapura,jowar,cereal,6747,7611,1.13
+2017,Chikkaballapura,jowar,cereal,7263,9714,1.34
+2018,Chikkaballapura,jowar,cereal,7944,12383,1.56
+2019,Chikkaballapura,jowar,cereal,7964,12170,1.53
+2020,Chikkaballapura,jowar,cereal,8048,13170,1.64
+2021,Chikkaballapura,jowar,cereal,8109,12863,1.59
+2022,Chikkaballapura,jowar,cereal,7380,9877,1.34
+2023,Chikkaballapura,jowar,cereal,7024,8572,1.22
+2024,Chikkaballapura,jowar,cereal,8313,14270,1.72
+2025,Chikkaballapura,jowar,cereal,8284,13864,1.67
+2026,Chikkaballapura,jowar,cereal,7937,12496,1.57
+2000,Chikkaballapura,maize,cereal,28181,98314,3.49
+2001,Chikkaballapura,maize,cereal,30385,128728,4.24
+2002,Chikkaballapura,maize,cereal,27948,92086,3.29
+2003,Chikkaballapura,maize,cereal,27324,97894,3.58
+2004,Chikkaballapura,maize,cereal,28444,109397,3.85
+2005,Chikkaballapura,maize,cereal,29557,112520,3.81
+2006,Chikkaballapura,maize,cereal,30525,139223,4.56
+2007,Chikkaballapura,maize,cereal,31706,146212,4.61
+2008,Chikkaballapura,maize,cereal,29574,122651,4.15
+2009,Chikkaballapura,maize,cereal,30530,126001,4.13
+2010,Chikkaballapura,maize,cereal,29644,114045,3.85
+2011,Chikkaballapura,maize,cereal,30430,138080,4.54
+2012,Chikkaballapura,maize,cereal,29314,119849,4.09
+2013,Chikkaballapura,maize,cereal,28822,105952,3.68
+2014,Chikkaballapura,maize,cereal,32041,155677,4.86
+2015,Chikkaballapura,maize,cereal,28887,104289,3.61
+2016,Chikkaballapura,maize,cereal,28197,98170,3.48
+2017,Chikkaballapura,maize,cereal,29686,119375,4.02
+2018,Chikkaballapura,maize,cereal,31639,140292,4.43
+2019,Chikkaballapura,maize,cereal,31730,152668,4.81
+2020,Chikkaballapura,maize,cereal,32003,166915,5.22
+2021,Chikkaballapura,maize,cereal,32209,150713,4.68
+2022,Chikkaballapura,maize,cereal,30187,139326,4.62
+2023,Chikkaballapura,maize,cereal,29220,127094,4.35
+2024,Chikkaballapura,maize,cereal,32888,182695,5.56
+2025,Chikkaballapura,maize,cereal,32841,167192,5.09
+2026,Chikkaballapura,maize,cereal,31896,172945,5.42
+2000,Chikkaballapura,tur,pulse,11752,7641,0.65
+2001,Chikkaballapura,tur,pulse,12798,9284,0.73
+2002,Chikkaballapura,tur,pulse,11627,6844,0.59
+2003,Chikkaballapura,tur,pulse,11322,6792,0.6
+2004,Chikkaballapura,tur,pulse,11850,6621,0.56
+2005,Chikkaballapura,tur,pulse,12375,8414,0.68
+2006,Chikkaballapura,tur,pulse,12831,9838,0.77
+2007,Chikkaballapura,tur,pulse,13388,11857,0.89
+2008,Chikkaballapura,tur,pulse,12363,8922,0.72
+2009,Chikkaballapura,tur,pulse,12813,9715,0.76
+2010,Chikkaballapura,tur,pulse,12382,9292,0.75
+2011,Chikkaballapura,tur,pulse,12751,10561,0.83
+2012,Chikkaballapura,tur,pulse,12211,8803,0.72
+2013,Chikkaballapura,tur,pulse,11969,7837,0.65
+2014,Chikkaballapura,tur,pulse,13500,12171,0.9
+2015,Chikkaballapura,tur,pulse,11986,8272,0.69
+2016,Chikkaballapura,tur,pulse,11649,7236,0.62
+2017,Chikkaballapura,tur,pulse,12354,8715,0.71
+2018,Chikkaballapura,tur,pulse,13281,10709,0.81
+2019,Chikkaballapura,tur,pulse,13318,11787,0.89
+2020,Chikkaballapura,tur,pulse,13441,11808,0.88
+2021,Chikkaballapura,tur,pulse,13533,13202,0.98
+2022,Chikkaballapura,tur,pulse,12559,10666,0.85
+2023,Chikkaballapura,tur,pulse,12090,8510,0.7
+2024,Chikkaballapura,tur,pulse,13836,13069,0.94
+2025,Chikkaballapura,tur,pulse,13807,13337,0.97
+2026,Chikkaballapura,tur,pulse,13349,11545,0.86
+2000,Chikkamagaluru,rice,cereal,75497,314638,4.17
+2001,Chikkamagaluru,rice,cereal,73121,299313,4.09
+2002,Chikkamagaluru,rice,cereal,76306,345245,4.52
+2003,Chikkamagaluru,rice,cereal,73749,275617,3.74
+2004,Chikkamagaluru,rice,cereal,78077,349734,4.48
+2005,Chikkamagaluru,rice,cereal,75889,326049,4.3
+2006,Chikkamagaluru,rice,cereal,75052,327392,4.36
+2007,Chikkamagaluru,rice,cereal,75263,317472,4.22
+2008,Chikkamagaluru,rice,cereal,78040,367838,4.71
+2009,Chikkamagaluru,rice,cereal,75912,337742,4.45
+2010,Chikkamagaluru,rice,cereal,76724,342901,4.47
+2011,Chikkamagaluru,rice,cereal,78003,370577,4.75
+2012,Chikkamagaluru,rice,cereal,76904,352679,4.59
+2013,Chikkamagaluru,rice,cereal,78555,377927,4.81
+2014,Chikkamagaluru,rice,cereal,76043,370404,4.87
+2015,Chikkamagaluru,rice,cereal,76211,365479,4.8
+2016,Chikkamagaluru,rice,cereal,74807,315942,4.22
+2017,Chikkamagaluru,rice,cereal,79814,401043,5.02
+2018,Chikkamagaluru,rice,cereal,80075,409512,5.11
+2019,Chikkamagaluru,rice,cereal,81756,427334,5.23
+2020,Chikkamagaluru,rice,cereal,78362,367175,4.69
+2021,Chikkamagaluru,rice,cereal,81984,379698,4.63
+2022,Chikkamagaluru,rice,cereal,79233,397625,5.02
+2023,Chikkamagaluru,rice,cereal,76748,352387,4.59
+2024,Chikkamagaluru,rice,cereal,80666,416355,5.16
+2025,Chikkamagaluru,rice,cereal,85642,501176,5.85
+2026,Chikkamagaluru,rice,cereal,78090,379394,4.86
+2000,Chikkamagaluru,ragi,cereal,23420,48164,2.06
+2001,Chikkamagaluru,ragi,cereal,21695,37467,1.73
+2002,Chikkamagaluru,ragi,cereal,23746,49986,2.11
+2003,Chikkamagaluru,ragi,cereal,21899,39512,1.8
+2004,Chikkamagaluru,ragi,cereal,24725,55382,2.24
+2005,Chikkamagaluru,ragi,cereal,23129,50032,2.16
+2006,Chikkamagaluru,ragi,cereal,22450,40708,1.81
+2007,Chikkamagaluru,ragi,cereal,22482,43746,1.95
+2008,Chikkamagaluru,ragi,cereal,24255,57591,2.37
+2009,Chikkamagaluru,ragi,cereal,22700,44393,1.96
+2010,Chikkamagaluru,ragi,cereal,23139,50202,2.17
+2011,Chikkamagaluru,ragi,cereal,23896,52056,2.18
+2012,Chikkamagaluru,ragi,cereal,23039,46321,2.01
+2013,Chikkamagaluru,ragi,cereal,24048,54457,2.26
+2014,Chikkamagaluru,ragi,cereal,22232,42493,1.91
+2015,Chikkamagaluru,ragi,cereal,22235,42820,1.93
+2016,Chikkamagaluru,ragi,cereal,21170,37200,1.76
+2017,Chikkamagaluru,ragi,cereal,24457,56955,2.33
+2018,Chikkamagaluru,ragi,cereal,24523,56313,2.3
+2019,Chikkamagaluru,ragi,cereal,25553,64771,2.53
+2020,Chikkamagaluru,ragi,cereal,23138,49381,2.13
+2021,Chikkamagaluru,ragi,cereal,25485,59257,2.33
+2022,Chikkamagaluru,ragi,cereal,23507,48660,2.07
+2023,Chikkamagaluru,ragi,cereal,21709,39143,1.8
+2024,Chikkamagaluru,ragi,cereal,24257,56781,2.34
+2025,Chikkamagaluru,ragi,cereal,27523,81393,2.96
+2026,Chikkamagaluru,ragi,cereal,22286,40060,1.8
+2000,Chikkamagaluru,jowar,cereal,6631,10478,1.58
+2001,Chikkamagaluru,jowar,cereal,6088,8102,1.33
+2002,Chikkamagaluru,jowar,cereal,6727,10764,1.6
+2003,Chikkamagaluru,jowar,cereal,6147,8480,1.38
+2004,Chikkamagaluru,jowar,cereal,7028,11368,1.62
+2005,Chikkamagaluru,jowar,cereal,6526,10184,1.56
+2006,Chikkamagaluru,jowar,cereal,6311,8368,1.33
+2007,Chikkamagaluru,jowar,cereal,6318,9324,1.48
+2008,Chikkamagaluru,jowar,cereal,6870,11566,1.68
+2009,Chikkamagaluru,jowar,cereal,6381,9216,1.44
+2010,Chikkamagaluru,jowar,cereal,6515,9769,1.5
+2011,Chikkamagaluru,jowar,cereal,6749,11159,1.65
+2012,Chikkamagaluru,jowar,cereal,6478,9767,1.51
+2013,Chikkamagaluru,jowar,cereal,6791,11467,1.69
+2014,Chikkamagaluru,jowar,cereal,6220,8693,1.4
+2015,Chikkamagaluru,jowar,cereal,6218,8654,1.39
+2016,Chikkamagaluru,jowar,cereal,5882,7526,1.28
+2017,Chikkamagaluru,jowar,cereal,6908,11415,1.65
+2018,Chikkamagaluru,jowar,cereal,6926,11681,1.69
+2019,Chikkamagaluru,jowar,cereal,7245,13714,1.89
+2020,Chikkamagaluru,jowar,cereal,6487,10475,1.61
+2021,Chikkamagaluru,jowar,cereal,7219,13225,1.83
+2022,Chikkamagaluru,jowar,cereal,6597,10648,1.61
+2023,Chikkamagaluru,jowar,cereal,6032,8022,1.33
+2024,Chikkamagaluru,jowar,cereal,6826,11649,1.71
+2025,Chikkamagaluru,jowar,cereal,7845,16665,2.12
+2026,Chikkamagaluru,jowar,cereal,6204,8534,1.38
+2000,Chikkamagaluru,maize,cereal,55420,245165,4.42
+2001,Chikkamagaluru,maize,cereal,52258,228934,4.38
+2002,Chikkamagaluru,maize,cereal,56122,271468,4.84
+2003,Chikkamagaluru,maize,cereal,52733,205781,3.9
+2004,Chikkamagaluru,maize,cereal,58039,304126,5.24
+2005,Chikkamagaluru,maize,cereal,55116,240998,4.37
+2006,Chikkamagaluru,maize,cereal,53899,234364,4.35
+2007,Chikkamagaluru,maize,cereal,54006,223608,4.14
+2008,Chikkamagaluru,maize,cereal,57354,294316,5.13
+2009,Chikkamagaluru,maize,cereal,54506,262997,4.83
+2010,Chikkamagaluru,maize,cereal,55372,259179,4.68
+2011,Chikkamagaluru,maize,cereal,56827,303112,5.33
+2012,Chikkamagaluru,maize,cereal,55280,253406,4.58
+2013,Chikkamagaluru,maize,cereal,57205,288657,5.05
+2014,Chikkamagaluru,maize,cereal,53872,230045,4.27
+2015,Chikkamagaluru,maize,cereal,53925,235480,4.37
+2016,Chikkamagaluru,maize,cereal,51991,224217,4.31
+2017,Chikkamagaluru,maize,cereal,58156,322336,5.54
+2018,Chikkamagaluru,maize,cereal,58326,303108,5.2
+2019,Chikkamagaluru,maize,cereal,60290,314673,5.22
+2020,Chikkamagaluru,maize,cereal,55843,292716,5.24
+2021,Chikkamagaluru,maize,cereal,60258,352447,5.85
+2022,Chikkamagaluru,maize,cereal,56624,297424,5.25
+2023,Chikkamagaluru,maize,cereal,53325,238821,4.48
+2024,Chikkamagaluru,maize,cereal,58114,320704,5.52
+2025,Chikkamagaluru,maize,cereal,64240,420406,6.54
+2026,Chikkamagaluru,maize,cereal,54541,260888,4.78
+2000,Chikkamagaluru,tur,pulse,6914,5150,0.74
+2001,Chikkamagaluru,tur,pulse,6462,4417,0.68
+2002,Chikkamagaluru,tur,pulse,7006,5528,0.79
+2003,Chikkamagaluru,tur,pulse,6522,4830,0.74
+2004,Chikkamagaluru,tur,pulse,7270,6687,0.92
+2005,Chikkamagaluru,tur,pulse,6852,5406,0.79
+2006,Chikkamagaluru,tur,pulse,6676,4919,0.74
+2007,Chikkamagaluru,tur,pulse,6687,4779,0.71
+2008,Chikkamagaluru,tur,pulse,7158,6074,0.85
+2009,Chikkamagaluru,tur,pulse,6751,5151,0.76
+2010,Chikkamagaluru,tur,pulse,6869,4836,0.7
+2011,Chikkamagaluru,tur,pulse,7072,5600,0.79
+2012,Chikkamagaluru,tur,pulse,6849,4820,0.7
+2013,Chikkamagaluru,tur,pulse,7118,6015,0.84
+2014,Chikkamagaluru,tur,pulse,6642,5136,0.77
+2015,Chikkamagaluru,tur,pulse,6645,5356,0.81
+2016,Chikkamagaluru,tur,pulse,6367,3921,0.62
+2017,Chikkamagaluru,tur,pulse,7238,6497,0.9
+2018,Chikkamagaluru,tur,pulse,7258,6606,0.91
+2019,Chikkamagaluru,tur,pulse,7533,6735,0.89
+2020,Chikkamagaluru,tur,pulse,6898,5344,0.77
+2021,Chikkamagaluru,tur,pulse,7521,6584,0.88
+2022,Chikkamagaluru,tur,pulse,7002,5835,0.83
+2023,Chikkamagaluru,tur,pulse,6530,4626,0.71
+2024,Chikkamagaluru,tur,pulse,7205,6520,0.9
+2025,Chikkamagaluru,tur,pulse,8070,9043,1.12
+2026,Chikkamagaluru,tur,pulse,6691,5136,0.77
+2000,Chitradurga,rice,cereal,48685,199454,4.1
+2001,Chitradurga,rice,cereal,46704,177349,3.8
+2002,Chitradurga,rice,cereal,46770,184578,3.95
+2003,Chitradurga,rice,cereal,46614,183653,3.94
+2004,Chitradurga,rice,cereal,48369,214748,4.44
+2005,Chitradurga,rice,cereal,49784,217755,4.37
+2006,Chitradurga,rice,cereal,50092,216329,4.32
+2007,Chitradurga,rice,cereal,49707,230801,4.64
+2008,Chitradurga,rice,cereal,47347,197157,4.16
+2009,Chitradurga,rice,cereal,49453,216638,4.38
+2010,Chitradurga,rice,cereal,49365,228995,4.64
+2011,Chitradurga,rice,cereal,51173,248382,4.85
+2012,Chitradurga,rice,cereal,47599,195023,4.1
+2013,Chitradurga,rice,cereal,52293,270938,5.18
+2014,Chitradurga,rice,cereal,49075,237404,4.84
+2015,Chitradurga,rice,cereal,49831,229985,4.62
+2016,Chitradurga,rice,cereal,48426,219224,4.53
+2017,Chitradurga,rice,cereal,51727,260228,5.03
+2018,Chitradurga,rice,cereal,50492,240766,4.77
+2019,Chitradurga,rice,cereal,54002,314058,5.82
+2020,Chitradurga,rice,cereal,51790,249905,4.83
+2021,Chitradurga,rice,cereal,51971,262688,5.05
+2022,Chitradurga,rice,cereal,55746,321941,5.78
+2023,Chitradurga,rice,cereal,50485,247428,4.9
+2024,Chitradurga,rice,cereal,52636,284814,5.41
+2025,Chitradurga,rice,cereal,51466,268536,5.22
+2026,Chitradurga,rice,cereal,51342,250255,4.87
+2000,Chitradurga,jowar,cereal,128469,173540,1.35
+2001,Chitradurga,jowar,cereal,115080,114624,1.0
+2002,Chitradurga,jowar,cereal,114773,121366,1.06
+2003,Chitradurga,jowar,cereal,113043,117211,1.04
+2004,Chitradurga,jowar,cereal,123531,152772,1.24
+2005,Chitradurga,jowar,cereal,131839,185479,1.41
+2006,Chitradurga,jowar,cereal,133078,204060,1.53
+2007,Chitradurga,jowar,cereal,129890,185054,1.42
+2008,Chitradurga,jowar,cereal,114074,129101,1.13
+2009,Chitradurga,jowar,cereal,126803,171893,1.36
+2010,Chitradurga,jowar,cereal,125510,151508,1.21
+2011,Chitradurga,jowar,cereal,136336,215014,1.58
+2012,Chitradurga,jowar,cereal,112763,117855,1.05
+2013,Chitradurga,jowar,cereal,142031,233985,1.65
+2014,Chitradurga,jowar,cereal,120734,136833,1.13
+2015,Chitradurga,jowar,cereal,124837,156202,1.25
+2016,Chitradurga,jowar,cereal,115127,113550,0.99
+2017,Chitradurga,jowar,cereal,135492,208416,1.54
+2018,Chitradurga,jowar,cereal,126866,177217,1.4
+2019,Chitradurga,jowar,cereal,148567,265900,1.79
+2020,Chitradurga,jowar,cereal,133699,209945,1.57
+2021,Chitradurga,jowar,cereal,134128,203321,1.52
+2022,Chitradurga,jowar,cereal,157521,318978,2.02
+2023,Chitradurga,jowar,cereal,123171,161673,1.31
+2024,Chitradurga,jowar,cereal,136183,221277,1.62
+2025,Chitradurga,jowar,cereal,127980,188247,1.47
+2026,Chitradurga,jowar,cereal,126457,168158,1.33
+2000,Chitradurga,maize,cereal,65366,362691,5.55
+2001,Chitradurga,maize,cereal,60597,283741,4.68
+2002,Chitradurga,maize,cereal,60561,274420,4.53
+2003,Chitradurga,maize,cereal,60011,269060,4.48
+2004,Chitradurga,maize,cereal,63881,321293,5.03
+2005,Chitradurga,maize,cereal,66963,359336,5.37
+2006,Chitradurga,maize,cereal,67487,400390,5.93
+2007,Chitradurga,maize,cereal,66409,353560,5.32
+2008,Chitradurga,maize,cereal,60762,268646,4.42
+2009,Chitradurga,maize,cereal,65443,345749,5.28
+2010,Chitradurga,maize,cereal,65050,359867,5.53
+2011,Chitradurga,maize,cereal,69043,414395,6.0
+2012,Chitradurga,maize,cereal,60589,297964,4.92
+2013,Chitradurga,maize,cereal,71255,478698,6.72
+2014,Chitradurga,maize,cereal,63625,360834,5.67
+2015,Chitradurga,maize,cereal,65185,374715,5.75
+2016,Chitradurga,maize,cereal,61747,314841,5.1
+2017,Chitradurga,maize,cereal,69191,426854,6.17
+2018,Chitradurga,maize,cereal,66145,393739,5.95
+2019,Chitradurga,maize,cereal,74073,532786,7.19
+2020,Chitradurga,maize,cereal,68769,425960,6.19
+2021,Chitradurga,maize,cereal,69000,427024,6.19
+2022,Chitradurga,maize,cereal,77539,589081,7.6
+2023,Chitradurga,maize,cereal,65186,366634,5.62
+2024,Chitradurga,maize,cereal,69970,460997,6.59
+2025,Chitradurga,maize,cereal,67077,419613,6.26
+2026,Chitradurga,maize,cereal,66602,415481,6.24
+2000,Chitradurga,wheat,cereal,36060,43706,1.21
+2001,Chitradurga,wheat,cereal,34989,40309,1.15
+2002,Chitradurga,wheat,cereal,35061,40413,1.15
+2003,Chitradurga,wheat,cereal,35009,41710,1.19
+2004,Chitradurga,wheat,cereal,36025,46221,1.28
+2005,Chitradurga,wheat,cereal,36851,49354,1.34
+2006,Chitradurga,wheat,cereal,37059,48444,1.31
+2007,Chitradurga,wheat,cereal,36879,48839,1.32
+2008,Chitradurga,wheat,cereal,35596,41798,1.17
+2009,Chitradurga,wheat,cereal,36808,46441,1.26
+2010,Chitradurga,wheat,cereal,36794,51049,1.39
+2011,Chitradurga,wheat,cereal,37840,51925,1.37
+2012,Chitradurga,wheat,cereal,35879,41915,1.17
+2013,Chitradurga,wheat,cereal,38536,56069,1.45
+2014,Chitradurga,wheat,cereal,36774,48981,1.33
+2015,Chitradurga,wheat,cereal,37232,50155,1.35
+2016,Chitradurga,wheat,cereal,36483,48772,1.34
+2017,Chitradurga,wheat,cereal,38362,59664,1.56
+2018,Chitradurga,wheat,cereal,37707,54304,1.44
+2019,Chitradurga,wheat,cereal,39703,62451,1.57
+2020,Chitradurga,wheat,cereal,38503,57855,1.5
+2021,Chitradurga,wheat,cereal,38640,60785,1.57
+2022,Chitradurga,wheat,cereal,40784,68792,1.69
+2023,Chitradurga,wheat,cereal,37881,57326,1.51
+2024,Chitradurga,wheat,cereal,39118,62283,1.59
+2025,Chitradurga,wheat,cereal,38500,54273,1.41
+2026,Chitradurga,wheat,cereal,38466,60015,1.56
+2000,Chitradurga,tur,pulse,90507,69443,0.77
+2001,Chitradurga,tur,pulse,82951,57006,0.69
+2002,Chitradurga,tur,pulse,82846,48666,0.59
+2003,Chitradurga,tur,pulse,81929,54225,0.66
+2004,Chitradurga,tur,pulse,87972,67744,0.77
+2005,Chitradurga,tur,pulse,92774,81768,0.88
+2006,Chitradurga,tur,pulse,93549,81843,0.87
+2007,Chitradurga,tur,pulse,91802,74079,0.81
+2008,Chitradurga,tur,pulse,82863,57970,0.7
+2009,Chitradurga,tur,pulse,90182,73417,0.81
+2010,Chitradurga,tur,pulse,89515,68736,0.77
+2011,Chitradurga,tur,pulse,95751,78708,0.82
+2012,Chitradurga,tur,pulse,82394,54925,0.67
+2013,Chitradurga,tur,pulse,99133,100234,1.01
+2014,Chitradurga,tur,pulse,87073,66562,0.76
+2015,Chitradurga,tur,pulse,89479,69655,0.78
+2016,Chitradurga,tur,pulse,84018,57468,0.68
+2017,Chitradurga,tur,pulse,95686,87205,0.91
+2018,Chitradurga,tur,pulse,90842,76686,0.84
+2019,Chitradurga,tur,pulse,103272,120107,1.16
+2020,Chitradurga,tur,pulse,94873,86301,0.91
+2021,Chitradurga,tur,pulse,95187,86408,0.91
+2022,Chitradurga,tur,pulse,108579,125675,1.16
+2023,Chitradurga,tur,pulse,89085,71840,0.81
+2024,Chitradurga,tur,pulse,96565,94938,0.98
+2025,Chitradurga,tur,pulse,91963,77533,0.84
+2026,Chitradurga,tur,pulse,91164,68209,0.75
+2000,Dakshina Kannada,rice,cereal,111453,410942,3.69
+2001,Dakshina Kannada,rice,cereal,112957,445217,3.94
+2002,Dakshina Kannada,rice,cereal,108754,381558,3.51
+2003,Dakshina Kannada,rice,cereal,111802,427275,3.82
+2004,Dakshina Kannada,rice,cereal,112087,428020,3.82
+2005,Dakshina Kannada,rice,cereal,109026,363540,3.33
+2006,Dakshina Kannada,rice,cereal,113902,408161,3.58
+2007,Dakshina Kannada,rice,cereal,112924,447056,3.96
+2008,Dakshina Kannada,rice,cereal,114555,450480,3.93
+2009,Dakshina Kannada,rice,cereal,112956,441247,3.91
+2010,Dakshina Kannada,rice,cereal,113292,429720,3.79
+2011,Dakshina Kannada,rice,cereal,114448,450095,3.93
+2012,Dakshina Kannada,rice,cereal,109798,396826,3.61
+2013,Dakshina Kannada,rice,cereal,117867,497369,4.22
+2014,Dakshina Kannada,rice,cereal,115070,437757,3.8
+2015,Dakshina Kannada,rice,cereal,114481,441514,3.86
+2016,Dakshina Kannada,rice,cereal,113979,452661,3.97
+2017,Dakshina Kannada,rice,cereal,119343,536473,4.5
+2018,Dakshina Kannada,rice,cereal,115605,478743,4.14
+2019,Dakshina Kannada,rice,cereal,124545,584674,4.69
+2020,Dakshina Kannada,rice,cereal,117624,514419,4.37
+2021,Dakshina Kannada,rice,cereal,118621,512729,4.32
+2022,Dakshina Kannada,rice,cereal,118777,519443,4.37
+2023,Dakshina Kannada,rice,cereal,119001,486266,4.09
+2024,Dakshina Kannada,rice,cereal,122517,603344,4.92
+2025,Dakshina Kannada,rice,cereal,124073,566369,4.56
+2026,Dakshina Kannada,rice,cereal,118964,489483,4.11
+2000,Dakshina Kannada,ragi,cereal,1529,3045,1.99
+2001,Dakshina Kannada,ragi,cereal,1567,3511,2.24
+2002,Dakshina Kannada,ragi,cereal,1433,2395,1.67
+2003,Dakshina Kannada,ragi,cereal,1518,3051,2.01
+2004,Dakshina Kannada,ragi,cereal,1519,3063,2.02
+2005,Dakshina Kannada,ragi,cereal,1419,2464,1.74
+2006,Dakshina Kannada,ragi,cereal,1559,3237,2.08
+2007,Dakshina Kannada,ragi,cereal,1522,3245,2.13
+2008,Dakshina Kannada,ragi,cereal,1564,3478,2.22
+2009,Dakshina Kannada,ragi,cereal,1508,3072,2.04
+2010,Dakshina Kannada,ragi,cereal,1511,3202,2.12
+2011,Dakshina Kannada,ragi,cereal,1539,3146,2.04
+2012,Dakshina Kannada,ragi,cereal,1391,2291,1.65
+2013,Dakshina Kannada,ragi,cereal,1627,3935,2.42
+2014,Dakshina Kannada,ragi,cereal,1536,3126,2.04
+2015,Dakshina Kannada,ragi,cereal,1510,3080,2.04
+2016,Dakshina Kannada,ragi,cereal,1488,2773,1.86
+2017,Dakshina Kannada,ragi,cereal,1642,4202,2.56
+2018,Dakshina Kannada,ragi,cereal,1522,3042,2.0
+2019,Dakshina Kannada,ragi,cereal,1785,5228,2.93
+2020,Dakshina Kannada,ragi,cereal,1569,3604,2.3
+2021,Dakshina Kannada,ragi,cereal,1591,3563,2.24
+2022,Dakshina Kannada,ragi,cereal,1589,3549,2.23
+2023,Dakshina Kannada,ragi,cereal,1588,3515,2.21
+2024,Dakshina Kannada,ragi,cereal,1687,4247,2.52
+2025,Dakshina Kannada,ragi,cereal,1727,4604,2.67
+2026,Dakshina Kannada,ragi,cereal,1565,3500,2.24
+2000,Dakshina Kannada,maize,cereal,2544,9574,3.76
+2001,Dakshina Kannada,maize,cereal,2596,10205,3.93
+2002,Dakshina Kannada,maize,cereal,2423,8366,3.45
+2003,Dakshina Kannada,maize,cereal,2536,9660,3.81
+2004,Dakshina Kannada,maize,cereal,2539,9903,3.9
+2005,Dakshina Kannada,maize,cereal,2411,8535,3.54
+2006,Dakshina Kannada,maize,cereal,2596,10630,4.09
+2007,Dakshina Kannada,maize,cereal,2550,9321,3.66
+2008,Dakshina Kannada,maize,cereal,2607,11020,4.23
+2009,Dakshina Kannada,maize,cereal,2537,10118,3.99
+2010,Dakshina Kannada,maize,cereal,2543,10095,3.97
+2011,Dakshina Kannada,maize,cereal,2581,10614,4.11
+2012,Dakshina Kannada,maize,cereal,2390,8585,3.59
+2013,Dakshina Kannada,maize,cereal,2701,11830,4.38
+2014,Dakshina Kannada,maize,cereal,2583,10458,4.05
+2015,Dakshina Kannada,maize,cereal,2552,10863,4.26
+2016,Dakshina Kannada,maize,cereal,2525,10225,4.05
+2017,Dakshina Kannada,maize,cereal,2729,13581,4.98
+2018,Dakshina Kannada,maize,cereal,2575,10453,4.06
+2019,Dakshina Kannada,maize,cereal,2919,15976,5.47
+2020,Dakshina Kannada,maize,cereal,2639,11662,4.42
+2021,Dakshina Kannada,maize,cereal,2671,12577,4.71
+2022,Dakshina Kannada,maize,cereal,2670,12475,4.67
+2023,Dakshina Kannada,maize,cereal,2671,10687,4.0
+2024,Dakshina Kannada,maize,cereal,2803,13199,4.71
+2025,Dakshina Kannada,maize,cereal,2856,15360,5.38
+2026,Dakshina Kannada,maize,cereal,2648,11043,4.17
+2000,Dakshina Kannada,tur,pulse,2572,1964,0.76
+2001,Dakshina Kannada,tur,pulse,2630,2008,0.76
+2002,Dakshina Kannada,tur,pulse,2430,1623,0.67
+2003,Dakshina Kannada,tur,pulse,2558,1693,0.66
+2004,Dakshina Kannada,tur,pulse,2561,1816,0.71
+2005,Dakshina Kannada,tur,pulse,2413,1508,0.63
+2006,Dakshina Kannada,tur,pulse,2624,1846,0.7
+2007,Dakshina Kannada,tur,pulse,2569,1845,0.72
+2008,Dakshina Kannada,tur,pulse,2634,2001,0.76
+2009,Dakshina Kannada,tur,pulse,2551,1962,0.77
+2010,Dakshina Kannada,tur,pulse,2556,1968,0.77
+2011,Dakshina Kannada,tur,pulse,2599,1924,0.74
+2012,Dakshina Kannada,tur,pulse,2378,1570,0.66
+2013,Dakshina Kannada,tur,pulse,2734,2381,0.87
+2014,Dakshina Kannada,tur,pulse,2597,1930,0.74
+2015,Dakshina Kannada,tur,pulse,2561,2038,0.8
+2016,Dakshina Kannada,tur,pulse,2528,1858,0.73
+2017,Dakshina Kannada,tur,pulse,2761,2322,0.84
+2018,Dakshina Kannada,tur,pulse,2582,2067,0.8
+2019,Dakshina Kannada,tur,pulse,2977,3189,1.07
+2020,Dakshina Kannada,tur,pulse,2654,2101,0.79
+2021,Dakshina Kannada,tur,pulse,2689,2252,0.84
+2022,Dakshina Kannada,tur,pulse,2686,2358,0.88
+2023,Dakshina Kannada,tur,pulse,2686,2233,0.83
+2024,Dakshina Kannada,tur,pulse,2836,2785,0.98
+2025,Dakshina Kannada,tur,pulse,2896,2819,0.97
+2026,Dakshina Kannada,tur,pulse,2655,2267,0.85
+2000,Davanagere,rice,cereal,47992,200633,4.18
+2001,Davanagere,rice,cereal,48991,212164,4.33
+2002,Davanagere,rice,cereal,47223,190704,4.04
+2003,Davanagere,rice,cereal,49621,217188,4.38
+2004,Davanagere,rice,cereal,49656,232494,4.68
+2005,Davanagere,rice,cereal,52786,276852,5.24
+2006,Davanagere,rice,cereal,50454,228768,4.53
+2007,Davanagere,rice,cereal,50745,242252,4.77
+2008,Davanagere,rice,cereal,50728,226197,4.46
+2009,Davanagere,rice,cereal,49086,224300,4.57
+2010,Davanagere,rice,cereal,52407,247563,4.72
+2011,Davanagere,rice,cereal,51747,262635,5.08
+2012,Davanagere,rice,cereal,49940,222751,4.46
+2013,Davanagere,rice,cereal,51444,244177,4.75
+2014,Davanagere,rice,cereal,54070,290677,5.38
+2015,Davanagere,rice,cereal,53054,245652,4.63
+2016,Davanagere,rice,cereal,52209,270746,5.19
+2017,Davanagere,rice,cereal,52102,271229,5.21
+2018,Davanagere,rice,cereal,54126,297339,5.49
+2019,Davanagere,rice,cereal,56978,379088,6.65
+2020,Davanagere,rice,cereal,55178,326071,5.91
+2021,Davanagere,rice,cereal,56140,330956,5.9
+2022,Davanagere,rice,cereal,53121,303661,5.72
+2023,Davanagere,rice,cereal,51198,255884,5.0
+2024,Davanagere,rice,cereal,53409,278740,5.22
+2025,Davanagere,rice,cereal,54819,301494,5.5
+2026,Davanagere,rice,cereal,54696,334737,6.12
+2000,Davanagere,jowar,cereal,101557,112999,1.11
+2001,Davanagere,jowar,cereal,106447,120220,1.13
+2002,Davanagere,jowar,cereal,95971,89813,0.94
+2003,Davanagere,jowar,cereal,108624,136090,1.25
+2004,Davanagere,jowar,cereal,108158,148706,1.37
+2005,Davanagere,jowar,cereal,124881,219420,1.76
+2006,Davanagere,jowar,cereal,111271,144930,1.3
+2007,Davanagere,jowar,cereal,112226,160530,1.43
+2008,Davanagere,jowar,cereal,111471,155851,1.4
+2009,Davanagere,jowar,cereal,101693,109145,1.07
+2010,Davanagere,jowar,cereal,119478,210591,1.76
+2011,Davanagere,jowar,cereal,115150,172393,1.5
+2012,Davanagere,jowar,cereal,104459,127509,1.22
+2013,Davanagere,jowar,cereal,112149,162359,1.45
+2014,Davanagere,jowar,cereal,126074,225524,1.79
+2015,Davanagere,jowar,cereal,119770,195496,1.63
+2016,Davanagere,jowar,cereal,114419,171904,1.5
+2017,Davanagere,jowar,cereal,113163,166801,1.47
+2018,Davanagere,jowar,cereal,123746,231880,1.87
+2019,Davanagere,jowar,cereal,138921,291472,2.1
+2020,Davanagere,jowar,cereal,128266,226276,1.76
+2021,Davanagere,jowar,cereal,132947,264899,1.99
+2022,Davanagere,jowar,cereal,115523,162127,1.4
+2023,Davanagere,jowar,cereal,104189,125502,1.2
+2024,Davanagere,jowar,cereal,115805,184896,1.6
+2025,Davanagere,jowar,cereal,122974,214024,1.74
+2026,Davanagere,jowar,cereal,121634,190164,1.56
+2000,Davanagere,maize,cereal,46582,208814,4.48
+2001,Davanagere,maize,cereal,48173,244132,5.07
+2002,Davanagere,maize,cereal,44950,181820,4.04
+2003,Davanagere,maize,cereal,48973,249217,5.09
+2004,Davanagere,maize,cereal,48886,236526,4.84
+2005,Davanagere,maize,cereal,54185,317436,5.86
+2006,Davanagere,maize,cereal,49980,264543,5.29
+2007,Davanagere,maize,cereal,50338,251155,4.99
+2008,Davanagere,maize,cereal,50161,264290,5.27
+2009,Davanagere,maize,cereal,47156,227608,4.83
+2010,Davanagere,maize,cereal,52787,308064,5.84
+2011,Davanagere,maize,cereal,51490,294293,5.72
+2012,Davanagere,maize,cereal,48200,240731,4.99
+2013,Davanagere,maize,cereal,50668,312790,6.17
+2014,Davanagere,maize,cereal,55090,356222,6.47
+2015,Davanagere,maize,cereal,53174,319843,6.02
+2016,Davanagere,maize,cereal,51557,309948,6.01
+2017,Davanagere,maize,cereal,51222,305866,5.97
+2018,Davanagere,maize,cereal,54597,327172,5.99
+2019,Davanagere,maize,cereal,59410,459203,7.73
+2020,Davanagere,maize,cereal,56131,391097,6.97
+2021,Davanagere,maize,cereal,57657,427865,7.42
+2022,Davanagere,maize,cereal,52257,304420,5.83
+2023,Davanagere,maize,cereal,48765,256010,5.25
+2024,Davanagere,maize,cereal,52463,326374,6.22
+2025,Davanagere,maize,cereal,54768,387328,7.07
+2026,Davanagere,maize,cereal,54408,343999,6.32
+2000,Davanagere,wheat,cereal,29471,35138,1.19
+2001,Davanagere,wheat,cereal,29958,35020,1.17
+2002,Davanagere,wheat,cereal,29180,32389,1.11
+2003,Davanagere,wheat,cereal,30306,35743,1.18
+2004,Davanagere,wheat,cereal,30352,37778,1.24
+2005,Davanagere,wheat,cereal,31813,42878,1.35
+2006,Davanagere,wheat,cereal,30777,37836,1.23
+2007,Davanagere,wheat,cereal,30940,38872,1.26
+2008,Davanagere,wheat,cereal,30963,39470,1.27
+2009,Davanagere,wheat,cereal,30243,37988,1.26
+2010,Davanagere,wheat,cereal,31790,44150,1.39
+2011,Davanagere,wheat,cereal,31519,42460,1.35
+2012,Davanagere,wheat,cereal,30723,38012,1.24
+2013,Davanagere,wheat,cereal,31441,43350,1.38
+2014,Davanagere,wheat,cereal,32671,45416,1.39
+2015,Davanagere,wheat,cereal,32237,43930,1.36
+2016,Davanagere,wheat,cereal,31881,42240,1.32
+2017,Davanagere,wheat,cereal,31862,42148,1.32
+2018,Davanagere,wheat,cereal,32817,50544,1.54
+2019,Davanagere,wheat,cereal,34151,49961,1.46
+2020,Davanagere,wheat,cereal,33358,53422,1.6
+2021,Davanagere,wheat,cereal,33828,51678,1.53
+2022,Davanagere,wheat,cereal,32478,45776,1.41
+2023,Davanagere,wheat,cereal,31630,43415,1.37
+2024,Davanagere,wheat,cereal,32671,42553,1.3
+2025,Davanagere,wheat,cereal,33345,54036,1.62
+2026,Davanagere,wheat,cereal,33319,53278,1.6
+2000,Davanagere,tur,pulse,63035,35897,0.57
+2001,Davanagere,tur,pulse,65478,39212,0.6
+2002,Davanagere,tur,pulse,60414,31117,0.52
+2003,Davanagere,tur,pulse,66648,39951,0.6
+2004,Davanagere,tur,pulse,66474,41815,0.63
+2005,Davanagere,tur,pulse,74697,57980,0.78
+2006,Davanagere,tur,pulse,68102,46322,0.68
+2007,Davanagere,tur,pulse,68622,47006,0.68
+2008,Davanagere,tur,pulse,68307,46014,0.67
+2009,Davanagere,tur,pulse,63585,38479,0.61
+2010,Davanagere,tur,pulse,72326,52972,0.73
+2011,Davanagere,tur,pulse,70265,50201,0.71
+2012,Davanagere,tur,pulse,65097,41265,0.63
+2013,Davanagere,tur,pulse,68907,48330,0.7
+2014,Davanagere,tur,pulse,75763,62398,0.82
+2015,Davanagere,tur,pulse,72737,52234,0.72
+2016,Davanagere,tur,pulse,70177,49140,0.7
+2017,Davanagere,tur,pulse,69617,52352,0.75
+2018,Davanagere,tur,pulse,74841,62686,0.84
+2019,Davanagere,tur,pulse,82307,82503,1.0
+2020,Davanagere,tur,pulse,77156,70534,0.91
+2021,Davanagere,tur,pulse,79496,69169,0.87
+2022,Davanagere,tur,pulse,71039,51567,0.73
+2023,Davanagere,tur,pulse,65556,43330,0.66
+2024,Davanagere,tur,pulse,71284,52374,0.73
+2025,Davanagere,tur,pulse,74839,65401,0.87
+2026,Davanagere,tur,pulse,74238,61935,0.83
+2000,Dharwad,rice,cereal,38165,146154,3.83
+2001,Dharwad,rice,cereal,39512,166567,4.22
+2002,Dharwad,rice,cereal,37472,150305,4.01
+2003,Dharwad,rice,cereal,38192,147900,3.87
+2004,Dharwad,rice,cereal,39379,157820,4.01
+2005,Dharwad,rice,cereal,39566,173962,4.4
+2006,Dharwad,rice,cereal,40084,178488,4.45
+2007,Dharwad,rice,cereal,40055,180042,4.49
+2008,Dharwad,rice,cereal,39360,170513,4.33
+2009,Dharwad,rice,cereal,39731,180392,4.54
+2010,Dharwad,rice,cereal,40145,193290,4.81
+2011,Dharwad,rice,cereal,41494,197553,4.76
+2012,Dharwad,rice,cereal,39705,185487,4.67
+2013,Dharwad,rice,cereal,40215,181025,4.5
+2014,Dharwad,rice,cereal,40557,199179,4.91
+2015,Dharwad,rice,cereal,39559,164574,4.16
+2016,Dharwad,rice,cereal,38765,158089,4.08
+2017,Dharwad,rice,cereal,41036,201963,4.92
+2018,Dharwad,rice,cereal,42973,218458,5.08
+2019,Dharwad,rice,cereal,42612,233044,5.47
+2020,Dharwad,rice,cereal,41084,201048,4.89
+2021,Dharwad,rice,cereal,42311,212372,5.02
+2022,Dharwad,rice,cereal,43017,242244,5.63
+2023,Dharwad,rice,cereal,41926,213448,5.09
+2024,Dharwad,rice,cereal,43486,248726,5.72
+2025,Dharwad,rice,cereal,43374,230545,5.32
+2026,Dharwad,rice,cereal,43173,226867,5.25
+2000,Dharwad,jowar,cereal,98478,92431,0.94
+2001,Dharwad,jowar,cereal,106744,103720,0.97
+2002,Dharwad,jowar,cereal,92687,72800,0.79
+2003,Dharwad,jowar,cereal,96820,83473,0.86
+2004,Dharwad,jowar,cereal,104029,103021,0.99
+2005,Dharwad,jowar,cereal,104650,120418,1.15
+2006,Dharwad,jowar,cereal,107451,114061,1.06
+2007,Dharwad,jowar,cereal,106646,130651,1.23
+2008,Dharwad,jowar,cereal,101452,98187,0.97
+2009,Dharwad,jowar,cereal,103290,110519,1.07
+2010,Dharwad,jowar,cereal,105403,109865,1.04
+2011,Dharwad,jowar,cereal,113684,142962,1.26
+2012,Dharwad,jowar,cereal,101279,97546,0.96
+2013,Dharwad,jowar,cereal,104028,105363,1.01
+2014,Dharwad,jowar,cereal,105669,113377,1.07
+2015,Dharwad,jowar,cereal,98481,101120,1.03
+2016,Dharwad,jowar,cereal,92637,71626,0.77
+2017,Dharwad,jowar,cereal,106988,132200,1.24
+2018,Dharwad,jowar,cereal,119141,162142,1.36
+2019,Dharwad,jowar,cereal,116153,144225,1.24
+2020,Dharwad,jowar,cereal,105468,117196,1.11
+2021,Dharwad,jowar,cereal,112945,143555,1.27
+2022,Dharwad,jowar,cereal,116987,162819,1.39
+2023,Dharwad,jowar,cereal,109183,134340,1.23
+2024,Dharwad,jowar,cereal,118854,166889,1.4
+2025,Dharwad,jowar,cereal,117501,174518,1.49
+2026,Dharwad,jowar,cereal,115562,165882,1.44
+2000,Dharwad,maize,cereal,40074,152427,3.8
+2001,Dharwad,maize,cereal,42453,189100,4.45
+2002,Dharwad,maize,cereal,38541,141131,3.66
+2003,Dharwad,maize,cereal,39755,147669,3.71
+2004,Dharwad,maize,cereal,41836,173391,4.14
+2005,Dharwad,maize,cereal,42060,174656,4.15
+2006,Dharwad,maize,cereal,42899,197523,4.6
+2007,Dharwad,maize,cereal,42721,194005,4.54
+2008,Dharwad,maize,cereal,41307,166484,4.03
+2009,Dharwad,maize,cereal,41874,183956,4.39
+2010,Dharwad,maize,cereal,42519,189206,4.45
+2011,Dharwad,maize,cereal,44902,215219,4.79
+2012,Dharwad,maize,cereal,41455,180661,4.36
+2013,Dharwad,maize,cereal,42279,189655,4.49
+2014,Dharwad,maize,cereal,42791,191118,4.47
+2015,Dharwad,maize,cereal,40814,180729,4.43
+2016,Dharwad,maize,cereal,39217,140478,3.58
+2017,Dharwad,maize,cereal,43310,213032,4.92
+2018,Dharwad,maize,cereal,46785,245084,5.24
+2019,Dharwad,maize,cereal,45992,238066,5.18
+2020,Dharwad,maize,cereal,43030,201582,4.68
+2021,Dharwad,maize,cereal,45186,245080,5.42
+2022,Dharwad,maize,cereal,46375,250417,5.4
+2023,Dharwad,maize,cereal,44225,237317,5.37
+2024,Dharwad,maize,cereal,46999,261634,5.57
+2025,Dharwad,maize,cereal,46667,255182,5.47
+2026,Dharwad,maize,cereal,46170,250946,5.44
+2000,Dharwad,wheat,cereal,25790,23965,0.93
+2001,Dharwad,wheat,cereal,26496,29536,1.11
+2002,Dharwad,wheat,cereal,25492,24506,0.96
+2003,Dharwad,wheat,cereal,25882,26972,1.04
+2004,Dharwad,wheat,cereal,26507,29618,1.12
+2005,Dharwad,wheat,cereal,26628,27485,1.03
+2006,Dharwad,wheat,cereal,26915,28869,1.07
+2007,Dharwad,wheat,cereal,26926,32925,1.22
+2008,Dharwad,wheat,cereal,26601,31500,1.18
+2009,Dharwad,wheat,cereal,26815,31025,1.16
+2010,Dharwad,wheat,cereal,27050,32671,1.21
+2011,Dharwad,wheat,cereal,27758,32867,1.18
+2012,Dharwad,wheat,cereal,26880,28530,1.06
+2013,Dharwad,wheat,cereal,27164,32451,1.19
+2014,Dharwad,wheat,cereal,27362,32058,1.17
+2015,Dharwad,wheat,cereal,26885,32343,1.2
+2016,Dharwad,wheat,cereal,26510,30498,1.15
+2017,Dharwad,wheat,cereal,27682,33190,1.2
+2018,Dharwad,wheat,cereal,28687,36793,1.28
+2019,Dharwad,wheat,cereal,28531,39253,1.38
+2020,Dharwad,wheat,cereal,27785,36254,1.3
+2021,Dharwad,wheat,cereal,28431,36262,1.28
+2022,Dharwad,wheat,cereal,28814,39883,1.38
+2023,Dharwad,wheat,cereal,28288,38627,1.37
+2024,Dharwad,wheat,cereal,29102,38319,1.32
+2025,Dharwad,wheat,cereal,29072,35118,1.21
+2026,Dharwad,wheat,cereal,28996,37748,1.3
+2000,Dharwad,tur,pulse,64438,36068,0.56
+2001,Dharwad,tur,pulse,68787,49849,0.72
+2002,Dharwad,tur,pulse,61534,34870,0.57
+2003,Dharwad,tur,pulse,63735,37105,0.58
+2004,Dharwad,tur,pulse,67535,44787,0.66
+2005,Dharwad,tur,pulse,67911,46461,0.68
+2006,Dharwad,tur,pulse,69419,48686,0.7
+2007,Dharwad,tur,pulse,69054,48895,0.71
+2008,Dharwad,tur,pulse,66407,45176,0.68
+2009,Dharwad,tur,pulse,67416,46630,0.69
+2010,Dharwad,tur,pulse,68567,48181,0.7
+2011,Dharwad,tur,pulse,72924,60758,0.83
+2012,Dharwad,tur,pulse,66530,43367,0.65
+2013,Dharwad,tur,pulse,68011,48926,0.72
+2014,Dharwad,tur,pulse,68917,48003,0.7
+2015,Dharwad,tur,pulse,65234,43143,0.66
+2016,Dharwad,tur,pulse,62250,37119,0.6
+2017,Dharwad,tur,pulse,69762,48267,0.69
+2018,Dharwad,tur,pulse,76131,66062,0.87
+2019,Dharwad,tur,pulse,74631,64051,0.86
+2020,Dharwad,tur,pulse,69131,49129,0.71
+2021,Dharwad,tur,pulse,73070,62996,0.86
+2022,Dharwad,tur,pulse,75224,69036,0.92
+2023,Dharwad,tur,pulse,71221,55122,0.77
+2024,Dharwad,tur,pulse,76300,67359,0.88
+2025,Dharwad,tur,pulse,75650,63734,0.84
+2026,Dharwad,tur,pulse,74695,68413,0.92
+2000,Gadag,rice,cereal,43337,179874,4.15
+2001,Gadag,rice,cereal,43232,167733,3.88
+2002,Gadag,rice,cereal,43898,184320,4.2
+2003,Gadag,rice,cereal,44540,179981,4.04
+2004,Gadag,rice,cereal,44190,192312,4.35
+2005,Gadag,rice,cereal,47443,243294,5.13
+2006,Gadag,rice,cereal,45830,193100,4.21
+2007,Gadag,rice,cereal,45732,213539,4.67
+2008,Gadag,rice,cereal,46663,214370,4.59
+2009,Gadag,rice,cereal,47093,226767,4.82
+2010,Gadag,rice,cereal,47155,223732,4.74
+2011,Gadag,rice,cereal,48509,255151,5.26
+2012,Gadag,rice,cereal,44952,191589,4.26
+2013,Gadag,rice,cereal,47313,229805,4.86
+2014,Gadag,rice,cereal,46679,232283,4.98
+2015,Gadag,rice,cereal,45636,212548,4.66
+2016,Gadag,rice,cereal,46042,214154,4.65
+2017,Gadag,rice,cereal,47084,242473,5.15
+2018,Gadag,rice,cereal,49105,259559,5.29
+2019,Gadag,rice,cereal,50397,303164,6.02
+2020,Gadag,rice,cereal,48469,259960,5.36
+2021,Gadag,rice,cereal,49312,259738,5.27
+2022,Gadag,rice,cereal,49073,277765,5.66
+2023,Gadag,rice,cereal,47111,242826,5.15
+2024,Gadag,rice,cereal,49081,257354,5.24
+2025,Gadag,rice,cereal,47794,244559,5.12
+2026,Gadag,rice,cereal,47471,248555,5.24
+2000,Gadag,jowar,cereal,98697,104406,1.06
+2001,Gadag,jowar,cereal,97439,106632,1.09
+2002,Gadag,jowar,cereal,100762,117136,1.16
+2003,Gadag,jowar,cereal,103945,125607,1.21
+2004,Gadag,jowar,cereal,101229,114521,1.13
+2005,Gadag,jowar,cereal,119934,192415,1.6
+2006,Gadag,jowar,cereal,109706,156560,1.43
+2007,Gadag,jowar,cereal,108492,140322,1.29
+2008,Gadag,jowar,cereal,113387,160354,1.41
+2009,Gadag,jowar,cereal,115312,186682,1.62
+2010,Gadag,jowar,cereal,115042,194450,1.69
+2011,Gadag,jowar,cereal,122461,208890,1.71
+2012,Gadag,jowar,cereal,100667,117747,1.17
+2013,Gadag,jowar,cereal,114073,164115,1.44
+2014,Gadag,jowar,cereal,109667,156382,1.43
+2015,Gadag,jowar,cereal,102830,127047,1.24
+2016,Gadag,jowar,cereal,104608,139588,1.33
+2017,Gadag,jowar,cereal,110168,156692,1.42
+2018,Gadag,jowar,cereal,121553,227953,1.88
+2019,Gadag,jowar,cereal,128601,243813,1.9
+2020,Gadag,jowar,cereal,116497,202413,1.74
+2021,Gadag,jowar,cereal,120871,209430,1.73
+2022,Gadag,jowar,cereal,118818,201958,1.7
+2023,Gadag,jowar,cereal,106511,146542,1.38
+2024,Gadag,jowar,cereal,117590,198814,1.69
+2025,Gadag,jowar,cereal,109304,166297,1.52
+2026,Gadag,jowar,cereal,106748,145545,1.36
+2000,Gadag,maize,cereal,44656,166170,3.72
+2001,Gadag,maize,cereal,44323,163864,3.7
+2002,Gadag,maize,cereal,45409,181655,4.0
+2003,Gadag,maize,cereal,46451,191462,4.12
+2004,Gadag,maize,cereal,45666,198566,4.35
+2005,Gadag,maize,cereal,51518,262572,5.1
+2006,Gadag,maize,cereal,48405,229612,4.74
+2007,Gadag,maize,cereal,48085,227493,4.73
+2008,Gadag,maize,cereal,49658,265211,5.34
+2009,Gadag,maize,cereal,50311,243275,4.84
+2010,Gadag,maize,cereal,50283,231130,4.6
+2011,Gadag,maize,cereal,52638,275856,5.24
+2012,Gadag,maize,cereal,45942,185535,4.04
+2013,Gadag,maize,cereal,50152,261382,5.21
+2014,Gadag,maize,cereal,48843,227070,4.65
+2015,Gadag,maize,cereal,46781,208139,4.45
+2016,Gadag,maize,cereal,47389,220269,4.65
+2017,Gadag,maize,cereal,49167,255039,5.19
+2018,Gadag,maize,cereal,52751,308035,5.84
+2019,Gadag,maize,cereal,54991,341733,6.21
+2020,Gadag,maize,cereal,51297,279376,5.45
+2021,Gadag,maize,cereal,52709,278083,5.28
+2022,Gadag,maize,cereal,52129,280694,5.38
+2023,Gadag,maize,cereal,48372,227036,4.69
+2024,Gadag,maize,cereal,51861,281778,5.43
+2025,Gadag,maize,cereal,49350,251786,5.1
+2026,Gadag,maize,cereal,48615,244250,5.02
+2000,Gadag,wheat,cereal,27161,34171,1.26
+2001,Gadag,wheat,cereal,27140,33186,1.22
+2002,Gadag,wheat,cereal,27479,32156,1.17
+2003,Gadag,wheat,cereal,27806,36925,1.33
+2004,Gadag,wheat,cereal,27671,34741,1.26
+2005,Gadag,wheat,cereal,29217,42231,1.45
+2006,Gadag,wheat,cereal,28491,38305,1.34
+2007,Gadag,wheat,cereal,28474,37454,1.32
+2008,Gadag,wheat,cereal,28936,42886,1.48
+2009,Gadag,wheat,cereal,29164,40377,1.38
+2010,Gadag,wheat,cereal,29221,43474,1.49
+2011,Gadag,wheat,cereal,29881,42304,1.42
+2012,Gadag,wheat,cereal,28248,40079,1.42
+2013,Gadag,wheat,cereal,29378,40205,1.37
+2014,Gadag,wheat,cereal,29110,43682,1.5
+2015,Gadag,wheat,cereal,28651,41866,1.46
+2016,Gadag,wheat,cereal,28868,38599,1.34
+2017,Gadag,wheat,cereal,29382,43521,1.48
+2018,Gadag,wheat,cereal,30353,44661,1.47
+2019,Gadag,wheat,cereal,30984,52462,1.69
+2020,Gadag,wheat,cereal,30112,49318,1.64
+2021,Gadag,wheat,cereal,30533,51259,1.68
+2022,Gadag,wheat,cereal,30449,47687,1.57
+2023,Gadag,wheat,cereal,29561,42218,1.43
+2024,Gadag,wheat,cereal,30508,48779,1.6
+2025,Gadag,wheat,cereal,29935,47638,1.59
+2026,Gadag,wheat,cereal,29812,45046,1.51
+2000,Gadag,tur,pulse,72314,51821,0.72
+2001,Gadag,tur,pulse,71649,46355,0.65
+2002,Gadag,tur,pulse,73630,59449,0.81
+2003,Gadag,tur,pulse,75530,59073,0.78
+2004,Gadag,tur,pulse,74022,55660,0.75
+2005,Gadag,tur,pulse,84887,79978,0.94
+2006,Gadag,tur,pulse,79041,67917,0.86
+2007,Gadag,tur,pulse,78400,63076,0.8
+2008,Gadag,tur,pulse,81289,79895,0.98
+2009,Gadag,tur,pulse,82462,79527,0.96
+2010,Gadag,tur,pulse,82367,78921,0.96
+2011,Gadag,tur,pulse,86714,87788,1.01
+2012,Gadag,tur,pulse,74187,57927,0.78
+2013,Gadag,tur,pulse,81991,77500,0.95
+2014,Gadag,tur,pulse,79508,71092,0.89
+2015,Gadag,tur,pulse,75620,58035,0.77
+2016,Gadag,tur,pulse,76708,59090,0.77
+2017,Gadag,tur,pulse,79981,71112,0.89
+2018,Gadag,tur,pulse,86618,90904,1.05
+2019,Gadag,tur,pulse,90750,109247,1.2
+2020,Gadag,tur,pulse,83820,78199,0.93
+2021,Gadag,tur,pulse,86408,90747,1.05
+2022,Gadag,tur,pulse,85283,87731,1.03
+2023,Gadag,tur,pulse,78236,67671,0.86
+2024,Gadag,tur,pulse,84696,86057,1.02
+2025,Gadag,tur,pulse,79971,72329,0.9
+2026,Gadag,tur,pulse,78556,71968,0.92
+2000,Hassan,rice,cereal,141618,478736,3.38
+2001,Hassan,rice,cereal,140315,482663,3.44
+2002,Hassan,rice,cereal,140319,485114,3.46
+2003,Hassan,rice,cereal,140370,467045,3.33
+2004,Hassan,rice,cereal,143436,500004,3.49
+2005,Hassan,rice,cereal,141891,480851,3.39
+2006,Hassan,rice,cereal,145438,557619,3.83
+2007,Hassan,rice,cereal,144904,524391,3.62
+2008,Hassan,rice,cereal,143321,524787,3.66
+2009,Hassan,rice,cereal,143896,507760,3.53
+2010,Hassan,rice,cereal,143923,536908,3.73
+2011,Hassan,rice,cereal,145309,568127,3.91
+2012,Hassan,rice,cereal,147842,587925,3.98
+2013,Hassan,rice,cereal,146116,570476,3.9
+2014,Hassan,rice,cereal,148516,608169,4.09
+2015,Hassan,rice,cereal,145482,560193,3.85
+2016,Hassan,rice,cereal,146363,551813,3.77
+2017,Hassan,rice,cereal,146941,583618,3.97
+2018,Hassan,rice,cereal,159277,759070,4.77
+2019,Hassan,rice,cereal,150702,655742,4.35
+2020,Hassan,rice,cereal,153561,713414,4.65
+2021,Hassan,rice,cereal,152641,669256,4.38
+2022,Hassan,rice,cereal,168108,841419,5.01
+2023,Hassan,rice,cereal,152493,656140,4.3
+2024,Hassan,rice,cereal,157842,685696,4.34
+2025,Hassan,rice,cereal,151858,671487,4.42
+2026,Hassan,rice,cereal,159194,756570,4.75
+2000,Hassan,ragi,cereal,35106,65100,1.85
+2001,Hassan,ragi,cereal,34214,56793,1.66
+2002,Hassan,ragi,cereal,34043,58534,1.72
+2003,Hassan,ragi,cereal,33899,58341,1.72
+2004,Hassan,ragi,cereal,35421,71144,2.01
+2005,Hassan,ragi,cereal,34394,63146,1.84
+2006,Hassan,ragi,cereal,36182,66453,1.84
+2007,Hassan,ragi,cereal,35714,71371,2.0
+2008,Hassan,ragi,cereal,34667,59587,1.72
+2009,Hassan,ragi,cereal,34812,67556,1.94
+2010,Hassan,ragi,cereal,34654,63248,1.83
+2011,Hassan,ragi,cereal,35248,70523,2.0
+2012,Hassan,ragi,cereal,36474,77665,2.13
+2013,Hassan,ragi,cereal,35349,68816,1.95
+2014,Hassan,ragi,cereal,36502,75355,2.06
+2015,Hassan,ragi,cereal,34653,65336,1.89
+2016,Hassan,ragi,cereal,34967,68138,1.95
+2017,Hassan,ragi,cereal,35114,68938,1.96
+2018,Hassan,ragi,cereal,41756,117338,2.81
+2019,Hassan,ragi,cereal,36847,83179,2.26
+2020,Hassan,ragi,cereal,38254,86168,2.25
+2021,Hassan,ragi,cereal,37573,90111,2.4
+2022,Hassan,ragi,cereal,45944,143526,3.12
+2023,Hassan,ragi,cereal,37146,83121,2.24
+2024,Hassan,ragi,cereal,39929,102614,2.57
+2025,Hassan,ragi,cereal,36451,71180,1.95
+2026,Hassan,ragi,cereal,40330,104785,2.6
+2000,Hassan,jowar,cereal,10419,13343,1.28
+2001,Hassan,jowar,cereal,10120,12644,1.25
+2002,Hassan,jowar,cereal,10060,11809,1.17
+2003,Hassan,jowar,cereal,10008,11345,1.13
+2004,Hassan,jowar,cereal,10504,14664,1.4
+2005,Hassan,jowar,cereal,10162,13170,1.3
+2006,Hassan,jowar,cereal,10745,14422,1.34
+2007,Hassan,jowar,cereal,10587,13264,1.25
+2008,Hassan,jowar,cereal,10238,12967,1.27
+2009,Hassan,jowar,cereal,10281,12394,1.21
+2010,Hassan,jowar,cereal,10224,12451,1.22
+2011,Hassan,jowar,cereal,10415,12576,1.21
+2012,Hassan,jowar,cereal,10814,16687,1.54
+2013,Hassan,jowar,cereal,10439,13284,1.27
+2014,Hassan,jowar,cereal,10814,16536,1.53
+2015,Hassan,jowar,cereal,10201,12512,1.23
+2016,Hassan,jowar,cereal,10300,13573,1.32
+2017,Hassan,jowar,cereal,10344,12701,1.23
+2018,Hassan,jowar,cereal,12525,25052,2.0
+2019,Hassan,jowar,cereal,10905,15351,1.41
+2020,Hassan,jowar,cereal,11364,17593,1.55
+2021,Hassan,jowar,cereal,11135,16987,1.53
+2022,Hassan,jowar,cereal,13886,29026,2.09
+2023,Hassan,jowar,cereal,10985,16110,1.47
+2024,Hassan,jowar,cereal,11897,20274,1.7
+2025,Hassan,jowar,cereal,10747,15551,1.45
+2026,Hassan,jowar,cereal,12020,21233,1.77
+2000,Hassan,maize,cereal,78856,306057,3.88
+2001,Hassan,maize,cereal,77360,287471,3.72
+2002,Hassan,maize,cereal,77130,300275,3.89
+2003,Hassan,maize,cereal,76946,284352,3.7
+2004,Hassan,maize,cereal,79684,327290,4.11
+2005,Hassan,maize,cereal,77953,306590,3.93
+2006,Hassan,maize,cereal,81157,353122,4.35
+2007,Hassan,maize,cereal,80406,348990,4.34
+2008,Hassan,maize,cereal,78639,313770,3.99
+2009,Hassan,maize,cereal,78963,329650,4.17
+2010,Hassan,maize,cereal,78755,340813,4.33
+2011,Hassan,maize,cereal,79864,329874,4.13
+2012,Hassan,maize,cereal,82085,357396,4.35
+2013,Hassan,maize,cereal,80180,333050,4.15
+2014,Hassan,maize,cereal,82272,370451,4.5
+2015,Hassan,maize,cereal,79099,295992,3.74
+2016,Hassan,maize,cereal,79719,314096,3.94
+2017,Hassan,maize,cereal,80045,310240,3.88
+2018,Hassan,maize,cereal,91763,489924,5.34
+2019,Hassan,maize,cereal,83223,376382,4.52
+2020,Hassan,maize,cereal,85759,403503,4.71
+2021,Hassan,maize,cereal,84634,408543,4.83
+2022,Hassan,maize,cereal,99385,660786,6.65
+2023,Hassan,maize,cereal,84024,380805,4.53
+2024,Hassan,maize,cereal,88973,541137,6.08
+2025,Hassan,maize,cereal,82942,404077,4.87
+2026,Hassan,maize,cereal,89816,516228,5.75
+2000,Hassan,tur,pulse,9286,5989,0.64
+2001,Hassan,tur,pulse,9080,5793,0.64
+2002,Hassan,tur,pulse,9044,5466,0.6
+2003,Hassan,tur,pulse,9014,5640,0.63
+2004,Hassan,tur,pulse,9376,6437,0.69
+2005,Hassan,tur,pulse,9138,5844,0.64
+2006,Hassan,tur,pulse,9564,6877,0.72
+2007,Hassan,tur,pulse,9457,7225,0.76
+2008,Hassan,tur,pulse,9215,6002,0.65
+2009,Hassan,tur,pulse,9253,6577,0.71
+2010,Hassan,tur,pulse,9220,5908,0.64
+2011,Hassan,tur,pulse,9364,6578,0.7
+2012,Hassan,tur,pulse,9657,7323,0.76
+2013,Hassan,tur,pulse,9396,6669,0.71
+2014,Hassan,tur,pulse,9671,7460,0.77
+2015,Hassan,tur,pulse,9240,6204,0.67
+2016,Hassan,tur,pulse,9318,6928,0.74
+2017,Hassan,tur,pulse,9357,6398,0.68
+2018,Hassan,tur,pulse,10925,10625,0.97
+2019,Hassan,tur,pulse,9773,7930,0.81
+2020,Hassan,tur,pulse,10109,8971,0.89
+2021,Hassan,tur,pulse,9952,8820,0.89
+2022,Hassan,tur,pulse,11928,12836,1.08
+2023,Hassan,tur,pulse,9860,7528,0.76
+2024,Hassan,tur,pulse,10519,10087,0.96
+2025,Hassan,tur,pulse,9704,7634,0.79
+2026,Hassan,tur,pulse,10622,9705,0.91
+2000,Haveri,rice,cereal,43078,154028,3.58
+2001,Haveri,rice,cereal,43857,173231,3.95
+2002,Haveri,rice,cereal,41551,140947,3.39
+2003,Haveri,rice,cereal,43055,161722,3.76
+2004,Haveri,rice,cereal,45670,188298,4.12
+2005,Haveri,rice,cereal,45883,209523,4.57
+2006,Haveri,rice,cereal,46358,207004,4.47
+2007,Haveri,rice,cereal,45523,210340,4.62
+2008,Haveri,rice,cereal,43957,171658,3.91
+2009,Haveri,rice,cereal,44528,186637,4.19
+2010,Haveri,rice,cereal,45644,184856,4.05
+2011,Haveri,rice,cereal,47631,228035,4.79
+2012,Haveri,rice,cereal,43515,185686,4.27
+2013,Haveri,rice,cereal,47469,210741,4.44
+2014,Haveri,rice,cereal,45288,190017,4.2
+2015,Haveri,rice,cereal,45066,190336,4.22
+2016,Haveri,rice,cereal,44404,187366,4.22
+2017,Haveri,rice,cereal,45929,214105,4.66
+2018,Haveri,rice,cereal,48794,242240,4.96
+2019,Haveri,rice,cereal,46977,227577,4.84
+2020,Haveri,rice,cereal,48366,249338,5.16
+2021,Haveri,rice,cereal,47658,246039,5.16
+2022,Haveri,rice,cereal,47913,234402,4.89
+2023,Haveri,rice,cereal,46508,222816,4.79
+2024,Haveri,rice,cereal,49268,257322,5.22
+2025,Haveri,rice,cereal,48633,260205,5.35
+2026,Haveri,rice,cereal,47743,242392,5.08
+2000,Haveri,jowar,cereal,117038,132257,1.13
+2001,Haveri,jowar,cereal,121720,136808,1.12
+2002,Haveri,jowar,cereal,104992,87434,0.83
+2003,Haveri,jowar,cereal,114703,120738,1.05
+2004,Haveri,jowar,cereal,132114,177065,1.34
+2005,Haveri,jowar,cereal,132863,192318,1.45
+2006,Haveri,jowar,cereal,135432,199411,1.47
+2007,Haveri,jowar,cereal,128913,173182,1.34
+2008,Haveri,jowar,cereal,117322,129873,1.11
+2009,Haveri,jowar,cereal,120558,140989,1.17
+2010,Haveri,jowar,cereal,127567,166583,1.31
+2011,Haveri,jowar,cereal,140625,218470,1.55
+2012,Haveri,jowar,cereal,111345,111174,1.0
+2013,Haveri,jowar,cereal,138043,208976,1.51
+2014,Haveri,jowar,cereal,122191,140461,1.15
+2015,Haveri,jowar,cereal,119926,137792,1.15
+2016,Haveri,jowar,cereal,114606,123807,1.08
+2017,Haveri,jowar,cereal,124453,161240,1.3
+2018,Haveri,jowar,cereal,143602,231404,1.61
+2019,Haveri,jowar,cereal,130269,177147,1.36
+2020,Haveri,jowar,cereal,139180,214154,1.54
+2021,Haveri,jowar,cereal,133542,197192,1.48
+2022,Haveri,jowar,cereal,134585,207054,1.54
+2023,Haveri,jowar,cereal,124112,164401,1.32
+2024,Haveri,jowar,cereal,142524,247157,1.73
+2025,Haveri,jowar,cereal,137395,207245,1.51
+2026,Haveri,jowar,cereal,130498,188842,1.45
+2000,Haveri,maize,cereal,55157,231288,4.19
+2001,Haveri,maize,cereal,56753,255589,4.5
+2002,Haveri,maize,cereal,51360,191656,3.73
+2003,Haveri,maize,cereal,54598,221314,4.05
+2004,Haveri,maize,cereal,60350,294434,4.88
+2005,Haveri,maize,cereal,60662,330954,5.46
+2006,Haveri,maize,cereal,61568,312134,5.07
+2007,Haveri,maize,cereal,59508,309421,5.2
+2008,Haveri,maize,cereal,55792,236555,4.24
+2009,Haveri,maize,cereal,56916,264230,4.64
+2010,Haveri,maize,cereal,59272,308833,5.21
+2011,Haveri,maize,cereal,63602,366715,5.77
+2012,Haveri,maize,cereal,54113,224951,4.16
+2013,Haveri,maize,cereal,62895,351901,5.6
+2014,Haveri,maize,cereal,57788,283329,4.9
+2015,Haveri,maize,cereal,57117,266264,4.66
+2016,Haveri,maize,cereal,55448,246352,4.44
+2017,Haveri,maize,cereal,58730,285318,4.86
+2018,Haveri,maize,cereal,65049,428230,6.58
+2019,Haveri,maize,cereal,60764,323919,5.33
+2020,Haveri,maize,cereal,63741,377907,5.93
+2021,Haveri,maize,cereal,61969,347828,5.61
+2022,Haveri,maize,cereal,62377,352577,5.65
+2023,Haveri,maize,cereal,59026,296091,5.02
+2024,Haveri,maize,cereal,65104,379346,5.83
+2025,Haveri,maize,cereal,63498,406096,6.4
+2026,Haveri,maize,cereal,61314,341128,5.56
+2000,Haveri,wheat,cereal,35083,40837,1.16
+2001,Haveri,wheat,cereal,35593,38752,1.09
+2002,Haveri,wheat,cereal,34224,36244,1.06
+2003,Haveri,wheat,cereal,35176,37838,1.08
+2004,Haveri,wheat,cereal,36803,45416,1.23
+2005,Haveri,wheat,cereal,36968,45460,1.23
+2006,Haveri,wheat,cereal,37293,43706,1.17
+2007,Haveri,wheat,cereal,36820,43724,1.19
+2008,Haveri,wheat,cereal,35902,38936,1.08
+2009,Haveri,wheat,cereal,36285,43166,1.19
+2010,Haveri,wheat,cereal,36999,43889,1.19
+2011,Haveri,wheat,cereal,38245,51172,1.34
+2012,Haveri,wheat,cereal,35774,40906,1.14
+2013,Haveri,wheat,cereal,38216,48121,1.26
+2014,Haveri,wheat,cereal,36925,45005,1.22
+2015,Haveri,wheat,cereal,36825,49238,1.34
+2016,Haveri,wheat,cereal,36457,43311,1.19
+2017,Haveri,wheat,cereal,37421,47214,1.26
+2018,Haveri,wheat,cereal,39201,56838,1.45
+2019,Haveri,wheat,cereal,38130,52918,1.39
+2020,Haveri,wheat,cereal,39011,51212,1.31
+2021,Haveri,wheat,cereal,38615,56171,1.45
+2022,Haveri,wheat,cereal,38806,55722,1.44
+2023,Haveri,wheat,cereal,37986,54140,1.43
+2024,Haveri,wheat,cereal,39701,61159,1.54
+2025,Haveri,wheat,cereal,39351,57300,1.46
+2026,Haveri,wheat,cereal,38845,50731,1.31
+2000,Haveri,tur,pulse,70214,51887,0.74
+2001,Haveri,tur,pulse,72504,58097,0.8
+2002,Haveri,tur,pulse,64589,37171,0.58
+2003,Haveri,tur,pulse,69275,49655,0.72
+2004,Haveri,tur,pulse,77631,69447,0.89
+2005,Haveri,tur,pulse,78045,70318,0.9
+2006,Haveri,tur,pulse,79327,70114,0.88
+2007,Haveri,tur,pulse,76278,69643,0.91
+2008,Haveri,tur,pulse,70812,50575,0.71
+2009,Haveri,tur,pulse,72412,57764,0.8
+2010,Haveri,tur,pulse,75810,66753,0.88
+2011,Haveri,tur,pulse,82091,87581,1.07
+2012,Haveri,tur,pulse,68195,47091,0.69
+2013,Haveri,tur,pulse,80976,78223,0.97
+2014,Haveri,tur,pulse,73479,62614,0.85
+2015,Haveri,tur,pulse,72457,60251,0.83
+2016,Haveri,tur,pulse,69980,56783,0.81
+2017,Haveri,tur,pulse,74730,65301,0.87
+2018,Haveri,tur,pulse,83914,90025,1.07
+2019,Haveri,tur,pulse,77617,73217,0.94
+2020,Haveri,tur,pulse,81922,81457,0.99
+2021,Haveri,tur,pulse,79293,79340,1.0
+2022,Haveri,tur,pulse,79848,80438,1.01
+2023,Haveri,tur,pulse,74914,65853,0.88
+2024,Haveri,tur,pulse,83747,92479,1.1
+2025,Haveri,tur,pulse,81360,80558,0.99
+2026,Haveri,tur,pulse,78131,74365,0.95
+2000,Kalaburagi,rice,cereal,96140,442550,4.6
+2001,Kalaburagi,rice,cereal,99768,475814,4.77
+2002,Kalaburagi,rice,cereal,96464,434470,4.5
+2003,Kalaburagi,rice,cereal,96328,451771,4.69
+2004,Kalaburagi,rice,cereal,95726,441815,4.62
+2005,Kalaburagi,rice,cereal,98349,484233,4.92
+2006,Kalaburagi,rice,cereal,101341,521283,5.14
+2007,Kalaburagi,rice,cereal,100690,526067,5.22
+2008,Kalaburagi,rice,cereal,99273,471835,4.75
+2009,Kalaburagi,rice,cereal,98989,463834,4.69
+2010,Kalaburagi,rice,cereal,103583,622320,6.01
+2011,Kalaburagi,rice,cereal,100574,535645,5.33
+2012,Kalaburagi,rice,cereal,96561,487138,5.04
+2013,Kalaburagi,rice,cereal,102802,581408,5.66
+2014,Kalaburagi,rice,cereal,100125,529907,5.29
+2015,Kalaburagi,rice,cereal,101067,551905,5.46
+2016,Kalaburagi,rice,cereal,98581,513146,5.21
+2017,Kalaburagi,rice,cereal,101920,579749,5.69
+2018,Kalaburagi,rice,cereal,102221,580031,5.67
+2019,Kalaburagi,rice,cereal,106489,674648,6.34
+2020,Kalaburagi,rice,cereal,105535,645799,6.12
+2021,Kalaburagi,rice,cereal,106683,707812,6.63
+2022,Kalaburagi,rice,cereal,104149,589867,5.66
+2023,Kalaburagi,rice,cereal,100648,586344,5.83
+2024,Kalaburagi,rice,cereal,102808,583731,5.68
+2025,Kalaburagi,rice,cereal,105874,587874,5.55
+2026,Kalaburagi,rice,cereal,107918,673853,6.24
+2000,Kalaburagi,jowar,cereal,188028,245673,1.31
+2001,Kalaburagi,jowar,cereal,204698,302831,1.48
+2002,Kalaburagi,jowar,cereal,187345,224706,1.2
+2003,Kalaburagi,jowar,cereal,185542,234584,1.26
+2004,Kalaburagi,jowar,cereal,181455,202074,1.11
+2005,Kalaburagi,jowar,cereal,193191,277274,1.44
+2006,Kalaburagi,jowar,cereal,206741,348125,1.68
+2007,Kalaburagi,jowar,cereal,202413,303555,1.5
+2008,Kalaburagi,jowar,cereal,194320,253607,1.31
+2009,Kalaburagi,jowar,cereal,191791,268115,1.4
+2010,Kalaburagi,jowar,cereal,213205,344884,1.62
+2011,Kalaburagi,jowar,cereal,197301,283607,1.44
+2012,Kalaburagi,jowar,cereal,176470,210332,1.19
+2013,Kalaburagi,jowar,cereal,205964,326541,1.59
+2014,Kalaburagi,jowar,cereal,191692,272223,1.42
+2015,Kalaburagi,jowar,cereal,195181,289202,1.48
+2016,Kalaburagi,jowar,cereal,181841,230042,1.27
+2017,Kalaburagi,jowar,cereal,197096,308979,1.57
+2018,Kalaburagi,jowar,cereal,197437,281859,1.43
+2019,Kalaburagi,jowar,cereal,217250,392212,1.81
+2020,Kalaburagi,jowar,cereal,211435,361387,1.71
+2021,Kalaburagi,jowar,cereal,215933,393166,1.82
+2022,Kalaburagi,jowar,cereal,202360,317497,1.57
+2023,Kalaburagi,jowar,cereal,184043,231608,1.26
+2024,Kalaburagi,jowar,cereal,193505,275394,1.42
+2025,Kalaburagi,jowar,cereal,207421,349370,1.68
+2026,Kalaburagi,jowar,cereal,216319,379573,1.75
+2000,Kalaburagi,maize,cereal,117952,550458,4.67
+2001,Kalaburagi,maize,cereal,125400,634355,5.06
+2002,Kalaburagi,maize,cereal,117937,528896,4.48
+2003,Kalaburagi,maize,cereal,117289,541391,4.62
+2004,Kalaburagi,maize,cereal,115640,489900,4.24
+2005,Kalaburagi,maize,cereal,120926,576969,4.77
+2006,Kalaburagi,maize,cereal,127007,684958,5.39
+2007,Kalaburagi,maize,cereal,125252,627913,5.01
+2008,Kalaburagi,maize,cereal,121847,604188,4.96
+2009,Kalaburagi,maize,cereal,120881,632236,5.23
+2010,Kalaburagi,maize,cereal,130409,727739,5.58
+2011,Kalaburagi,maize,cereal,123580,603098,4.88
+2012,Kalaburagi,maize,cereal,114593,498276,4.35
+2013,Kalaburagi,maize,cereal,127661,642116,5.03
+2014,Kalaburagi,maize,cereal,121548,627306,5.16
+2015,Kalaburagi,maize,cereal,123220,634210,5.15
+2016,Kalaburagi,maize,cereal,117515,551581,4.69
+2017,Kalaburagi,maize,cereal,124343,638993,5.14
+2018,Kalaburagi,maize,cereal,124635,683334,5.48
+2019,Kalaburagi,maize,cereal,133461,833418,6.24
+2020,Kalaburagi,maize,cereal,131054,753374,5.75
+2021,Kalaburagi,maize,cereal,133168,833153,6.26
+2022,Kalaburagi,maize,cereal,127361,711285,5.58
+2023,Kalaburagi,maize,cereal,119475,598584,5.01
+2024,Kalaburagi,maize,cereal,123765,644309,5.21
+2025,Kalaburagi,maize,cereal,130006,737502,5.67
+2026,Kalaburagi,maize,cereal,134048,868828,6.48
+2000,Kalaburagi,wheat,cereal,57592,67743,1.18
+2001,Kalaburagi,wheat,cereal,59278,68772,1.16
+2002,Kalaburagi,wheat,cereal,57852,69756,1.21
+2003,Kalaburagi,wheat,cereal,57849,64601,1.12
+2004,Kalaburagi,wheat,cereal,57637,64577,1.12
+2005,Kalaburagi,wheat,cereal,58872,66892,1.14
+2006,Kalaburagi,wheat,cereal,60273,80940,1.34
+2007,Kalaburagi,wheat,cereal,60038,77204,1.29
+2008,Kalaburagi,wheat,cereal,59460,73744,1.24
+2009,Kalaburagi,wheat,cereal,59390,75886,1.28
+2010,Kalaburagi,wheat,cereal,61510,75216,1.22
+2011,Kalaburagi,wheat,cereal,60217,80966,1.34
+2012,Kalaburagi,wheat,cereal,58473,71419,1.22
+2013,Kalaburagi,wheat,cereal,61333,81237,1.32
+2014,Kalaburagi,wheat,cereal,60189,81853,1.36
+2015,Kalaburagi,wheat,cereal,60669,84012,1.38
+2016,Kalaburagi,wheat,cereal,59611,75519,1.27
+2017,Kalaburagi,wheat,cereal,61168,76294,1.25
+2018,Kalaburagi,wheat,cereal,61360,81202,1.32
+2019,Kalaburagi,wheat,cereal,63334,84666,1.34
+2020,Kalaburagi,wheat,cereal,62964,92779,1.47
+2021,Kalaburagi,wheat,cereal,63537,95974,1.51
+2022,Kalaburagi,wheat,cereal,62457,95460,1.53
+2023,Kalaburagi,wheat,cereal,60943,78415,1.29
+2024,Kalaburagi,wheat,cereal,61970,87601,1.41
+2025,Kalaburagi,wheat,cereal,63405,96061,1.52
+2026,Kalaburagi,wheat,cereal,64380,100083,1.55
+2000,Kalaburagi,tur,pulse,148869,91820,0.62
+2001,Kalaburagi,tur,pulse,159533,108956,0.68
+2002,Kalaburagi,tur,pulse,148676,89735,0.6
+2003,Kalaburagi,tur,pulse,147655,92649,0.63
+2004,Kalaburagi,tur,pulse,145190,85562,0.59
+2005,Kalaburagi,tur,pulse,152733,107631,0.7
+2006,Kalaburagi,tur,pulse,161425,124780,0.77
+2007,Kalaburagi,tur,pulse,158807,120636,0.76
+2008,Kalaburagi,tur,pulse,153807,114231,0.74
+2009,Kalaburagi,tur,pulse,152326,103713,0.68
+2010,Kalaburagi,tur,pulse,165993,131445,0.79
+2011,Kalaburagi,tur,pulse,156051,110878,0.71
+2012,Kalaburagi,tur,pulse,142994,81817,0.57
+2013,Kalaburagi,tur,pulse,161771,122625,0.76
+2014,Kalaburagi,tur,pulse,152862,104701,0.68
+2015,Kalaburagi,tur,pulse,155189,109767,0.71
+2016,Kalaburagi,tur,pulse,146870,91057,0.62
+2017,Kalaburagi,tur,pulse,156640,125646,0.8
+2018,Kalaburagi,tur,pulse,156976,112162,0.71
+2019,Kalaburagi,tur,pulse,169628,137500,0.81
+2020,Kalaburagi,tur,pulse,166069,139660,0.84
+2021,Kalaburagi,tur,pulse,169035,143725,0.85
+2022,Kalaburagi,tur,pulse,160568,128716,0.8
+2023,Kalaburagi,tur,pulse,149101,98802,0.66
+2024,Kalaburagi,tur,pulse,155206,117071,0.75
+2025,Kalaburagi,tur,pulse,164129,134245,0.82
+2026,Kalaburagi,tur,pulse,169877,149076,0.88
+2000,Kodagu,rice,cereal,37271,115501,3.1
+2001,Kodagu,rice,cereal,37851,125019,3.3
+2002,Kodagu,rice,cereal,37542,121307,3.23
+2003,Kodagu,rice,cereal,37244,109599,2.94
+2004,Kodagu,rice,cereal,37690,112832,2.99
+2005,Kodagu,rice,cereal,40851,159856,3.91
+2006,Kodagu,rice,cereal,41144,159246,3.87
+2007,Kodagu,rice,cereal,40563,151154,3.73
+2008,Kodagu,rice,cereal,38453,128062,3.33
+2009,Kodagu,rice,cereal,40212,145208,3.61
+2010,Kodagu,rice,cereal,41722,163173,3.91
+2011,Kodagu,rice,cereal,39816,138956,3.49
+2012,Kodagu,rice,cereal,38988,141724,3.64
+2013,Kodagu,rice,cereal,39420,128394,3.26
+2014,Kodagu,rice,cereal,41799,172680,4.13
+2015,Kodagu,rice,cereal,40423,153180,3.79
+2016,Kodagu,rice,cereal,40289,139810,3.47
+2017,Kodagu,rice,cereal,40003,150349,3.76
+2018,Kodagu,rice,cereal,42263,183848,4.35
+2019,Kodagu,rice,cereal,41353,177438,4.29
+2020,Kodagu,rice,cereal,42580,175605,4.12
+2021,Kodagu,rice,cereal,42372,184514,4.35
+2022,Kodagu,rice,cereal,43079,192909,4.48
+2023,Kodagu,rice,cereal,42322,186131,4.4
+2024,Kodagu,rice,cereal,42626,188930,4.43
+2025,Kodagu,rice,cereal,42090,170395,4.05
+2026,Kodagu,rice,cereal,41007,159716,3.89
+2000,Kodagu,ragi,cereal,13722,26340,1.92
+2001,Kodagu,ragi,cereal,14148,29705,2.1
+2002,Kodagu,ragi,cereal,13809,27311,1.98
+2003,Kodagu,ragi,cereal,13478,24794,1.84
+2004,Kodagu,ragi,cereal,13789,25632,1.86
+2005,Kodagu,ragi,cereal,16438,49207,2.99
+2006,Kodagu,ragi,cereal,16618,44755,2.69
+2007,Kodagu,ragi,cereal,16043,44796,2.79
+2008,Kodagu,ragi,cereal,14152,30627,2.16
+2009,Kodagu,ragi,cereal,15593,38380,2.46
+2010,Kodagu,ragi,cereal,16821,50402,3.0
+2011,Kodagu,ragi,cereal,15105,35252,2.33
+2012,Kodagu,ragi,cereal,14318,31577,2.21
+2013,Kodagu,ragi,cereal,14617,34595,2.37
+2014,Kodagu,ragi,cereal,16593,48371,2.92
+2015,Kodagu,ragi,cereal,15334,38085,2.48
+2016,Kodagu,ragi,cereal,15145,39260,2.59
+2017,Kodagu,ragi,cereal,14825,34759,2.34
+2018,Kodagu,ragi,cereal,16699,51545,3.09
+2019,Kodagu,ragi,cereal,15841,43070,2.72
+2020,Kodagu,ragi,cereal,16825,53360,3.17
+2021,Kodagu,ragi,cereal,16572,47341,2.86
+2022,Kodagu,ragi,cereal,17108,54679,3.2
+2023,Kodagu,ragi,cereal,16382,47324,2.89
+2024,Kodagu,ragi,cereal,16571,50106,3.02
+2025,Kodagu,ragi,cereal,16035,47007,2.93
+2026,Kodagu,ragi,cereal,15029,37534,2.5
+2000,Kodagu,jowar,cereal,3424,3591,1.05
+2001,Kodagu,jowar,cereal,3542,3938,1.11
+2002,Kodagu,jowar,cereal,3445,3797,1.1
+2003,Kodagu,jowar,cereal,3351,3464,1.03
+2004,Kodagu,jowar,cereal,3437,4105,1.19
+2005,Kodagu,jowar,cereal,4176,6086,1.46
+2006,Kodagu,jowar,cereal,4224,7157,1.69
+2007,Kodagu,jowar,cereal,4062,6394,1.57
+2008,Kodagu,jowar,cereal,3532,4300,1.22
+2009,Kodagu,jowar,cereal,3933,5818,1.48
+2010,Kodagu,jowar,cereal,4274,7939,1.86
+2011,Kodagu,jowar,cereal,3793,4903,1.29
+2012,Kodagu,jowar,cereal,3571,3879,1.09
+2013,Kodagu,jowar,cereal,3653,4607,1.26
+2014,Kodagu,jowar,cereal,4204,7515,1.79
+2015,Kodagu,jowar,cereal,3850,5120,1.33
+2016,Kodagu,jowar,cereal,3796,5633,1.48
+2017,Kodagu,jowar,cereal,3705,4611,1.24
+2018,Kodagu,jowar,cereal,4227,6706,1.59
+2019,Kodagu,jowar,cereal,3986,6420,1.61
+2020,Kodagu,jowar,cereal,4259,7633,1.79
+2021,Kodagu,jowar,cereal,4187,7685,1.84
+2022,Kodagu,jowar,cereal,4335,7998,1.85
+2023,Kodagu,jowar,cereal,4130,7402,1.79
+2024,Kodagu,jowar,cereal,4181,6997,1.67
+2025,Kodagu,jowar,cereal,4030,6519,1.62
+2026,Kodagu,jowar,cereal,3747,5395,1.44
+2000,Kodagu,maize,cereal,29125,101054,3.47
+2001,Kodagu,maize,cereal,29845,109339,3.66
+2002,Kodagu,maize,cereal,29320,106548,3.63
+2003,Kodagu,maize,cereal,28810,96782,3.36
+2004,Kodagu,maize,cereal,29343,98250,3.35
+2005,Kodagu,maize,cereal,33675,165372,4.91
+2006,Kodagu,maize,cereal,33994,160125,4.71
+2007,Kodagu,maize,cereal,33088,148048,4.47
+2008,Kodagu,maize,cereal,30042,110770,3.69
+2009,Kodagu,maize,cereal,32411,138136,4.26
+2010,Kodagu,maize,cereal,34434,173901,5.05
+2011,Kodagu,maize,cereal,31673,132239,4.18
+2012,Kodagu,maize,cereal,30422,128373,4.22
+2013,Kodagu,maize,cereal,30934,124625,4.03
+2014,Kodagu,maize,cereal,34172,171956,5.03
+2015,Kodagu,maize,cereal,32155,140710,4.38
+2016,Kodagu,maize,cereal,31874,150058,4.71
+2017,Kodagu,maize,cereal,31381,128357,4.09
+2018,Kodagu,maize,cereal,34454,179992,5.22
+2019,Kodagu,maize,cereal,33087,163680,4.95
+2020,Kodagu,maize,cereal,34713,194933,5.62
+2021,Kodagu,maize,cereal,34330,178963,5.21
+2022,Kodagu,maize,cereal,35227,189460,5.38
+2023,Kodagu,maize,cereal,34075,183112,5.37
+2024,Kodagu,maize,cereal,34409,169788,4.93
+2025,Kodagu,maize,cereal,33566,177473,5.29
+2026,Kodagu,maize,cereal,31958,144903,4.53
+2000,Kodagu,tur,pulse,3235,1746,0.54
+2001,Kodagu,tur,pulse,3325,2034,0.61
+2002,Kodagu,tur,pulse,3256,1907,0.59
+2003,Kodagu,tur,pulse,3189,1759,0.55
+2004,Kodagu,tur,pulse,3255,1868,0.57
+2005,Kodagu,tur,pulse,3807,2914,0.77
+2006,Kodagu,tur,pulse,3846,3265,0.85
+2007,Kodagu,tur,pulse,3728,2925,0.78
+2008,Kodagu,tur,pulse,3337,1984,0.59
+2009,Kodagu,tur,pulse,3638,2708,0.74
+2010,Kodagu,tur,pulse,3894,3527,0.91
+2011,Kodagu,tur,pulse,3539,2400,0.68
+2012,Kodagu,tur,pulse,3377,2224,0.66
+2013,Kodagu,tur,pulse,3441,2266,0.66
+2014,Kodagu,tur,pulse,3853,3243,0.84
+2015,Kodagu,tur,pulse,3593,2647,0.74
+2016,Kodagu,tur,pulse,3555,2643,0.74
+2017,Kodagu,tur,pulse,3490,2461,0.71
+2018,Kodagu,tur,pulse,3881,3353,0.86
+2019,Kodagu,tur,pulse,3704,3070,0.83
+2020,Kodagu,tur,pulse,3910,3265,0.83
+2021,Kodagu,tur,pulse,3859,3503,0.91
+2022,Kodagu,tur,pulse,3972,3875,0.98
+2023,Kodagu,tur,pulse,3823,3046,0.8
+2024,Kodagu,tur,pulse,3864,3529,0.91
+2025,Kodagu,tur,pulse,3754,3154,0.84
+2026,Kodagu,tur,pulse,3546,2786,0.79
+2000,Kolar,rice,cereal,40877,172122,4.21
+2001,Kolar,rice,cereal,39287,145235,3.7
+2002,Kolar,rice,cereal,39393,156719,3.98
+2003,Kolar,rice,cereal,39280,143591,3.66
+2004,Kolar,rice,cereal,41104,172365,4.19
+2005,Kolar,rice,cereal,40227,167364,4.16
+2006,Kolar,rice,cereal,41518,179642,4.33
+2007,Kolar,rice,cereal,42549,183003,4.3
+2008,Kolar,rice,cereal,42004,197504,4.7
+2009,Kolar,rice,cereal,41614,183958,4.42
+2010,Kolar,rice,cereal,45687,245674,5.38
+2011,Kolar,rice,cereal,41348,163219,3.95
+2012,Kolar,rice,cereal,39762,158977,4.0
+2013,Kolar,rice,cereal,42861,211994,4.95
+2014,Kolar,rice,cereal,42406,210537,4.96
+2015,Kolar,rice,cereal,41731,196391,4.71
+2016,Kolar,rice,cereal,41808,187145,4.48
+2017,Kolar,rice,cereal,47252,271697,5.75
+2018,Kolar,rice,cereal,42164,182381,4.33
+2019,Kolar,rice,cereal,45231,238891,5.28
+2020,Kolar,rice,cereal,43065,211285,4.91
+2021,Kolar,rice,cereal,44892,236256,5.26
+2022,Kolar,rice,cereal,44269,222903,5.04
+2023,Kolar,rice,cereal,43375,214952,4.96
+2024,Kolar,rice,cereal,43054,211507,4.91
+2025,Kolar,rice,cereal,43664,220926,5.06
+2026,Kolar,rice,cereal,42834,206186,4.81
+2000,Kolar,ragi,cereal,71616,149535,2.09
+2001,Kolar,ragi,cereal,65133,113056,1.74
+2002,Kolar,ragi,cereal,65194,115309,1.77
+2003,Kolar,ragi,cereal,64417,106243,1.65
+2004,Kolar,ragi,cereal,71113,151184,2.13
+2005,Kolar,ragi,cereal,67381,127944,1.9
+2006,Kolar,ragi,cereal,72024,149597,2.08
+2007,Kolar,ragi,cereal,75659,185977,2.46
+2008,Kolar,ragi,cereal,73210,162119,2.21
+2009,Kolar,ragi,cereal,71357,148382,2.08
+2010,Kolar,ragi,cereal,86744,244574,2.82
+2011,Kolar,ragi,cereal,69641,143409,2.06
+2012,Kolar,ragi,cereal,63172,102886,1.63
+2013,Kolar,ragi,cereal,74796,148859,1.99
+2014,Kolar,ragi,cereal,72691,159482,2.19
+2015,Kolar,ragi,cereal,69742,142189,2.04
+2016,Kolar,ragi,cereal,69695,139600,2.0
+2017,Kolar,ragi,cereal,90374,311820,3.45
+2018,Kolar,ragi,cereal,70379,142071,2.02
+2019,Kolar,ragi,cereal,81878,216095,2.64
+2020,Kolar,ragi,cereal,73166,172663,2.36
+2021,Kolar,ragi,cereal,79878,224813,2.81
+2022,Kolar,ragi,cereal,77128,202987,2.63
+2023,Kolar,ragi,cereal,73330,171046,2.33
+2024,Kolar,ragi,cereal,71745,159067,2.22
+2025,Kolar,ragi,cereal,73754,167837,2.28
+2026,Kolar,ragi,cereal,70207,147972,2.11
+2000,Kolar,jowar,cereal,8983,11538,1.28
+2001,Kolar,jowar,cereal,8079,8389,1.04
+2002,Kolar,jowar,cereal,8084,8682,1.07
+2003,Kolar,jowar,cereal,7972,8258,1.04
+2004,Kolar,jowar,cereal,8898,11384,1.28
+2005,Kolar,jowar,cereal,8376,10419,1.24
+2006,Kolar,jowar,cereal,9016,12071,1.34
+2007,Kolar,jowar,cereal,9517,15660,1.65
+2008,Kolar,jowar,cereal,9173,12743,1.39
+2009,Kolar,jowar,cereal,8912,12960,1.45
+2010,Kolar,jowar,cereal,11044,21759,1.97
+2011,Kolar,jowar,cereal,8666,11933,1.38
+2012,Kolar,jowar,cereal,7765,7389,0.95
+2013,Kolar,jowar,cereal,9374,14253,1.52
+2014,Kolar,jowar,cereal,9078,12545,1.38
+2015,Kolar,jowar,cereal,8665,11459,1.32
+2016,Kolar,jowar,cereal,8655,11089,1.28
+2017,Kolar,jowar,cereal,11521,23931,2.08
+2018,Kolar,jowar,cereal,8742,11063,1.27
+2019,Kolar,jowar,cereal,10334,19338,1.87
+2020,Kolar,jowar,cereal,9121,13162,1.44
+2021,Kolar,jowar,cereal,10049,16725,1.66
+2022,Kolar,jowar,cereal,9663,15868,1.64
+2023,Kolar,jowar,cereal,9132,13162,1.44
+2024,Kolar,jowar,cereal,8909,12505,1.4
+2025,Kolar,jowar,cereal,9184,13875,1.51
+2026,Kolar,jowar,cereal,8688,11113,1.28
+2000,Kolar,maize,cereal,34355,129005,3.76
+2001,Kolar,maize,cereal,31946,106844,3.34
+2002,Kolar,maize,cereal,31999,109327,3.42
+2003,Kolar,maize,cereal,31736,113223,3.57
+2004,Kolar,maize,cereal,34285,136709,3.99
+2005,Kolar,maize,cereal,32911,114097,3.47
+2006,Kolar,maize,cereal,34687,146710,4.23
+2007,Kolar,maize,cereal,36084,168556,4.67
+2008,Kolar,maize,cereal,35192,158586,4.51
+2009,Kolar,maize,cereal,34525,139200,4.03
+2010,Kolar,maize,cereal,40343,238174,5.9
+2011,Kolar,maize,cereal,33939,126317,3.72
+2012,Kolar,maize,cereal,31535,117953,3.74
+2013,Kolar,maize,cereal,35937,169033,4.7
+2014,Kolar,maize,cereal,35175,162612,4.62
+2015,Kolar,maize,cereal,34095,137565,4.03
+2016,Kolar,maize,cereal,34107,136243,3.99
+2017,Kolar,maize,cereal,41916,274941,6.56
+2018,Kolar,maize,cereal,34424,149161,4.33
+2019,Kolar,maize,cereal,38779,212271,5.47
+2020,Kolar,maize,cereal,35532,172059,4.84
+2021,Kolar,maize,cereal,38086,210722,5.53
+2022,Kolar,maize,cereal,37081,184256,4.97
+2023,Kolar,maize,cereal,35682,184446,5.17
+2024,Kolar,maize,cereal,35116,169857,4.84
+2025,Kolar,maize,cereal,35902,168758,4.7
+2026,Kolar,maize,cereal,34597,156348,4.52
+2000,Kolar,tur,pulse,13255,10400,0.78
+2001,Kolar,tur,pulse,12190,8267,0.68
+2002,Kolar,tur,pulse,12206,8602,0.7
+2003,Kolar,tur,pulse,12083,7824,0.65
+2004,Kolar,tur,pulse,13195,9933,0.75
+2005,Kolar,tur,pulse,12584,9435,0.75
+2006,Kolar,tur,pulse,13357,11212,0.84
+2007,Kolar,tur,pulse,13963,13024,0.93
+2008,Kolar,tur,pulse,13564,12041,0.89
+2009,Kolar,tur,pulse,13264,10509,0.79
+2010,Kolar,tur,pulse,15811,18531,1.17
+2011,Kolar,tur,pulse,12992,10153,0.78
+2012,Kolar,tur,pulse,11929,8136,0.68
+2013,Kolar,tur,pulse,13855,12496,0.9
+2014,Kolar,tur,pulse,13513,11540,0.85
+2015,Kolar,tur,pulse,13031,10499,0.81
+2016,Kolar,tur,pulse,13029,10401,0.8
+2017,Kolar,tur,pulse,16451,18526,1.13
+2018,Kolar,tur,pulse,13153,9830,0.75
+2019,Kolar,tur,pulse,15059,15113,1.0
+2020,Kolar,tur,pulse,13625,11371,0.83
+2021,Kolar,tur,pulse,14740,15200,1.03
+2022,Kolar,tur,pulse,14291,14602,1.02
+2023,Kolar,tur,pulse,13669,11869,0.87
+2024,Kolar,tur,pulse,13413,11815,0.88
+2025,Kolar,tur,pulse,13751,12521,0.91
+2026,Kolar,tur,pulse,13170,10250,0.78
+2000,Koppal,rice,cereal,40411,161523,4.0
+2001,Koppal,rice,cereal,38649,129776,3.36
+2002,Koppal,rice,cereal,37776,130209,3.45
+2003,Koppal,rice,cereal,39334,145872,3.71
+2004,Koppal,rice,cereal,40124,165886,4.13
+2005,Koppal,rice,cereal,40602,169878,4.18
+2006,Koppal,rice,cereal,41598,186687,4.49
+2007,Koppal,rice,cereal,40987,176261,4.3
+2008,Koppal,rice,cereal,41586,187307,4.5
+2009,Koppal,rice,cereal,41169,192866,4.68
+2010,Koppal,rice,cereal,42061,184086,4.38
+2011,Koppal,rice,cereal,42258,201456,4.77
+2012,Koppal,rice,cereal,40199,175590,4.37
+2013,Koppal,rice,cereal,42326,197257,4.66
+2014,Koppal,rice,cereal,40850,175723,4.3
+2015,Koppal,rice,cereal,41900,202716,4.84
+2016,Koppal,rice,cereal,40910,166438,4.07
+2017,Koppal,rice,cereal,42184,206872,4.9
+2018,Koppal,rice,cereal,43484,229476,5.28
+2019,Koppal,rice,cereal,43236,222649,5.15
+2020,Koppal,rice,cereal,41991,195099,4.65
+2021,Koppal,rice,cereal,43428,210718,4.85
+2022,Koppal,rice,cereal,44730,226811,5.07
+2023,Koppal,rice,cereal,43080,214747,4.98
+2024,Koppal,rice,cereal,44802,249546,5.57
+2025,Koppal,rice,cereal,44598,264494,5.93
+2026,Koppal,rice,cereal,42834,206007,4.81
+2000,Koppal,jowar,cereal,126426,161367,1.28
+2001,Koppal,jowar,cereal,112286,111710,0.99
+2002,Koppal,jowar,cereal,104914,97820,0.93
+2003,Koppal,jowar,cereal,116050,122567,1.06
+2004,Koppal,jowar,cereal,121341,142565,1.17
+2005,Koppal,jowar,cereal,124254,157591,1.27
+2006,Koppal,jowar,cereal,131108,176426,1.35
+2007,Koppal,jowar,cereal,125731,163058,1.3
+2008,Koppal,jowar,cereal,129569,185405,1.43
+2009,Koppal,jowar,cereal,125666,163267,1.3
+2010,Koppal,jowar,cereal,131733,174752,1.33
+2011,Koppal,jowar,cereal,132509,201926,1.52
+2012,Koppal,jowar,cereal,116111,127912,1.1
+2013,Koppal,jowar,cereal,131576,186487,1.42
+2014,Koppal,jowar,cereal,119614,145517,1.22
+2015,Koppal,jowar,cereal,126885,167151,1.32
+2016,Koppal,jowar,cereal,118622,144579,1.22
+2017,Koppal,jowar,cereal,127596,174027,1.36
+2018,Koppal,jowar,cereal,136768,210330,1.54
+2019,Koppal,jowar,cereal,134154,203102,1.51
+2020,Koppal,jowar,cereal,123956,152216,1.23
+2021,Koppal,jowar,cereal,134166,192038,1.43
+2022,Koppal,jowar,cereal,143352,258553,1.8
+2023,Koppal,jowar,cereal,130071,192739,1.48
+2024,Koppal,jowar,cereal,142457,225500,1.58
+2025,Koppal,jowar,cereal,140175,239208,1.71
+2026,Koppal,jowar,cereal,126024,173256,1.37
+2000,Koppal,maize,cereal,59156,290375,4.91
+2001,Koppal,maize,cereal,54531,202790,3.72
+2002,Koppal,maize,cereal,52153,190358,3.65
+2003,Koppal,maize,cereal,55918,243069,4.35
+2004,Koppal,maize,cereal,57743,278165,4.82
+2005,Koppal,maize,cereal,58779,267581,4.55
+2006,Koppal,maize,cereal,61123,314517,5.15
+2007,Koppal,maize,cereal,59407,266755,4.49
+2008,Koppal,maize,cereal,60750,313294,5.16
+2009,Koppal,maize,cereal,59523,283017,4.75
+2010,Koppal,maize,cereal,61606,287080,4.66
+2011,Koppal,maize,cereal,61932,331972,5.36
+2012,Koppal,maize,cereal,56557,260991,4.61
+2013,Koppal,maize,cereal,61760,333696,5.4
+2014,Koppal,maize,cereal,57857,265645,4.59
+2015,Koppal,maize,cereal,60340,330001,5.47
+2016,Koppal,maize,cereal,57666,268433,4.65
+2017,Koppal,maize,cereal,60713,320787,5.28
+2018,Koppal,maize,cereal,63827,380501,5.96
+2019,Koppal,maize,cereal,63028,359744,5.71
+2020,Koppal,maize,cereal,59711,308518,5.17
+2021,Koppal,maize,cereal,63170,333476,5.28
+2022,Koppal,maize,cereal,66288,445174,6.72
+2023,Koppal,maize,cereal,61948,350623,5.66
+2024,Koppal,maize,cereal,66128,416010,6.29
+2025,Koppal,maize,cereal,65439,388376,5.93
+2026,Koppal,maize,cereal,60810,292034,4.8
+2000,Koppal,wheat,cereal,28677,29296,1.02
+2001,Koppal,wheat,cereal,27763,29456,1.06
+2002,Koppal,wheat,cereal,27324,28473,1.04
+2003,Koppal,wheat,cereal,28186,28126,1.0
+2004,Koppal,wheat,cereal,28636,32007,1.12
+2005,Koppal,wheat,cereal,28920,31182,1.08
+2006,Koppal,wheat,cereal,29481,33001,1.12
+2007,Koppal,wheat,cereal,29182,36333,1.25
+2008,Koppal,wheat,cereal,29531,36301,1.23
+2009,Koppal,wheat,cereal,29336,35450,1.21
+2010,Koppal,wheat,cereal,29841,36162,1.21
+2011,Koppal,wheat,cereal,29975,36429,1.22
+2012,Koppal,wheat,cereal,28903,31700,1.1
+2013,Koppal,wheat,cereal,30068,40863,1.36
+2014,Koppal,wheat,cereal,29307,35376,1.21
+2015,Koppal,wheat,cereal,29897,39227,1.31
+2016,Koppal,wheat,cereal,29396,35945,1.22
+2017,Koppal,wheat,cereal,30105,36999,1.23
+2018,Koppal,wheat,cereal,30829,42731,1.39
+2019,Koppal,wheat,cereal,30724,40422,1.32
+2020,Koppal,wheat,cereal,30087,37001,1.23
+2021,Koppal,wheat,cereal,30883,44448,1.44
+2022,Koppal,wheat,cereal,31608,44669,1.41
+2023,Koppal,wheat,cereal,30754,41369,1.35
+2024,Koppal,wheat,cereal,31703,44400,1.4
+2025,Koppal,wheat,cereal,31622,45202,1.43
+2026,Koppal,wheat,cereal,30708,44910,1.46
+2000,Koppal,tur,pulse,67601,52521,0.78
+2001,Koppal,tur,pulse,61550,43810,0.71
+2002,Koppal,tur,pulse,58421,33879,0.58
+2003,Koppal,tur,pulse,63279,43302,0.68
+2004,Koppal,tur,pulse,65615,50231,0.77
+2005,Koppal,tur,pulse,66924,50900,0.76
+2006,Koppal,tur,pulse,69935,56609,0.81
+2007,Koppal,tur,pulse,67666,52982,0.78
+2008,Koppal,tur,pulse,69375,63199,0.91
+2009,Koppal,tur,pulse,67742,52635,0.78
+2010,Koppal,tur,pulse,70413,61665,0.88
+2011,Koppal,tur,pulse,70800,65431,0.92
+2012,Koppal,tur,pulse,63775,46401,0.73
+2013,Koppal,tur,pulse,70502,63256,0.9
+2014,Koppal,tur,pulse,65391,54350,0.83
+2015,Koppal,tur,pulse,68581,59213,0.86
+2016,Koppal,tur,pulse,65067,51286,0.79
+2017,Koppal,tur,pulse,68992,61442,0.89
+2018,Koppal,tur,pulse,73003,73706,1.01
+2019,Koppal,tur,pulse,71927,69592,0.97
+2020,Koppal,tur,pulse,67578,55917,0.83
+2021,Koppal,tur,pulse,72037,66671,0.93
+2022,Koppal,tur,pulse,76053,88279,1.16
+2023,Koppal,tur,pulse,70373,67453,0.96
+2024,Koppal,tur,pulse,75771,73463,0.97
+2025,Koppal,tur,pulse,74839,76819,1.03
+2026,Koppal,tur,pulse,68783,59507,0.87
+2000,Mandya,rice,cereal,50648,190409,3.76
+2001,Mandya,rice,cereal,49514,180240,3.64
+2002,Mandya,rice,cereal,48330,169743,3.51
+2003,Mandya,rice,cereal,50961,190358,3.74
+2004,Mandya,rice,cereal,49077,177505,3.62
+2005,Mandya,rice,cereal,50649,190222,3.76
+2006,Mandya,rice,cereal,51161,205814,4.02
+2007,Mandya,rice,cereal,50630,190553,3.76
+2008,Mandya,rice,cereal,50214,197877,3.94
+2009,Mandya,rice,cereal,51751,209021,4.04
+2010,Mandya,rice,cereal,53220,211726,3.98
+2011,Mandya,rice,cereal,52609,200627,3.81
+2012,Mandya,rice,cereal,50742,205483,4.05
+2013,Mandya,rice,cereal,53294,219831,4.12
+2014,Mandya,rice,cereal,51918,228236,4.4
+2015,Mandya,rice,cereal,51119,201717,3.95
+2016,Mandya,rice,cereal,52189,227891,4.37
+2017,Mandya,rice,cereal,53317,225540,4.23
+2018,Mandya,rice,cereal,55123,271031,4.92
+2019,Mandya,rice,cereal,53815,236529,4.4
+2020,Mandya,rice,cereal,53700,262133,4.88
+2021,Mandya,rice,cereal,52800,221897,4.2
+2022,Mandya,rice,cereal,55259,275495,4.99
+2023,Mandya,rice,cereal,52130,222280,4.26
+2024,Mandya,rice,cereal,52710,232554,4.41
+2025,Mandya,rice,cereal,53077,245116,4.62
+2026,Mandya,rice,cereal,56076,290733,5.18
+2000,Mandya,ragi,cereal,107259,207073,1.93
+2001,Mandya,ragi,cereal,101473,187340,1.85
+2002,Mandya,ragi,cereal,95455,154575,1.62
+2003,Mandya,ragi,cereal,107174,205385,1.92
+2004,Mandya,ragi,cereal,97905,168179,1.72
+2005,Mandya,ragi,cereal,104696,195819,1.87
+2006,Mandya,ragi,cereal,106566,229735,2.16
+2007,Mandya,ragi,cereal,103586,200662,1.94
+2008,Mandya,ragi,cereal,101139,191925,1.9
+2009,Mandya,ragi,cereal,107769,227476,2.11
+2010,Mandya,ragi,cereal,114087,267581,2.35
+2011,Mandya,ragi,cereal,110731,257527,2.33
+2012,Mandya,ragi,cereal,101543,194572,1.92
+2013,Mandya,ragi,cereal,112892,241941,2.14
+2014,Mandya,ragi,cereal,105981,223127,2.11
+2015,Mandya,ragi,cereal,101753,198853,1.95
+2016,Mandya,ragi,cereal,106216,245811,2.31
+2017,Mandya,ragi,cereal,110948,266957,2.41
+2018,Mandya,ragi,cereal,118830,303343,2.55
+2019,Mandya,ragi,cereal,112236,260303,2.32
+2020,Mandya,ragi,cereal,111188,278673,2.51
+2021,Mandya,ragi,cereal,106495,232002,2.18
+2022,Mandya,ragi,cereal,117413,319071,2.72
+2023,Mandya,ragi,cereal,102355,222456,2.17
+2024,Mandya,ragi,cereal,104538,214848,2.06
+2025,Mandya,ragi,cereal,105729,235272,2.23
+2026,Mandya,ragi,cereal,119160,352101,2.95
+2000,Mandya,jowar,cereal,10144,13257,1.31
+2001,Mandya,jowar,cereal,9535,11603,1.22
+2002,Mandya,jowar,cereal,8901,9828,1.1
+2003,Mandya,jowar,cereal,10123,14333,1.42
+2004,Mandya,jowar,cereal,9149,10153,1.11
+2005,Mandya,jowar,cereal,9855,13076,1.33
+2006,Mandya,jowar,cereal,10046,14460,1.44
+2007,Mandya,jowar,cereal,9730,13008,1.34
+2008,Mandya,jowar,cereal,9470,10955,1.16
+2009,Mandya,jowar,cereal,10159,14168,1.39
+2010,Mandya,jowar,cereal,10816,19058,1.76
+2011,Mandya,jowar,cereal,10460,16023,1.53
+2012,Mandya,jowar,cereal,9495,11818,1.24
+2013,Mandya,jowar,cereal,10678,17157,1.61
+2014,Mandya,jowar,cereal,9951,13709,1.38
+2015,Mandya,jowar,cereal,9504,12074,1.27
+2016,Mandya,jowar,cereal,9967,13586,1.36
+2017,Mandya,jowar,cereal,10457,17252,1.65
+2018,Mandya,jowar,cereal,11277,21311,1.89
+2019,Mandya,jowar,cereal,10583,17337,1.64
+2020,Mandya,jowar,cereal,10469,16282,1.56
+2021,Mandya,jowar,cereal,9974,14577,1.46
+2022,Mandya,jowar,cereal,11112,20988,1.89
+2023,Mandya,jowar,cereal,9533,12653,1.33
+2024,Mandya,jowar,cereal,9757,13402,1.37
+2025,Mandya,jowar,cereal,9877,13803,1.4
+2026,Mandya,jowar,cereal,11277,22147,1.96
+2000,Mandya,maize,cereal,38670,180878,4.68
+2001,Mandya,maize,cereal,37065,161348,4.35
+2002,Mandya,maize,cereal,35394,138715,3.92
+2003,Mandya,maize,cereal,38745,196348,5.07
+2004,Mandya,maize,cereal,36154,151840,4.2
+2005,Mandya,maize,cereal,38110,176266,4.63
+2006,Mandya,maize,cereal,38673,201994,5.22
+2007,Mandya,maize,cereal,37862,188909,4.99
+2008,Mandya,maize,cereal,37203,173874,4.67
+2009,Mandya,maize,cereal,39113,211855,5.42
+2010,Mandya,maize,cereal,40935,221134,5.4
+2011,Mandya,maize,cereal,40018,211492,5.28
+2012,Mandya,maize,cereal,37450,169858,4.54
+2013,Mandya,maize,cereal,40696,242955,5.97
+2014,Mandya,maize,cereal,38773,182755,4.71
+2015,Mandya,maize,cereal,37609,177797,4.73
+2016,Mandya,maize,cereal,38906,192427,4.95
+2017,Mandya,maize,cereal,40279,210349,5.22
+2018,Mandya,maize,cereal,42544,242205,5.69
+2019,Mandya,maize,cereal,40710,229865,5.65
+2020,Mandya,maize,cereal,40446,235373,5.82
+2021,Mandya,maize,cereal,39151,209079,5.34
+2022,Mandya,maize,cereal,42276,247706,5.86
+2023,Mandya,maize,cereal,38045,199258,5.24
+2024,Mandya,maize,cereal,38696,210523,5.44
+2025,Mandya,maize,cereal,39066,208767,5.34
+2026,Mandya,maize,cereal,42903,275610,6.42
+2000,Mandya,tur,pulse,14993,12594,0.84
+2001,Mandya,tur,pulse,14277,11429,0.8
+2002,Mandya,tur,pulse,13532,9277,0.69
+2003,Mandya,tur,pulse,15002,13261,0.88
+2004,Mandya,tur,pulse,13851,9942,0.72
+2005,Mandya,tur,pulse,14705,12867,0.88
+2006,Mandya,tur,pulse,14945,12196,0.82
+2007,Mandya,tur,pulse,14579,11564,0.79
+2008,Mandya,tur,pulse,14280,11244,0.79
+2009,Mandya,tur,pulse,15114,13004,0.86
+2010,Mandya,tur,pulse,15910,15964,1.0
+2011,Mandya,tur,pulse,15497,16370,1.06
+2012,Mandya,tur,pulse,14356,12097,0.84
+2013,Mandya,tur,pulse,15779,16187,1.03
+2014,Mandya,tur,pulse,14923,12426,0.83
+2015,Mandya,tur,pulse,14402,11452,0.8
+2016,Mandya,tur,pulse,14965,13024,0.87
+2017,Mandya,tur,pulse,15562,15078,0.97
+2018,Mandya,tur,pulse,16553,19177,1.16
+2019,Mandya,tur,pulse,15736,17169,1.09
+2020,Mandya,tur,pulse,15612,15309,0.98
+2021,Mandya,tur,pulse,15032,13166,0.88
+2022,Mandya,tur,pulse,16402,17265,1.05
+2023,Mandya,tur,pulse,14528,12152,0.84
+2024,Mandya,tur,pulse,14807,13803,0.93
+2025,Mandya,tur,pulse,14962,12738,0.85
+2026,Mandya,tur,pulse,16645,17495,1.05
+2000,Mysuru,rice,cereal,56363,232037,4.12
+2001,Mysuru,rice,cereal,55364,193570,3.5
+2002,Mysuru,rice,cereal,55236,197807,3.58
+2003,Mysuru,rice,cereal,55664,199718,3.59
+2004,Mysuru,rice,cereal,58743,242713,4.13
+2005,Mysuru,rice,cereal,57723,237154,4.11
+2006,Mysuru,rice,cereal,57659,224802,3.9
+2007,Mysuru,rice,cereal,59864,290105,4.85
+2008,Mysuru,rice,cereal,58296,247478,4.25
+2009,Mysuru,rice,cereal,56655,225599,3.98
+2010,Mysuru,rice,cereal,58546,238541,4.07
+2011,Mysuru,rice,cereal,61558,287602,4.67
+2012,Mysuru,rice,cereal,57535,226449,3.94
+2013,Mysuru,rice,cereal,58486,250576,4.28
+2014,Mysuru,rice,cereal,57324,231399,4.04
+2015,Mysuru,rice,cereal,58856,245233,4.17
+2016,Mysuru,rice,cereal,57504,235073,4.09
+2017,Mysuru,rice,cereal,60147,283258,4.71
+2018,Mysuru,rice,cereal,62111,302629,4.87
+2019,Mysuru,rice,cereal,60497,274142,4.53
+2020,Mysuru,rice,cereal,63304,325801,5.15
+2021,Mysuru,rice,cereal,60195,269416,4.48
+2022,Mysuru,rice,cereal,63908,320575,5.02
+2023,Mysuru,rice,cereal,60054,268072,4.46
+2024,Mysuru,rice,cereal,62245,292390,4.7
+2025,Mysuru,rice,cereal,64881,354370,5.46
+2026,Mysuru,rice,cereal,60682,297891,4.91
+2000,Mysuru,ragi,cereal,96816,181666,1.88
+2001,Mysuru,ragi,cereal,92442,166952,1.81
+2002,Mysuru,ragi,cereal,91456,150011,1.64
+2003,Mysuru,ragi,cereal,92627,171621,1.85
+2004,Mysuru,ragi,cereal,104112,230529,2.21
+2005,Mysuru,ragi,cereal,99656,204059,2.05
+2006,Mysuru,ragi,cereal,98917,206796,2.09
+2007,Mysuru,ragi,cereal,107002,267756,2.5
+2008,Mysuru,ragi,cereal,100417,205868,2.05
+2009,Mysuru,ragi,cereal,93548,164591,1.76
+2010,Mysuru,ragi,cereal,100409,215077,2.14
+2011,Mysuru,ragi,cereal,111633,306543,2.75
+2012,Mysuru,ragi,cereal,95500,169936,1.78
+2013,Mysuru,ragi,cereal,98707,202160,2.05
+2014,Mysuru,ragi,cereal,93700,183170,1.95
+2015,Mysuru,ragi,cereal,99168,204142,2.06
+2016,Mysuru,ragi,cereal,93420,173103,1.85
+2017,Mysuru,ragi,cereal,103210,224458,2.17
+2018,Mysuru,ragi,cereal,110359,288328,2.61
+2019,Mysuru,ragi,cereal,103590,233094,2.25
+2020,Mysuru,ragi,cereal,114016,302320,2.65
+2021,Mysuru,ragi,cereal,101436,228528,2.25
+2022,Mysuru,ragi,cereal,115387,349402,3.03
+2023,Mysuru,ragi,cereal,99913,215554,2.16
+2024,Mysuru,ragi,cereal,107943,283492,2.63
+2025,Mysuru,ragi,cereal,117701,372177,3.16
+2026,Mysuru,ragi,cereal,100885,231083,2.29
+2000,Mysuru,jowar,cereal,10306,12470,1.21
+2001,Mysuru,jowar,cereal,9784,10260,1.05
+2002,Mysuru,jowar,cereal,9662,10928,1.13
+2003,Mysuru,jowar,cereal,9796,10508,1.07
+2004,Mysuru,jowar,cereal,11152,14967,1.34
+2005,Mysuru,jowar,cereal,10620,13615,1.28
+2006,Mysuru,jowar,cereal,10527,13937,1.32
+2007,Mysuru,jowar,cereal,11480,18877,1.64
+2008,Mysuru,jowar,cereal,10696,14545,1.36
+2009,Mysuru,jowar,cereal,9878,11253,1.14
+2010,Mysuru,jowar,cereal,10686,13601,1.27
+2011,Mysuru,jowar,cereal,12010,19560,1.63
+2012,Mysuru,jowar,cereal,10095,12884,1.28
+2013,Mysuru,jowar,cereal,10470,13423,1.28
+2014,Mysuru,jowar,cereal,9873,12016,1.22
+2015,Mysuru,jowar,cereal,10515,14672,1.4
+2016,Mysuru,jowar,cereal,9830,10805,1.1
+2017,Mysuru,jowar,cereal,10985,15707,1.43
+2018,Mysuru,jowar,cereal,11827,19522,1.65
+2019,Mysuru,jowar,cereal,11021,15232,1.38
+2020,Mysuru,jowar,cereal,12251,20647,1.69
+2021,Mysuru,jowar,cereal,10756,15537,1.44
+2022,Mysuru,jowar,cereal,12404,22205,1.79
+2023,Mysuru,jowar,cereal,10567,14314,1.35
+2024,Mysuru,jowar,cereal,11513,18760,1.63
+2025,Mysuru,jowar,cereal,12664,25361,2.0
+2026,Mysuru,jowar,cereal,10668,14329,1.34
+2000,Mysuru,maize,cereal,45008,161610,3.59
+2001,Mysuru,maize,cereal,43471,145958,3.36
+2002,Mysuru,maize,cereal,43156,146428,3.39
+2003,Mysuru,maize,cereal,43619,149979,3.44
+2004,Mysuru,maize,cereal,47802,178518,3.73
+2005,Mysuru,maize,cereal,46234,179121,3.87
+2006,Mysuru,maize,cereal,46008,186172,4.05
+2007,Mysuru,maize,cereal,48965,206758,4.22
+2008,Mysuru,maize,cereal,46630,181701,3.9
+2009,Mysuru,maize,cereal,44193,140252,3.17
+2010,Mysuru,maize,cereal,46708,190701,4.08
+2011,Mysuru,maize,cereal,50797,249198,4.91
+2012,Mysuru,maize,cereal,45018,168137,3.73
+2013,Mysuru,maize,cereal,46215,196743,4.26
+2014,Mysuru,maize,cereal,44449,164267,3.7
+2015,Mysuru,maize,cereal,46462,176066,3.79
+2016,Mysuru,maize,cereal,44429,159386,3.59
+2017,Mysuru,maize,cereal,48001,201309,4.19
+2018,Mysuru,maize,cereal,50619,244853,4.84
+2019,Mysuru,maize,cereal,48218,216522,4.49
+2020,Mysuru,maize,cereal,52019,274983,5.29
+2021,Mysuru,maize,cereal,47522,203831,4.29
+2022,Mysuru,maize,cereal,52595,267797,5.09
+2023,Mysuru,maize,cereal,47053,201144,4.27
+2024,Mysuru,maize,cereal,49990,236318,4.73
+2025,Mysuru,maize,cereal,53550,293754,5.49
+2026,Mysuru,maize,cereal,47525,213234,4.49
+2000,Mysuru,tur,pulse,19098,13194,0.69
+2001,Mysuru,tur,pulse,18340,11994,0.65
+2002,Mysuru,tur,pulse,18176,11742,0.65
+2003,Mysuru,tur,pulse,18390,12050,0.66
+2004,Mysuru,tur,pulse,20410,17105,0.84
+2005,Mysuru,tur,pulse,19638,15967,0.81
+2006,Mysuru,tur,pulse,19517,15696,0.8
+2007,Mysuru,tur,pulse,20941,16994,0.81
+2008,Mysuru,tur,pulse,19797,15074,0.76
+2009,Mysuru,tur,pulse,18602,12105,0.65
+2010,Mysuru,tur,pulse,19813,15049,0.76
+2011,Mysuru,tur,pulse,21787,18969,0.87
+2012,Mysuru,tur,pulse,18970,14060,0.74
+2013,Mysuru,tur,pulse,19540,15973,0.82
+2014,Mysuru,tur,pulse,18672,12364,0.66
+2015,Mysuru,tur,pulse,19638,14246,0.73
+2016,Mysuru,tur,pulse,18640,12845,0.69
+2017,Mysuru,tur,pulse,20363,17735,0.87
+2018,Mysuru,tur,pulse,21623,19801,0.92
+2019,Mysuru,tur,pulse,20447,17202,0.84
+2020,Mysuru,tur,pulse,22281,23183,1.04
+2021,Mysuru,tur,pulse,20087,16351,0.81
+2022,Mysuru,tur,pulse,22538,22388,0.99
+2023,Mysuru,tur,pulse,19837,15676,0.79
+2024,Mysuru,tur,pulse,21252,18965,0.89
+2025,Mysuru,tur,pulse,22969,23258,1.01
+2026,Mysuru,tur,pulse,20033,16851,0.84
+2000,Raichur,rice,cereal,73355,253291,3.45
+2001,Raichur,rice,cereal,72293,244079,3.38
+2002,Raichur,rice,cereal,72864,279208,3.83
+2003,Raichur,rice,cereal,73025,259205,3.55
+2004,Raichur,rice,cereal,72658,258269,3.55
+2005,Raichur,rice,cereal,76365,292196,3.83
+2006,Raichur,rice,cereal,75840,285737,3.77
+2007,Raichur,rice,cereal,76256,291437,3.82
+2008,Raichur,rice,cereal,75747,291569,3.85
+2009,Raichur,rice,cereal,74498,292570,3.93
+2010,Raichur,rice,cereal,79836,334098,4.18
+2011,Raichur,rice,cereal,78186,317626,4.06
+2012,Raichur,rice,cereal,76500,333660,4.36
+2013,Raichur,rice,cereal,78408,329587,4.2
+2014,Raichur,rice,cereal,77694,320026,4.12
+2015,Raichur,rice,cereal,76232,296951,3.9
+2016,Raichur,rice,cereal,75928,312473,4.12
+2017,Raichur,rice,cereal,76218,303283,3.98
+2018,Raichur,rice,cereal,80925,363991,4.5
+2019,Raichur,rice,cereal,77435,311512,4.02
+2020,Raichur,rice,cereal,77354,345194,4.46
+2021,Raichur,rice,cereal,77378,361538,4.67
+2022,Raichur,rice,cereal,80771,399879,4.95
+2023,Raichur,rice,cereal,77406,319677,4.13
+2024,Raichur,rice,cereal,78492,349274,4.45
+2025,Raichur,rice,cereal,79883,361049,4.52
+2026,Raichur,rice,cereal,78500,343673,4.38
+2000,Raichur,jowar,cereal,196445,225991,1.15
+2001,Raichur,jowar,cereal,188209,221338,1.18
+2002,Raichur,jowar,cereal,190844,220097,1.15
+2003,Raichur,jowar,cereal,190746,214918,1.13
+2004,Raichur,jowar,cereal,187140,215425,1.15
+2005,Raichur,jowar,cereal,210637,300581,1.43
+2006,Raichur,jowar,cereal,205975,274928,1.33
+2007,Raichur,jowar,cereal,207583,304217,1.47
+2008,Raichur,jowar,cereal,203027,282186,1.39
+2009,Raichur,jowar,cereal,193550,232593,1.2
+2010,Raichur,jowar,cereal,227903,368676,1.62
+2011,Raichur,jowar,cereal,215758,336023,1.56
+2012,Raichur,jowar,cereal,203373,270499,1.33
+2013,Raichur,jowar,cereal,214899,328228,1.53
+2014,Raichur,jowar,cereal,208984,280116,1.34
+2015,Raichur,jowar,cereal,198088,279442,1.41
+2016,Raichur,jowar,cereal,194900,254488,1.31
+2017,Raichur,jowar,cereal,195664,250113,1.28
+2018,Raichur,jowar,cereal,225813,390587,1.73
+2019,Raichur,jowar,cereal,201423,264052,1.31
+2020,Raichur,jowar,cereal,199720,242198,1.21
+2021,Raichur,jowar,cereal,198712,262094,1.32
+2022,Raichur,jowar,cereal,220120,363853,1.65
+2023,Raichur,jowar,cereal,196566,259597,1.32
+2024,Raichur,jowar,cereal,202628,286522,1.41
+2025,Raichur,jowar,cereal,210716,311200,1.48
+2026,Raichur,jowar,cereal,200346,260709,1.3
+2000,Raichur,maize,cereal,101800,517011,5.08
+2001,Raichur,maize,cereal,98925,450262,4.55
+2002,Raichur,maize,cereal,100005,496212,4.96
+2003,Raichur,maize,cereal,100090,508995,5.09
+2004,Raichur,maize,cereal,98899,487467,4.93
+2005,Raichur,maize,cereal,107571,579828,5.39
+2006,Raichur,maize,cereal,105996,615671,5.81
+2007,Raichur,maize,cereal,106702,587325,5.5
+2008,Raichur,maize,cereal,105165,556621,5.29
+2009,Raichur,maize,cereal,101838,539536,5.3
+2010,Raichur,maize,cereal,114460,779880,6.81
+2011,Raichur,maize,cereal,110162,685569,6.22
+2012,Raichur,maize,cereal,105777,611072,5.78
+2013,Raichur,maize,cereal,110092,705555,6.41
+2014,Raichur,maize,cereal,108061,652962,6.04
+2015,Raichur,maize,cereal,104217,594508,5.7
+2016,Raichur,maize,cereal,103178,534656,5.18
+2017,Raichur,maize,cereal,103578,587934,5.68
+2018,Raichur,maize,cereal,114669,756230,6.59
+2019,Raichur,maize,cereal,105916,593810,5.61
+2020,Raichur,maize,cereal,105417,598769,5.68
+2021,Raichur,maize,cereal,105172,632304,6.01
+2022,Raichur,maize,cereal,113083,779126,6.89
+2023,Raichur,maize,cereal,104634,603011,5.76
+2024,Raichur,maize,cereal,106961,666763,6.23
+2025,Raichur,maize,cereal,110025,698043,6.34
+2026,Raichur,maize,cereal,106373,640097,6.02
+2000,Raichur,wheat,cereal,50757,55833,1.1
+2001,Raichur,wheat,cereal,50255,49640,0.99
+2002,Raichur,wheat,cereal,50603,56341,1.11
+2003,Raichur,wheat,cereal,50737,55602,1.1
+2004,Raichur,wheat,cereal,50597,52927,1.05
+2005,Raichur,wheat,cereal,52573,62773,1.19
+2006,Raichur,wheat,cereal,52351,62948,1.2
+2007,Raichur,wheat,cereal,52618,63787,1.21
+2008,Raichur,wheat,cereal,52404,64048,1.22
+2009,Raichur,wheat,cereal,51806,61340,1.18
+2010,Raichur,wheat,cereal,54630,66059,1.21
+2011,Raichur,wheat,cereal,53823,71338,1.33
+2012,Raichur,wheat,cereal,52998,63014,1.19
+2013,Raichur,wheat,cereal,54039,66368,1.23
+2014,Raichur,wheat,cereal,53719,73376,1.37
+2015,Raichur,wheat,cereal,53010,59593,1.12
+2016,Raichur,wheat,cereal,52903,67581,1.28
+2017,Raichur,wheat,cereal,53104,66437,1.25
+2018,Raichur,wheat,cereal,55600,78401,1.41
+2019,Raichur,wheat,cereal,53837,71877,1.34
+2020,Raichur,wheat,cereal,53846,71815,1.33
+2021,Raichur,wheat,cereal,53909,68982,1.28
+2022,Raichur,wheat,cereal,55722,80947,1.45
+2023,Raichur,wheat,cereal,54025,71512,1.32
+2024,Raichur,wheat,cereal,54640,72283,1.32
+2025,Raichur,wheat,cereal,55413,79743,1.44
+2026,Raichur,wheat,cereal,54745,78366,1.43
+2000,Raichur,tur,pulse,107774,92914,0.86
+2001,Raichur,tur,pulse,104237,73135,0.7
+2002,Raichur,tur,pulse,105482,87996,0.83
+2003,Raichur,tur,pulse,105524,82395,0.78
+2004,Raichur,tur,pulse,104023,81214,0.78
+2005,Raichur,tur,pulse,114443,109043,0.95
+2006,Raichur,tur,pulse,112478,96127,0.85
+2007,Raichur,tur,pulse,113271,107902,0.95
+2008,Raichur,tur,pulse,111352,100367,0.9
+2009,Raichur,tur,pulse,107270,95415,0.89
+2010,Raichur,tur,pulse,122464,133895,1.09
+2011,Raichur,tur,pulse,117208,108555,0.93
+2012,Raichur,tur,pulse,111847,105322,0.94
+2013,Raichur,tur,pulse,117001,121814,1.04
+2014,Raichur,tur,pulse,114486,110606,0.97
+2015,Raichur,tur,pulse,109779,105052,0.96
+2016,Raichur,tur,pulse,108462,96936,0.89
+2017,Raichur,tur,pulse,108884,100363,0.92
+2018,Raichur,tur,pulse,122229,137856,1.13
+2019,Raichur,tur,pulse,111588,108958,0.98
+2020,Raichur,tur,pulse,110924,101540,0.92
+2021,Raichur,tur,pulse,110566,106136,0.96
+2022,Raichur,tur,pulse,120067,131480,1.1
+2023,Raichur,tur,pulse,109794,101879,0.93
+2024,Raichur,tur,pulse,112545,112243,1.0
+2025,Raichur,tur,pulse,116188,123727,1.06
+2026,Raichur,tur,pulse,111713,102831,0.92
+2000,Ramanagara,rice,cereal,31626,118264,3.74
+2001,Ramanagara,rice,cereal,33928,148071,4.36
+2002,Ramanagara,rice,cereal,31681,119337,3.77
+2003,Ramanagara,rice,cereal,33122,141995,4.29
+2004,Ramanagara,rice,cereal,31911,124525,3.9
+2005,Ramanagara,rice,cereal,33639,149775,4.45
+2006,Ramanagara,rice,cereal,33222,152518,4.59
+2007,Ramanagara,rice,cereal,35390,185775,5.25
+2008,Ramanagara,rice,cereal,31979,138235,4.32
+2009,Ramanagara,rice,cereal,32547,141587,4.35
+2010,Ramanagara,rice,cereal,33393,149101,4.47
+2011,Ramanagara,rice,cereal,33939,160045,4.72
+2012,Ramanagara,rice,cereal,33253,151742,4.56
+2013,Ramanagara,rice,cereal,34166,159859,4.68
+2014,Ramanagara,rice,cereal,34837,168411,4.83
+2015,Ramanagara,rice,cereal,34139,154680,4.53
+2016,Ramanagara,rice,cereal,33374,146583,4.39
+2017,Ramanagara,rice,cereal,34198,145591,4.26
+2018,Ramanagara,rice,cereal,34662,176001,5.08
+2019,Ramanagara,rice,cereal,33725,162678,4.82
+2020,Ramanagara,rice,cereal,35313,183448,5.19
+2021,Ramanagara,rice,cereal,34822,180802,5.19
+2022,Ramanagara,rice,cereal,38084,237724,6.24
+2023,Ramanagara,rice,cereal,34605,178523,5.16
+2024,Ramanagara,rice,cereal,35715,184261,5.16
+2025,Ramanagara,rice,cereal,35581,187467,5.27
+2026,Ramanagara,rice,cereal,35138,187692,5.34
+2000,Ramanagara,ragi,cereal,61448,99618,1.62
+2001,Ramanagara,ragi,cereal,71470,160361,2.24
+2002,Ramanagara,ragi,cereal,61049,96046,1.57
+2003,Ramanagara,ragi,cereal,67202,121639,1.81
+2004,Ramanagara,ragi,cereal,61436,96510,1.57
+2005,Ramanagara,ragi,cereal,68879,141711,2.06
+2006,Ramanagara,ragi,cereal,66685,135843,2.04
+2007,Ramanagara,ragi,cereal,76103,197234,2.59
+2008,Ramanagara,ragi,cereal,60452,95788,1.58
+2009,Ramanagara,ragi,cereal,62680,110827,1.77
+2010,Ramanagara,ragi,cereal,66160,128572,1.94
+2011,Ramanagara,ragi,cereal,68293,136785,2.0
+2012,Ramanagara,ragi,cereal,64886,128133,1.97
+2013,Ramanagara,ragi,cereal,68667,142920,2.08
+2014,Ramanagara,ragi,cereal,71357,149686,2.1
+2015,Ramanagara,ragi,cereal,67900,137043,2.02
+2016,Ramanagara,ragi,cereal,64137,115950,1.81
+2017,Ramanagara,ragi,cereal,67518,138543,2.05
+2018,Ramanagara,ragi,cereal,69283,135074,1.95
+2019,Ramanagara,ragi,cereal,64747,121603,1.88
+2020,Ramanagara,ragi,cereal,71562,150470,2.1
+2021,Ramanagara,ragi,cereal,69031,142489,2.06
+2022,Ramanagara,ragi,cereal,83370,265784,3.19
+2023,Ramanagara,ragi,cereal,67413,127776,1.9
+2024,Ramanagara,ragi,cereal,72075,173647,2.41
+2025,Ramanagara,ragi,cereal,71151,171902,2.42
+2026,Ramanagara,ragi,cereal,68839,141754,2.06
+2000,Ramanagara,jowar,cereal,7130,7098,1.0
+2001,Ramanagara,jowar,cereal,8426,11078,1.31
+2002,Ramanagara,jowar,cereal,7071,7080,1.0
+2003,Ramanagara,jowar,cereal,7866,10133,1.29
+2004,Ramanagara,jowar,cereal,7115,6746,0.95
+2005,Ramanagara,jowar,cereal,8077,10707,1.33
+2006,Ramanagara,jowar,cereal,7789,8113,1.04
+2007,Ramanagara,jowar,cereal,9006,12892,1.43
+2008,Ramanagara,jowar,cereal,6974,6181,0.89
+2009,Ramanagara,jowar,cereal,7259,6553,0.9
+2010,Ramanagara,jowar,cereal,7707,8799,1.14
+2011,Ramanagara,jowar,cereal,7981,10192,1.28
+2012,Ramanagara,jowar,cereal,7535,8871,1.18
+2013,Ramanagara,jowar,cereal,8022,9959,1.24
+2014,Ramanagara,jowar,cereal,8368,11701,1.4
+2015,Ramanagara,jowar,cereal,7916,9848,1.24
+2016,Ramanagara,jowar,cereal,7425,7952,1.07
+2017,Ramanagara,jowar,cereal,7860,9572,1.22
+2018,Ramanagara,jowar,cereal,8085,10529,1.3
+2019,Ramanagara,jowar,cereal,7494,7535,1.01
+2020,Ramanagara,jowar,cereal,8374,11688,1.4
+2021,Ramanagara,jowar,cereal,8043,10761,1.34
+2022,Ramanagara,jowar,cereal,9898,18828,1.9
+2023,Ramanagara,jowar,cereal,7826,9207,1.18
+2024,Ramanagara,jowar,cereal,8427,11766,1.4
+2025,Ramanagara,jowar,cereal,8304,12022,1.45
+2026,Ramanagara,jowar,cereal,8001,10416,1.3
+2000,Ramanagara,maize,cereal,25928,90083,3.47
+2001,Ramanagara,maize,cereal,29205,131145,4.49
+2002,Ramanagara,maize,cereal,25846,91826,3.55
+2003,Ramanagara,maize,cereal,27867,123251,4.42
+2004,Ramanagara,maize,cereal,26020,100242,3.85
+2005,Ramanagara,maize,cereal,28460,129234,4.54
+2006,Ramanagara,maize,cereal,27771,119662,4.31
+2007,Ramanagara,maize,cereal,30852,155406,5.04
+2008,Ramanagara,maize,cereal,25796,95879,3.72
+2009,Ramanagara,maize,cereal,26543,100786,3.8
+2010,Ramanagara,maize,cereal,27697,123967,4.48
+2011,Ramanagara,maize,cereal,28413,128707,4.53
+2012,Ramanagara,maize,cereal,27331,113396,4.15
+2013,Ramanagara,maize,cereal,28582,126671,4.43
+2014,Ramanagara,maize,cereal,29479,147716,5.01
+2015,Ramanagara,maize,cereal,28381,120917,4.26
+2016,Ramanagara,maize,cereal,27184,118826,4.37
+2017,Ramanagara,maize,cereal,28305,132778,4.69
+2018,Ramanagara,maize,cereal,28902,142913,4.94
+2019,Ramanagara,maize,cereal,27454,109561,3.99
+2020,Ramanagara,maize,cereal,29689,149915,5.05
+2021,Ramanagara,maize,cereal,28892,133327,4.61
+2022,Ramanagara,maize,cereal,33570,204686,6.1
+2023,Ramanagara,maize,cereal,28415,132554,4.66
+2024,Ramanagara,maize,cereal,29952,163490,5.46
+2025,Ramanagara,maize,cereal,29676,147767,4.98
+2026,Ramanagara,maize,cereal,28949,134142,4.63
+2000,Ramanagara,tur,pulse,8476,5201,0.61
+2001,Ramanagara,tur,pulse,9702,8102,0.84
+2002,Ramanagara,tur,pulse,8435,4937,0.59
+2003,Ramanagara,tur,pulse,9189,6651,0.72
+2004,Ramanagara,tur,pulse,8490,5190,0.61
+2005,Ramanagara,tur,pulse,9402,7265,0.77
+2006,Ramanagara,tur,pulse,9138,6552,0.72
+2007,Ramanagara,tur,pulse,10290,9301,0.9
+2008,Ramanagara,tur,pulse,8386,5232,0.62
+2009,Ramanagara,tur,pulse,8661,5847,0.68
+2010,Ramanagara,tur,pulse,9090,6312,0.69
+2011,Ramanagara,tur,pulse,9354,7551,0.81
+2012,Ramanagara,tur,pulse,8942,6567,0.73
+2013,Ramanagara,tur,pulse,9407,7790,0.83
+2014,Ramanagara,tur,pulse,9739,8013,0.82
+2015,Ramanagara,tur,pulse,9322,7045,0.76
+2016,Ramanagara,tur,pulse,8867,6013,0.68
+2017,Ramanagara,tur,pulse,9283,7217,0.78
+2018,Ramanagara,tur,pulse,9502,7262,0.76
+2019,Ramanagara,tur,pulse,8953,6116,0.68
+2020,Ramanagara,tur,pulse,9788,8788,0.9
+2021,Ramanagara,tur,pulse,9483,7288,0.77
+2022,Ramanagara,tur,pulse,11235,12926,1.15
+2023,Ramanagara,tur,pulse,9294,7343,0.79
+2024,Ramanagara,tur,pulse,9866,8921,0.9
+2025,Ramanagara,tur,pulse,9757,8421,0.86
+2026,Ramanagara,tur,pulse,9479,7885,0.83
+2000,Shivamogga,rice,cereal,121592,408104,3.36
+2001,Shivamogga,rice,cereal,121585,433705,3.57
+2002,Shivamogga,rice,cereal,116827,366709,3.14
+2003,Shivamogga,rice,cereal,122008,438133,3.59
+2004,Shivamogga,rice,cereal,119587,405707,3.39
+2005,Shivamogga,rice,cereal,120701,444472,3.68
+2006,Shivamogga,rice,cereal,123908,442009,3.57
+2007,Shivamogga,rice,cereal,126886,460701,3.63
+2008,Shivamogga,rice,cereal,123153,402026,3.26
+2009,Shivamogga,rice,cereal,123964,438442,3.54
+2010,Shivamogga,rice,cereal,123802,467133,3.77
+2011,Shivamogga,rice,cereal,125634,475944,3.79
+2012,Shivamogga,rice,cereal,123515,461570,3.74
+2013,Shivamogga,rice,cereal,126541,480061,3.79
+2014,Shivamogga,rice,cereal,126375,462801,3.66
+2015,Shivamogga,rice,cereal,126288,507115,4.02
+2016,Shivamogga,rice,cereal,124422,475411,3.82
+2017,Shivamogga,rice,cereal,129742,544575,4.2
+2018,Shivamogga,rice,cereal,130148,508816,3.91
+2019,Shivamogga,rice,cereal,131043,593791,4.53
+2020,Shivamogga,rice,cereal,126718,503648,3.97
+2021,Shivamogga,rice,cereal,131233,547876,4.17
+2022,Shivamogga,rice,cereal,133582,608953,4.56
+2023,Shivamogga,rice,cereal,126072,516872,4.1
+2024,Shivamogga,rice,cereal,139036,654641,4.71
+2025,Shivamogga,rice,cereal,128591,532388,4.14
+2026,Shivamogga,rice,cereal,141094,685725,4.86
+2000,Shivamogga,ragi,cereal,34006,75119,2.21
+2001,Shivamogga,ragi,cereal,33835,71759,2.12
+2002,Shivamogga,ragi,cereal,30708,52883,1.72
+2003,Shivamogga,ragi,cereal,33765,72627,2.15
+2004,Shivamogga,ragi,cereal,32092,62994,1.96
+2005,Shivamogga,ragi,cereal,32619,65953,2.02
+2006,Shivamogga,ragi,cereal,34448,80008,2.32
+2007,Shivamogga,ragi,cereal,36134,89752,2.48
+2008,Shivamogga,ragi,cereal,33645,77537,2.3
+2009,Shivamogga,ragi,cereal,33983,77501,2.28
+2010,Shivamogga,ragi,cereal,33715,76262,2.26
+2011,Shivamogga,ragi,cereal,34688,79641,2.3
+2012,Shivamogga,ragi,cereal,33203,65404,1.97
+2013,Shivamogga,ragi,cereal,34920,80360,2.3
+2014,Shivamogga,ragi,cereal,34650,79709,2.3
+2015,Shivamogga,ragi,cereal,34429,81986,2.38
+2016,Shivamogga,ragi,cereal,33102,67933,2.05
+2017,Shivamogga,ragi,cereal,36245,89039,2.46
+2018,Shivamogga,ragi,cereal,36331,92860,2.56
+2019,Shivamogga,ragi,cereal,36721,89951,2.45
+2020,Shivamogga,ragi,cereal,33864,79631,2.35
+2021,Shivamogga,ragi,cereal,36506,92795,2.54
+2022,Shivamogga,ragi,cereal,37801,103155,2.73
+2023,Shivamogga,ragi,cereal,32962,71046,2.16
+2024,Shivamogga,ragi,cereal,40861,135416,3.31
+2025,Shivamogga,ragi,cereal,34196,77888,2.28
+2026,Shivamogga,ragi,cereal,41809,140647,3.36
+2000,Shivamogga,jowar,cereal,8841,9766,1.1
+2001,Shivamogga,jowar,cereal,8788,9934,1.13
+2002,Shivamogga,jowar,cereal,7883,6439,0.82
+2003,Shivamogga,jowar,cereal,8761,9402,1.07
+2004,Shivamogga,jowar,cereal,8275,8210,0.99
+2005,Shivamogga,jowar,cereal,8422,8583,1.02
+2006,Shivamogga,jowar,cereal,8946,9910,1.11
+2007,Shivamogga,jowar,cereal,9428,11402,1.21
+2008,Shivamogga,jowar,cereal,8707,8925,1.03
+2009,Shivamogga,jowar,cereal,8800,10006,1.14
+2010,Shivamogga,jowar,cereal,8719,9862,1.13
+2011,Shivamogga,jowar,cereal,8996,11418,1.27
+2012,Shivamogga,jowar,cereal,8564,9133,1.07
+2013,Shivamogga,jowar,cereal,9055,11213,1.24
+2014,Shivamogga,jowar,cereal,8973,10719,1.19
+2015,Shivamogga,jowar,cereal,8906,10303,1.16
+2016,Shivamogga,jowar,cereal,8519,8985,1.05
+2017,Shivamogga,jowar,cereal,9422,12262,1.3
+2018,Shivamogga,jowar,cereal,9442,13057,1.38
+2019,Shivamogga,jowar,cereal,9551,11931,1.25
+2020,Shivamogga,jowar,cereal,8724,9478,1.09
+2021,Shivamogga,jowar,cereal,9481,12540,1.32
+2022,Shivamogga,jowar,cereal,9851,13898,1.41
+2023,Shivamogga,jowar,cereal,8452,8809,1.04
+2024,Shivamogga,jowar,cereal,10725,18437,1.72
+2025,Shivamogga,jowar,cereal,8800,9604,1.09
+2026,Shivamogga,jowar,cereal,10991,18683,1.7
+2000,Shivamogga,maize,cereal,85189,336433,3.95
+2001,Shivamogga,maize,cereal,84929,314514,3.7
+2002,Shivamogga,maize,cereal,78884,251179,3.18
+2003,Shivamogga,maize,cereal,84941,347837,4.1
+2004,Shivamogga,maize,cereal,81742,288041,3.52
+2005,Shivamogga,maize,cereal,82846,301748,3.64
+2006,Shivamogga,maize,cereal,86500,355514,4.11
+2007,Shivamogga,maize,cereal,89875,410036,4.56
+2008,Shivamogga,maize,cereal,85078,311022,3.66
+2009,Shivamogga,maize,cereal,85814,346835,4.04
+2010,Shivamogga,maize,cereal,85365,343176,4.02
+2011,Shivamogga,maize,cereal,87344,354141,4.05
+2012,Shivamogga,maize,cereal,84512,324106,3.84
+2013,Shivamogga,maize,cereal,87946,371234,4.22
+2014,Shivamogga,maize,cereal,87493,373450,4.27
+2015,Shivamogga,maize,cereal,87134,373566,4.29
+2016,Shivamogga,maize,cereal,84612,354187,4.19
+2017,Shivamogga,maize,cereal,90838,428201,4.71
+2018,Shivamogga,maize,cereal,91081,426747,4.69
+2019,Shivamogga,maize,cereal,91920,413596,4.5
+2020,Shivamogga,maize,cereal,86401,359375,4.16
+2021,Shivamogga,maize,cereal,91647,445975,4.87
+2022,Shivamogga,maize,cereal,94257,449604,4.77
+2023,Shivamogga,maize,cereal,84860,325535,3.84
+2024,Shivamogga,maize,cereal,100395,605725,6.03
+2025,Shivamogga,maize,cereal,87425,375759,4.3
+2026,Shivamogga,maize,cereal,102399,622085,6.08
+2000,Shivamogga,tur,pulse,10626,8739,0.82
+2001,Shivamogga,tur,pulse,10583,8178,0.77
+2002,Shivamogga,tur,pulse,9717,6973,0.72
+2003,Shivamogga,tur,pulse,10573,8571,0.81
+2004,Shivamogga,tur,pulse,10112,7104,0.7
+2005,Shivamogga,tur,pulse,10263,8206,0.8
+2006,Shivamogga,tur,pulse,10776,8747,0.81
+2007,Shivamogga,tur,pulse,11251,10564,0.94
+2008,Shivamogga,tur,pulse,10562,8815,0.83
+2009,Shivamogga,tur,pulse,10661,9274,0.87
+2010,Shivamogga,tur,pulse,10591,8804,0.83
+2011,Shivamogga,tur,pulse,10867,9264,0.85
+2012,Shivamogga,tur,pulse,10458,7989,0.76
+2013,Shivamogga,tur,pulse,10940,9758,0.89
+2014,Shivamogga,tur,pulse,10870,9074,0.83
+2015,Shivamogga,tur,pulse,10813,9322,0.86
+2016,Shivamogga,tur,pulse,10448,8698,0.83
+2017,Shivamogga,tur,pulse,11328,10764,0.95
+2018,Shivamogga,tur,pulse,11356,11050,0.97
+2019,Shivamogga,tur,pulse,11470,11307,0.99
+2020,Shivamogga,tur,pulse,10679,8790,0.82
+2021,Shivamogga,tur,pulse,11419,10498,0.92
+2022,Shivamogga,tur,pulse,11784,11753,1.0
+2023,Shivamogga,tur,pulse,10442,8511,0.82
+2024,Shivamogga,tur,pulse,12645,15078,1.19
+2025,Shivamogga,tur,pulse,10795,9144,0.85
+2026,Shivamogga,tur,pulse,12918,17527,1.36
+2000,Tumakuru,rice,cereal,101428,388596,3.83
+2001,Tumakuru,rice,cereal,101759,381379,3.75
+2002,Tumakuru,rice,cereal,98420,330205,3.36
+2003,Tumakuru,rice,cereal,102563,382958,3.73
+2004,Tumakuru,rice,cereal,102669,382900,3.73
+2005,Tumakuru,rice,cereal,107723,437575,4.06
+2006,Tumakuru,rice,cereal,102624,403770,3.93
+2007,Tumakuru,rice,cereal,107644,453738,4.22
+2008,Tumakuru,rice,cereal,102017,401481,3.94
+2009,Tumakuru,rice,cereal,103158,400059,3.88
+2010,Tumakuru,rice,cereal,111737,516012,4.62
+2011,Tumakuru,rice,cereal,105844,432503,4.09
+2012,Tumakuru,rice,cereal,107865,434122,4.02
+2013,Tumakuru,rice,cereal,110636,536286,4.85
+2014,Tumakuru,rice,cereal,108352,496621,4.58
+2015,Tumakuru,rice,cereal,107875,454558,4.21
+2016,Tumakuru,rice,cereal,105804,422683,3.99
+2017,Tumakuru,rice,cereal,105713,474661,4.49
+2018,Tumakuru,rice,cereal,114210,567364,4.97
+2019,Tumakuru,rice,cereal,110663,500877,4.53
+2020,Tumakuru,rice,cereal,114234,526319,4.61
+2021,Tumakuru,rice,cereal,113215,520363,4.6
+2022,Tumakuru,rice,cereal,108363,478392,4.41
+2023,Tumakuru,rice,cereal,110919,505373,4.56
+2024,Tumakuru,rice,cereal,112493,522985,4.65
+2025,Tumakuru,rice,cereal,109210,510134,4.67
+2026,Tumakuru,rice,cereal,112437,512981,4.56
+2000,Tumakuru,ragi,cereal,161887,314292,1.94
+2001,Tumakuru,ragi,cereal,162264,334158,2.06
+2002,Tumakuru,ragi,cereal,149329,255562,1.71
+2003,Tumakuru,ragi,cereal,163533,337913,2.07
+2004,Tumakuru,ragi,cereal,163092,338321,2.07
+2005,Tumakuru,ragi,cereal,180597,469777,2.6
+2006,Tumakuru,ragi,cereal,161281,321979,2.0
+2007,Tumakuru,ragi,cereal,178663,420692,2.35
+2008,Tumakuru,ragi,cereal,157433,328031,2.08
+2009,Tumakuru,ragi,cereal,160745,324622,2.02
+2010,Tumakuru,ragi,cereal,191037,567362,2.97
+2011,Tumakuru,ragi,cereal,168841,350834,2.08
+2012,Tumakuru,ragi,cereal,175345,416980,2.38
+2013,Tumakuru,ragi,cereal,184572,523994,2.84
+2014,Tumakuru,ragi,cereal,175465,429569,2.45
+2015,Tumakuru,ragi,cereal,172912,404607,2.34
+2016,Tumakuru,ragi,cereal,164576,358809,2.18
+2017,Tumakuru,ragi,cereal,163424,329718,2.02
+2018,Tumakuru,ragi,cereal,193415,581517,3.01
+2019,Tumakuru,ragi,cereal,179728,443078,2.47
+2020,Tumakuru,ragi,cereal,191854,599815,3.13
+2021,Tumakuru,ragi,cereal,187333,574772,3.07
+2022,Tumakuru,ragi,cereal,168915,404581,2.4
+2023,Tumakuru,ragi,cereal,177359,420452,2.37
+2024,Tumakuru,ragi,cereal,182245,510869,2.8
+2025,Tumakuru,ragi,cereal,169515,383200,2.26
+2026,Tumakuru,ragi,cereal,180394,475973,2.64
+2000,Tumakuru,jowar,cereal,20861,26477,1.27
+2001,Tumakuru,jowar,cereal,20906,28020,1.34
+2002,Tumakuru,jowar,cereal,19040,20120,1.06
+2003,Tumakuru,jowar,cereal,21069,28397,1.35
+2004,Tumakuru,jowar,cereal,20996,28579,1.36
+2005,Tumakuru,jowar,cereal,23498,38838,1.65
+2006,Tumakuru,jowar,cereal,20717,26371,1.27
+2007,Tumakuru,jowar,cereal,23202,35771,1.54
+2008,Tumakuru,jowar,cereal,20146,24144,1.2
+2009,Tumakuru,jowar,cereal,20612,24985,1.21
+2010,Tumakuru,jowar,cereal,24948,46062,1.85
+2011,Tumakuru,jowar,cereal,21755,32295,1.48
+2012,Tumakuru,jowar,cereal,22678,34027,1.5
+2013,Tumakuru,jowar,cereal,23993,43541,1.81
+2014,Tumakuru,jowar,cereal,22677,34643,1.53
+2015,Tumakuru,jowar,cereal,22301,33256,1.49
+2016,Tumakuru,jowar,cereal,21095,28637,1.36
+2017,Tumakuru,jowar,cereal,20921,29422,1.41
+2018,Tumakuru,jowar,cereal,25214,46419,1.84
+2019,Tumakuru,jowar,cereal,23241,38378,1.65
+2020,Tumakuru,jowar,cereal,24971,49618,1.99
+2021,Tumakuru,jowar,cereal,24313,46118,1.9
+2022,Tumakuru,jowar,cereal,21661,32603,1.51
+2023,Tumakuru,jowar,cereal,22863,38409,1.68
+2024,Tumakuru,jowar,cereal,23555,41452,1.76
+2025,Tumakuru,jowar,cereal,21719,31769,1.46
+2026,Tumakuru,jowar,cereal,23270,36092,1.55
+2000,Tumakuru,maize,cereal,67142,256545,3.82
+2001,Tumakuru,maize,cereal,67323,282380,4.19
+2002,Tumakuru,maize,cereal,63228,213924,3.38
+2003,Tumakuru,maize,cereal,67852,266118,3.92
+2004,Tumakuru,maize,cereal,67771,294362,4.34
+2005,Tumakuru,maize,cereal,73456,343912,4.68
+2006,Tumakuru,maize,cereal,67310,259459,3.85
+2007,Tumakuru,maize,cereal,72956,339633,4.66
+2008,Tumakuru,maize,cereal,66194,262483,3.97
+2009,Tumakuru,maize,cereal,67319,278939,4.14
+2010,Tumakuru,maize,cereal,77113,388114,5.03
+2011,Tumakuru,maize,cereal,70042,324933,4.64
+2012,Tumakuru,maize,cereal,72192,326998,4.53
+2013,Tumakuru,maize,cereal,75217,357067,4.75
+2014,Tumakuru,maize,cereal,72351,310028,4.29
+2015,Tumakuru,maize,cereal,71592,335314,4.68
+2016,Tumakuru,maize,cereal,68974,307287,4.46
+2017,Tumakuru,maize,cereal,68664,278088,4.05
+2018,Tumakuru,maize,cereal,78361,446531,5.7
+2019,Tumakuru,maize,cereal,74024,350460,4.73
+2020,Tumakuru,maize,cereal,77980,416715,5.34
+2021,Tumakuru,maize,cereal,76588,419602,5.48
+2022,Tumakuru,maize,cereal,70731,299255,4.23
+2023,Tumakuru,maize,cereal,73505,379237,5.16
+2024,Tumakuru,maize,cereal,75135,384245,5.11
+2025,Tumakuru,maize,cereal,71105,309071,4.35
+2026,Tumakuru,maize,cereal,74661,387534,5.19
+2000,Tumakuru,tur,pulse,31666,19674,0.62
+2001,Tumakuru,tur,pulse,31745,21021,0.66
+2002,Tumakuru,tur,pulse,29515,16286,0.55
+2003,Tumakuru,tur,pulse,31994,20802,0.65
+2004,Tumakuru,tur,pulse,31932,20138,0.63
+2005,Tumakuru,tur,pulse,34984,27553,0.79
+2006,Tumakuru,tur,pulse,31646,19764,0.62
+2007,Tumakuru,tur,pulse,34677,27853,0.8
+2008,Tumakuru,tur,pulse,31007,21177,0.68
+2009,Tumakuru,tur,pulse,31596,20386,0.65
+2010,Tumakuru,tur,pulse,36867,30716,0.83
+2011,Tumakuru,tur,pulse,33029,23826,0.72
+2012,Tumakuru,tur,pulse,34172,28171,0.82
+2013,Tumakuru,tur,pulse,35788,30751,0.86
+2014,Tumakuru,tur,pulse,34222,23991,0.7
+2015,Tumakuru,tur,pulse,33793,27466,0.81
+2016,Tumakuru,tur,pulse,32361,24160,0.75
+2017,Tumakuru,tur,pulse,32175,21717,0.67
+2018,Tumakuru,tur,pulse,37394,36363,0.97
+2019,Tumakuru,tur,pulse,35033,30539,0.87
+2020,Tumakuru,tur,pulse,37151,36339,0.98
+2021,Tumakuru,tur,pulse,36381,31501,0.87
+2022,Tumakuru,tur,pulse,33200,25272,0.76
+2023,Tumakuru,tur,pulse,34679,30906,0.89
+2024,Tumakuru,tur,pulse,35541,29416,0.83
+2025,Tumakuru,tur,pulse,33346,25545,0.77
+2026,Tumakuru,tur,pulse,35249,31760,0.9
+2000,Udupi,rice,cereal,95078,351021,3.69
+2001,Udupi,rice,cereal,92943,324576,3.49
+2002,Udupi,rice,cereal,94908,325806,3.43
+2003,Udupi,rice,cereal,96874,347470,3.59
+2004,Udupi,rice,cereal,96850,355477,3.67
+2005,Udupi,rice,cereal,98243,367272,3.74
+2006,Udupi,rice,cereal,98331,380056,3.87
+2007,Udupi,rice,cereal,97044,362248,3.73
+2008,Udupi,rice,cereal,98494,374604,3.8
+2009,Udupi,rice,cereal,98369,359702,3.66
+2010,Udupi,rice,cereal,96783,374724,3.87
+2011,Udupi,rice,cereal,99647,406292,4.08
+2012,Udupi,rice,cereal,99083,393569,3.97
+2013,Udupi,rice,cereal,101934,423636,4.16
+2014,Udupi,rice,cereal,102196,409647,4.01
+2015,Udupi,rice,cereal,98779,406410,4.11
+2016,Udupi,rice,cereal,100392,417746,4.16
+2017,Udupi,rice,cereal,103129,449479,4.36
+2018,Udupi,rice,cereal,106100,491879,4.64
+2019,Udupi,rice,cereal,106244,510646,4.81
+2020,Udupi,rice,cereal,99872,424968,4.26
+2021,Udupi,rice,cereal,106833,510681,4.78
+2022,Udupi,rice,cereal,112539,621931,5.53
+2023,Udupi,rice,cereal,105056,507346,4.83
+2024,Udupi,rice,cereal,105860,502780,4.75
+2025,Udupi,rice,cereal,105505,499443,4.73
+2026,Udupi,rice,cereal,104559,491259,4.7
+2000,Udupi,ragi,cereal,1119,2187,1.96
+2001,Udupi,ragi,cereal,1056,1775,1.68
+2002,Udupi,ragi,cereal,1103,2133,1.93
+2003,Udupi,ragi,cereal,1150,2256,1.96
+2004,Udupi,ragi,cereal,1143,2389,2.09
+2005,Udupi,ragi,cereal,1175,2679,2.28
+2006,Udupi,ragi,cereal,1171,2428,2.07
+2007,Udupi,ragi,cereal,1131,2219,1.96
+2008,Udupi,ragi,cereal,1164,2561,2.2
+2009,Udupi,ragi,cereal,1155,2533,2.19
+2010,Udupi,ragi,cereal,1107,2120,1.91
+2011,Udupi,ragi,cereal,1178,2511,2.13
+2012,Udupi,ragi,cereal,1157,2380,2.06
+2013,Udupi,ragi,cereal,1228,2883,2.35
+2014,Udupi,ragi,cereal,1229,3157,2.57
+2015,Udupi,ragi,cereal,1132,2306,2.04
+2016,Udupi,ragi,cereal,1170,2642,2.26
+2017,Udupi,ragi,cereal,1237,2878,2.33
+2018,Udupi,ragi,cereal,1311,3570,2.72
+2019,Udupi,ragi,cereal,1309,3687,2.82
+2020,Udupi,ragi,cereal,1133,2381,2.1
+2021,Udupi,ragi,cereal,1313,3508,2.67
+2022,Udupi,ragi,cereal,1460,5061,3.47
+2023,Udupi,ragi,cereal,1254,3214,2.56
+2024,Udupi,ragi,cereal,1270,3518,2.77
+2025,Udupi,ragi,cereal,1255,3164,2.52
+2026,Udupi,ragi,cereal,1224,3107,2.54
+2000,Udupi,maize,cereal,2727,10274,3.77
+2001,Udupi,maize,cereal,2611,9454,3.62
+2002,Udupi,maize,cereal,2702,10214,3.78
+2003,Udupi,maize,cereal,2792,11189,4.01
+2004,Udupi,maize,cereal,2783,11158,4.01
+2005,Udupi,maize,cereal,2845,12031,4.23
+2006,Udupi,maize,cereal,2841,12402,4.37
+2007,Udupi,maize,cereal,2768,10812,3.91
+2008,Udupi,maize,cereal,2833,12184,4.3
+2009,Udupi,maize,cereal,2818,11906,4.22
+2010,Udupi,maize,cereal,2730,10362,3.8
+2011,Udupi,maize,cereal,2866,13105,4.57
+2012,Udupi,maize,cereal,2829,12296,4.35
+2013,Udupi,maize,cereal,2965,13661,4.61
+2014,Udupi,maize,cereal,2970,13810,4.65
+2015,Udupi,maize,cereal,2789,12060,4.32
+2016,Udupi,maize,cereal,2862,13499,4.72
+2017,Udupi,maize,cereal,2992,14396,4.81
+2018,Udupi,maize,cereal,3134,16605,5.3
+2019,Udupi,maize,cereal,3133,17711,5.65
+2020,Udupi,maize,cereal,2803,11771,4.2
+2021,Udupi,maize,cereal,3146,16785,5.34
+2022,Udupi,maize,cereal,3425,20724,6.05
+2023,Udupi,maize,cereal,3040,15381,5.06
+2024,Udupi,maize,cereal,3072,17329,5.64
+2025,Udupi,maize,cereal,3046,16292,5.35
+2026,Udupi,maize,cereal,2990,14700,4.92
+2000,Udupi,tur,pulse,2078,1363,0.66
+2001,Udupi,tur,pulse,1976,1152,0.58
+2002,Udupi,tur,pulse,2054,1310,0.64
+2003,Udupi,tur,pulse,2132,1472,0.69
+2004,Udupi,tur,pulse,2123,1447,0.68
+2005,Udupi,tur,pulse,2176,1642,0.75
+2006,Udupi,tur,pulse,2171,1557,0.72
+2007,Udupi,tur,pulse,2106,1453,0.69
+2008,Udupi,tur,pulse,2161,1599,0.74
+2009,Udupi,tur,pulse,2148,1558,0.73
+2010,Udupi,tur,pulse,2069,1467,0.71
+2011,Udupi,tur,pulse,2187,1739,0.79
+2012,Udupi,tur,pulse,2154,1672,0.78
+2013,Udupi,tur,pulse,2271,2038,0.9
+2014,Udupi,tur,pulse,2274,1857,0.82
+2015,Udupi,tur,pulse,2115,1592,0.75
+2016,Udupi,tur,pulse,2178,1798,0.83
+2017,Udupi,tur,pulse,2290,1996,0.87
+2018,Udupi,tur,pulse,2412,2202,0.91
+2019,Udupi,tur,pulse,2410,2379,0.99
+2020,Udupi,tur,pulse,2121,1491,0.7
+2021,Udupi,tur,pulse,2419,2347,0.97
+2022,Udupi,tur,pulse,2662,2992,1.12
+2023,Udupi,tur,pulse,2324,2071,0.89
+2024,Udupi,tur,pulse,2351,2107,0.9
+2025,Udupi,tur,pulse,2327,2003,0.86
+2026,Udupi,tur,pulse,2277,1921,0.84
+2000,Uttara Kannada,rice,cereal,110667,418648,3.78
+2001,Uttara Kannada,rice,cereal,106659,374396,3.51
+2002,Uttara Kannada,rice,cereal,106189,399294,3.76
+2003,Uttara Kannada,rice,cereal,108097,414099,3.83
+2004,Uttara Kannada,rice,cereal,111118,455027,4.09
+2005,Uttara Kannada,rice,cereal,109006,426814,3.92
+2006,Uttara Kannada,rice,cereal,117923,509226,4.32
+2007,Uttara Kannada,rice,cereal,113043,437045,3.87
+2008,Uttara Kannada,rice,cereal,111216,457261,4.11
+2009,Uttara Kannada,rice,cereal,109458,459641,4.2
+2010,Uttara Kannada,rice,cereal,117935,531546,4.51
+2011,Uttara Kannada,rice,cereal,113690,456174,4.01
+2012,Uttara Kannada,rice,cereal,113063,473222,4.19
+2013,Uttara Kannada,rice,cereal,110730,477147,4.31
+2014,Uttara Kannada,rice,cereal,114376,482685,4.22
+2015,Uttara Kannada,rice,cereal,110567,451872,4.09
+2016,Uttara Kannada,rice,cereal,114365,486936,4.26
+2017,Uttara Kannada,rice,cereal,114121,513423,4.5
+2018,Uttara Kannada,rice,cereal,111867,413164,3.69
+2019,Uttara Kannada,rice,cereal,121846,570546,4.68
+2020,Uttara Kannada,rice,cereal,113134,469469,4.15
+2021,Uttara Kannada,rice,cereal,115875,501866,4.33
+2022,Uttara Kannada,rice,cereal,116893,533592,4.56
+2023,Uttara Kannada,rice,cereal,116663,562467,4.82
+2024,Uttara Kannada,rice,cereal,119681,564066,4.71
+2025,Uttara Kannada,rice,cereal,122920,605056,4.92
+2026,Uttara Kannada,rice,cereal,123863,650636,5.25
+2000,Uttara Kannada,ragi,cereal,1861,3595,1.93
+2001,Uttara Kannada,ragi,cereal,1704,2994,1.76
+2002,Uttara Kannada,ragi,cereal,1678,2822,1.68
+2003,Uttara Kannada,ragi,cereal,1740,3024,1.74
+2004,Uttara Kannada,ragi,cereal,1842,3406,1.85
+2005,Uttara Kannada,ragi,cereal,1755,3212,1.83
+2006,Uttara Kannada,ragi,cereal,2075,5172,2.49
+2007,Uttara Kannada,ragi,cereal,1887,4198,2.23
+2008,Uttara Kannada,ragi,cereal,1810,3629,2.0
+2009,Uttara Kannada,ragi,cereal,1737,3343,1.93
+2010,Uttara Kannada,ragi,cereal,2040,5011,2.46
+2011,Uttara Kannada,ragi,cereal,1875,3953,2.11
+2012,Uttara Kannada,ragi,cereal,1843,3901,2.12
+2013,Uttara Kannada,ragi,cereal,1748,3320,1.9
+2014,Uttara Kannada,ragi,cereal,1874,3910,2.09
+2015,Uttara Kannada,ragi,cereal,1724,3176,1.84
+2016,Uttara Kannada,ragi,cereal,1855,3919,2.11
+2017,Uttara Kannada,ragi,cereal,1838,4187,2.28
+2018,Uttara Kannada,ragi,cereal,1746,3244,1.86
+2019,Uttara Kannada,ragi,cereal,2105,5643,2.68
+2020,Uttara Kannada,ragi,cereal,1775,3245,1.83
+2021,Uttara Kannada,ragi,cereal,1867,4407,2.36
+2022,Uttara Kannada,ragi,cereal,1895,4471,2.36
+2023,Uttara Kannada,ragi,cereal,1878,4086,2.18
+2024,Uttara Kannada,ragi,cereal,1980,5052,2.55
+2025,Uttara Kannada,ragi,cereal,2091,5843,2.79
+2026,Uttara Kannada,ragi,cereal,2117,5879,2.78
+2000,Uttara Kannada,maize,cereal,3657,13405,3.67
+2001,Uttara Kannada,maize,cereal,3418,10327,3.02
+2002,Uttara Kannada,maize,cereal,3381,10014,2.96
+2003,Uttara Kannada,maize,cereal,3479,10828,3.11
+2004,Uttara Kannada,maize,cereal,3641,12249,3.36
+2005,Uttara Kannada,maize,cereal,3510,11619,3.31
+2006,Uttara Kannada,maize,cereal,4007,15789,3.94
+2007,Uttara Kannada,maize,cereal,3718,13564,3.65
+2008,Uttara Kannada,maize,cereal,3604,11025,3.06
+2009,Uttara Kannada,maize,cereal,3493,11416,3.27
+2010,Uttara Kannada,maize,cereal,3965,18244,4.6
+2011,Uttara Kannada,maize,cereal,3713,13837,3.73
+2012,Uttara Kannada,maize,cereal,3667,12655,3.45
+2013,Uttara Kannada,maize,cereal,3523,11729,3.33
+2014,Uttara Kannada,maize,cereal,3720,14011,3.77
+2015,Uttara Kannada,maize,cereal,3493,10511,3.01
+2016,Uttara Kannada,maize,cereal,3699,14883,4.02
+2017,Uttara Kannada,maize,cereal,3674,13581,3.7
+2018,Uttara Kannada,maize,cereal,3535,11930,3.37
+2019,Uttara Kannada,maize,cereal,4093,18914,4.62
+2020,Uttara Kannada,maize,cereal,3586,12830,3.58
+2021,Uttara Kannada,maize,cereal,3732,14253,3.82
+2022,Uttara Kannada,maize,cereal,3779,15226,4.03
+2023,Uttara Kannada,maize,cereal,3755,14054,3.74
+2024,Uttara Kannada,maize,cereal,3917,15812,4.04
+2025,Uttara Kannada,maize,cereal,4090,17476,4.27
+2026,Uttara Kannada,maize,cereal,4134,19779,4.78
+2000,Uttara Kannada,tur,pulse,3143,2454,0.78
+2001,Uttara Kannada,tur,pulse,2908,1970,0.68
+2002,Uttara Kannada,tur,pulse,2870,1714,0.6
+2003,Uttara Kannada,tur,pulse,2964,1926,0.65
+2004,Uttara Kannada,tur,pulse,3120,2216,0.71
+2005,Uttara Kannada,tur,pulse,2990,2121,0.71
+2006,Uttara Kannada,tur,pulse,3474,3316,0.95
+2007,Uttara Kannada,tur,pulse,3191,2641,0.83
+2008,Uttara Kannada,tur,pulse,3077,2297,0.75
+2009,Uttara Kannada,tur,pulse,2967,2105,0.71
+2010,Uttara Kannada,tur,pulse,3427,3253,0.95
+2011,Uttara Kannada,tur,pulse,3178,2542,0.8
+2012,Uttara Kannada,tur,pulse,3132,2402,0.77
+2013,Uttara Kannada,tur,pulse,2990,2143,0.72
+2014,Uttara Kannada,tur,pulse,3180,2664,0.84
+2015,Uttara Kannada,tur,pulse,2957,2178,0.74
+2016,Uttara Kannada,tur,pulse,3156,2770,0.88
+2017,Uttara Kannada,tur,pulse,3130,2420,0.77
+2018,Uttara Kannada,tur,pulse,2993,2196,0.73
+2019,Uttara Kannada,tur,pulse,3536,3667,1.04
+2020,Uttara Kannada,tur,pulse,3039,2067,0.68
+2021,Uttara Kannada,tur,pulse,3179,2554,0.8
+2022,Uttara Kannada,tur,pulse,3224,2697,0.84
+2023,Uttara Kannada,tur,pulse,3199,2723,0.85
+2024,Uttara Kannada,tur,pulse,3355,3351,1.0
+2025,Uttara Kannada,tur,pulse,3523,3544,1.01
+2026,Uttara Kannada,tur,pulse,3564,3811,1.07
+2000,Vijayapura,rice,cereal,95620,424403,4.44
+2001,Vijayapura,rice,cereal,91623,385486,4.21
+2002,Vijayapura,rice,cereal,89319,339316,3.8
+2003,Vijayapura,rice,cereal,96444,447034,4.64
+2004,Vijayapura,rice,cereal,92983,384913,4.14
+2005,Vijayapura,rice,cereal,96311,424026,4.4
+2006,Vijayapura,rice,cereal,98972,499706,5.05
+2007,Vijayapura,rice,cereal,96633,442980,4.58
+2008,Vijayapura,rice,cereal,94911,442911,4.67
+2009,Vijayapura,rice,cereal,97677,517527,5.3
+2010,Vijayapura,rice,cereal,100856,556440,5.52
+2011,Vijayapura,rice,cereal,99716,475803,4.77
+2012,Vijayapura,rice,cereal,95399,424429,4.45
+2013,Vijayapura,rice,cereal,100216,518628,5.18
+2014,Vijayapura,rice,cereal,99855,515756,5.17
+2015,Vijayapura,rice,cereal,97340,512852,5.27
+2016,Vijayapura,rice,cereal,98362,472388,4.8
+2017,Vijayapura,rice,cereal,97481,461431,4.73
+2018,Vijayapura,rice,cereal,104160,548664,5.27
+2019,Vijayapura,rice,cereal,104553,606128,5.8
+2020,Vijayapura,rice,cereal,100540,506537,5.04
+2021,Vijayapura,rice,cereal,102177,599458,5.87
+2022,Vijayapura,rice,cereal,103452,563942,5.45
+2023,Vijayapura,rice,cereal,100456,537344,5.35
+2024,Vijayapura,rice,cereal,101941,597204,5.86
+2025,Vijayapura,rice,cereal,104020,621378,5.97
+2026,Vijayapura,rice,cereal,103910,629868,6.06
+2000,Vijayapura,jowar,cereal,192771,271311,1.41
+2001,Vijayapura,jowar,cereal,172080,169039,0.98
+2002,Vijayapura,jowar,cereal,159689,132176,0.83
+2003,Vijayapura,jowar,cereal,193498,249024,1.29
+2004,Vijayapura,jowar,cereal,175438,205496,1.17
+2005,Vijayapura,jowar,cereal,190642,252452,1.32
+2006,Vijayapura,jowar,cereal,202577,301195,1.49
+2007,Vijayapura,jowar,cereal,190012,269208,1.42
+2008,Vijayapura,jowar,cereal,180470,209938,1.16
+2009,Vijayapura,jowar,cereal,192922,258725,1.34
+2010,Vijayapura,jowar,cereal,207394,310109,1.5
+2011,Vijayapura,jowar,cereal,200709,303130,1.51
+2012,Vijayapura,jowar,cereal,178449,217985,1.22
+2013,Vijayapura,jowar,cereal,200949,293034,1.46
+2014,Vijayapura,jowar,cereal,198077,278739,1.41
+2015,Vijayapura,jowar,cereal,184650,245316,1.33
+2016,Vijayapura,jowar,cereal,188558,254879,1.35
+2017,Vijayapura,jowar,cereal,183137,227730,1.24
+2018,Vijayapura,jowar,cereal,214761,364044,1.7
+2019,Vijayapura,jowar,cereal,215584,383722,1.78
+2020,Vijayapura,jowar,cereal,194817,275761,1.42
+2021,Vijayapura,jowar,cereal,201736,313533,1.55
+2022,Vijayapura,jowar,cereal,206881,330448,1.6
+2023,Vijayapura,jowar,cereal,191097,265479,1.39
+2024,Vijayapura,jowar,cereal,197267,292887,1.48
+2025,Vijayapura,jowar,cereal,206351,346645,1.68
+2026,Vijayapura,jowar,cereal,204711,346145,1.69
+2000,Vijayapura,maize,cereal,93219,439566,4.72
+2001,Vijayapura,maize,cereal,86224,338366,3.92
+2002,Vijayapura,maize,cereal,82079,277123,3.38
+2003,Vijayapura,maize,cereal,93793,424368,4.52
+2004,Vijayapura,maize,cereal,87702,339056,3.87
+2005,Vijayapura,maize,cereal,93029,440311,4.73
+2006,Vijayapura,maize,cereal,97234,471794,4.85
+2007,Vijayapura,maize,cereal,93029,445720,4.79
+2008,Vijayapura,maize,cereal,89862,395036,4.4
+2009,Vijayapura,maize,cereal,94244,457157,4.85
+2010,Vijayapura,maize,cereal,99320,549992,5.54
+2011,Vijayapura,maize,cereal,97133,490112,5.05
+2012,Vijayapura,maize,cereal,89601,388485,4.34
+2013,Vijayapura,maize,cereal,97432,527487,5.41
+2014,Vijayapura,maize,cereal,96555,505851,5.24
+2015,Vijayapura,maize,cereal,92054,422293,4.59
+2016,Vijayapura,maize,cereal,93503,453286,4.85
+2017,Vijayapura,maize,cereal,91751,422916,4.61
+2018,Vijayapura,maize,cereal,102715,606620,5.91
+2019,Vijayapura,maize,cereal,103105,575039,5.58
+2020,Vijayapura,maize,cereal,96085,509210,5.3
+2021,Vijayapura,maize,cereal,98568,523351,5.31
+2022,Vijayapura,maize,cereal,100442,540021,5.38
+2023,Vijayapura,maize,cereal,95132,477224,5.02
+2024,Vijayapura,maize,cereal,97358,503253,5.17
+2025,Vijayapura,maize,cereal,100585,552412,5.49
+2026,Vijayapura,maize,cereal,100130,545843,5.45
+2000,Vijayapura,wheat,cereal,64054,60969,0.95
+2001,Vijayapura,wheat,cereal,62099,57151,0.92
+2002,Vijayapura,wheat,cereal,60999,53423,0.88
+2003,Vijayapura,wheat,cereal,64659,66832,1.03
+2004,Vijayapura,wheat,cereal,62975,61082,0.97
+2005,Vijayapura,wheat,cereal,64718,63023,0.97
+2006,Vijayapura,wheat,cereal,66124,71271,1.08
+2007,Vijayapura,wheat,cereal,65007,64308,0.99
+2008,Vijayapura,wheat,cereal,64200,61961,0.97
+2009,Vijayapura,wheat,cereal,65660,71835,1.09
+2010,Vijayapura,wheat,cereal,67328,75912,1.13
+2011,Vijayapura,wheat,cereal,66816,71259,1.07
+2012,Vijayapura,wheat,cereal,64699,62581,0.97
+2013,Vijayapura,wheat,cereal,67194,76902,1.14
+2014,Vijayapura,wheat,cereal,67075,78164,1.17
+2015,Vijayapura,wheat,cereal,65868,72564,1.1
+2016,Vijayapura,wheat,cereal,66448,72527,1.09
+2017,Vijayapura,wheat,cereal,66066,71229,1.08
+2018,Vijayapura,wheat,cereal,69501,86045,1.24
+2019,Vijayapura,wheat,cereal,69763,86167,1.24
+2020,Vijayapura,wheat,cereal,67800,72619,1.07
+2021,Vijayapura,wheat,cereal,68689,83937,1.22
+2022,Vijayapura,wheat,cereal,69396,83470,1.2
+2023,Vijayapura,wheat,cereal,67947,78031,1.15
+2024,Vijayapura,wheat,cereal,68759,83847,1.22
+2025,Vijayapura,wheat,cereal,69872,82745,1.18
+2026,Vijayapura,wheat,cereal,69880,86374,1.24
+2000,Vijayapura,tur,pulse,132041,103539,0.78
+2001,Vijayapura,tur,pulse,120698,79746,0.66
+2002,Vijayapura,tur,pulse,113946,66981,0.59
+2003,Vijayapura,tur,pulse,132748,105128,0.79
+2004,Vijayapura,tur,pulse,122861,80892,0.66
+2005,Vijayapura,tur,pulse,131371,99969,0.76
+2006,Vijayapura,tur,pulse,138074,124236,0.9
+2007,Vijayapura,tur,pulse,131226,99713,0.76
+2008,Vijayapura,tur,pulse,126050,87278,0.69
+2009,Vijayapura,tur,pulse,133039,109962,0.83
+2010,Vijayapura,tur,pulse,141145,138558,0.98
+2011,Vijayapura,tur,pulse,137549,124468,0.9
+2012,Vijayapura,tur,pulse,125339,90065,0.72
+2013,Vijayapura,tur,pulse,137886,115687,0.84
+2014,Vijayapura,tur,pulse,136399,109618,0.8
+2015,Vijayapura,tur,pulse,129074,99044,0.77
+2016,Vijayapura,tur,pulse,131337,112368,0.86
+2017,Vijayapura,tur,pulse,128440,95680,0.74
+2018,Vijayapura,tur,pulse,146033,145580,1.0
+2019,Vijayapura,tur,pulse,146590,157578,1.07
+2020,Vijayapura,tur,pulse,135206,119347,0.88
+2021,Vijayapura,tur,pulse,139135,126880,0.91
+2022,Vijayapura,tur,pulse,142082,135650,0.95
+2023,Vijayapura,tur,pulse,133453,105705,0.79
+2024,Vijayapura,tur,pulse,136967,121334,0.89
+2025,Vijayapura,tur,pulse,142094,140801,0.99
+2026,Vijayapura,tur,pulse,141288,136727,0.97
+2000,Yadgir,rice,cereal,43985,183893,4.18
+2001,Yadgir,rice,cereal,42560,150466,3.54
+2002,Yadgir,rice,cereal,42991,154918,3.6
+2003,Yadgir,rice,cereal,42213,162229,3.84
+2004,Yadgir,rice,cereal,43988,169488,3.85
+2005,Yadgir,rice,cereal,44510,187768,4.22
+2006,Yadgir,rice,cereal,44890,194797,4.34
+2007,Yadgir,rice,cereal,45891,199062,4.34
+2008,Yadgir,rice,cereal,45005,186191,4.14
+2009,Yadgir,rice,cereal,42685,157302,3.69
+2010,Yadgir,rice,cereal,44814,190606,4.25
+2011,Yadgir,rice,cereal,44543,197747,4.44
+2012,Yadgir,rice,cereal,43695,182864,4.19
+2013,Yadgir,rice,cereal,46836,228408,4.88
+2014,Yadgir,rice,cereal,44969,197758,4.4
+2015,Yadgir,rice,cereal,46184,220200,4.77
+2016,Yadgir,rice,cereal,44964,186395,4.15
+2017,Yadgir,rice,cereal,44882,207162,4.62
+2018,Yadgir,rice,cereal,47096,219655,4.66
+2019,Yadgir,rice,cereal,47512,226729,4.77
+2020,Yadgir,rice,cereal,45848,206169,4.5
+2021,Yadgir,rice,cereal,46607,221987,4.76
+2022,Yadgir,rice,cereal,47390,244503,5.16
+2023,Yadgir,rice,cereal,46292,219826,4.75
+2024,Yadgir,rice,cereal,47696,219170,4.6
+2025,Yadgir,rice,cereal,46816,205033,4.38
+2026,Yadgir,rice,cereal,48562,255929,5.27
+2000,Yadgir,jowar,cereal,101193,141570,1.4
+2001,Yadgir,jowar,cereal,92654,113871,1.23
+2002,Yadgir,jowar,cereal,94484,114224,1.21
+2003,Yadgir,jowar,cereal,89562,97895,1.09
+2004,Yadgir,jowar,cereal,98896,140293,1.42
+2005,Yadgir,jowar,cereal,101234,155511,1.54
+2006,Yadgir,jowar,cereal,102776,146489,1.43
+2007,Yadgir,jowar,cereal,107791,185281,1.72
+2008,Yadgir,jowar,cereal,102264,159808,1.56
+2009,Yadgir,jowar,cereal,88734,103475,1.17
+2010,Yadgir,jowar,cereal,100040,146126,1.46
+2011,Yadgir,jowar,cereal,97952,137040,1.4
+2012,Yadgir,jowar,cereal,92639,115635,1.25
+2013,Yadgir,jowar,cereal,109602,187402,1.71
+2014,Yadgir,jowar,cereal,98596,150128,1.52
+2015,Yadgir,jowar,cereal,104802,166065,1.58
+2016,Yadgir,jowar,cereal,97414,132888,1.36
+2017,Yadgir,jowar,cereal,96377,143216,1.49
+2018,Yadgir,jowar,cereal,108161,195878,1.81
+2019,Yadgir,jowar,cereal,109910,198832,1.81
+2020,Yadgir,jowar,cereal,100039,144359,1.44
+2021,Yadgir,jowar,cereal,103701,177353,1.71
+2022,Yadgir,jowar,cereal,107495,183268,1.7
+2023,Yadgir,jowar,cereal,100787,155728,1.55
+2024,Yadgir,jowar,cereal,108050,197590,1.83
+2025,Yadgir,jowar,cereal,102557,164351,1.6
+2026,Yadgir,jowar,cereal,111725,211020,1.89
+2000,Yadgir,maize,cereal,51430,242416,4.71
+2001,Yadgir,maize,cereal,48407,180185,3.72
+2002,Yadgir,maize,cereal,49128,193615,3.94
+2003,Yadgir,maize,cereal,47410,188577,3.98
+2004,Yadgir,maize,cereal,50839,222986,4.39
+2005,Yadgir,maize,cereal,51743,244995,4.73
+2006,Yadgir,maize,cereal,52360,245033,4.68
+2007,Yadgir,maize,cereal,54230,275723,5.08
+2008,Yadgir,maize,cereal,52294,251062,4.8
+2009,Yadgir,maize,cereal,47468,184438,3.89
+2010,Yadgir,maize,cereal,51610,243406,4.72
+2011,Yadgir,maize,cereal,50916,227583,4.47
+2012,Yadgir,maize,cereal,49057,198507,4.05
+2013,Yadgir,maize,cereal,55241,284021,5.14
+2014,Yadgir,maize,cereal,51327,256363,4.99
+2015,Yadgir,maize,cereal,53627,256174,4.78
+2016,Yadgir,maize,cereal,51019,243605,4.77
+2017,Yadgir,maize,cereal,50705,246312,4.86
+2018,Yadgir,maize,cereal,55019,288217,5.24
+2019,Yadgir,maize,cereal,55710,299606,5.38
+2020,Yadgir,maize,cereal,52205,254386,4.87
+2021,Yadgir,maize,cereal,53587,302713,5.65
+2022,Yadgir,maize,cereal,55017,292347,5.31
+2023,Yadgir,maize,cereal,52654,268376,5.1
+2024,Yadgir,maize,cereal,55336,288800,5.22
+2025,Yadgir,maize,cereal,53412,299811,5.61
+2026,Yadgir,maize,cereal,56782,350393,6.17
+2000,Yadgir,wheat,cereal,26252,25817,0.98
+2001,Yadgir,wheat,cereal,25636,24593,0.96
+2002,Yadgir,wheat,cereal,25856,27332,1.06
+2003,Yadgir,wheat,cereal,25532,24238,0.95
+2004,Yadgir,wheat,cereal,26356,26135,0.99
+2005,Yadgir,wheat,cereal,26617,28896,1.09
+2006,Yadgir,wheat,cereal,26814,30643,1.14
+2007,Yadgir,wheat,cereal,27290,32075,1.18
+2008,Yadgir,wheat,cereal,26917,30077,1.12
+2009,Yadgir,wheat,cereal,25899,25893,1.0
+2010,Yadgir,wheat,cereal,26883,29925,1.11
+2011,Yadgir,wheat,cereal,26787,30630,1.14
+2012,Yadgir,wheat,cereal,26431,28958,1.1
+2013,Yadgir,wheat,cereal,27870,29874,1.07
+2014,Yadgir,wheat,cereal,27056,29159,1.08
+2015,Yadgir,wheat,cereal,27628,32307,1.17
+2016,Yadgir,wheat,cereal,27106,30460,1.12
+2017,Yadgir,wheat,cereal,27094,31720,1.17
+2018,Yadgir,wheat,cereal,28116,37486,1.33
+2019,Yadgir,wheat,cereal,28330,36230,1.28
+2020,Yadgir,wheat,cereal,27607,32461,1.18
+2021,Yadgir,wheat,cereal,27974,34614,1.24
+2022,Yadgir,wheat,cereal,28352,36069,1.27
+2023,Yadgir,wheat,cereal,27884,34442,1.24
+2024,Yadgir,wheat,cereal,28542,35710,1.25
+2025,Yadgir,wheat,cereal,28171,36998,1.31
+2026,Yadgir,wheat,cereal,28983,37029,1.28
+2000,Yadgir,tur,pulse,61308,42428,0.69
+2001,Yadgir,tur,pulse,57176,33940,0.59
+2002,Yadgir,tur,pulse,58119,35692,0.61
+2003,Yadgir,tur,pulse,55757,30812,0.55
+2004,Yadgir,tur,pulse,60372,42431,0.7
+2005,Yadgir,tur,pulse,61564,42379,0.69
+2006,Yadgir,tur,pulse,62366,47137,0.76
+2007,Yadgir,tur,pulse,64867,54234,0.84
+2008,Yadgir,tur,pulse,62209,46227,0.74
+2009,Yadgir,tur,pulse,55634,32275,0.58
+2010,Yadgir,tur,pulse,61215,45621,0.75
+2011,Yadgir,tur,pulse,60240,45620,0.76
+2012,Yadgir,tur,pulse,57687,36719,0.64
+2013,Yadgir,tur,pulse,66036,54654,0.83
+2014,Yadgir,tur,pulse,60696,43372,0.71
+2015,Yadgir,tur,pulse,63781,53786,0.84
+2016,Yadgir,tur,pulse,60212,45722,0.76
+2017,Yadgir,tur,pulse,59752,39586,0.66
+2018,Yadgir,tur,pulse,65567,56054,0.85
+2019,Yadgir,tur,pulse,66470,58239,0.88
+2020,Yadgir,tur,pulse,61685,45490,0.74
+2021,Yadgir,tur,pulse,63525,49477,0.78
+2022,Yadgir,tur,pulse,65429,60562,0.93
+2023,Yadgir,tur,pulse,62193,48663,0.78
+2024,Yadgir,tur,pulse,65795,59237,0.9
+2025,Yadgir,tur,pulse,63154,50114,0.79
+2026,Yadgir,tur,pulse,67688,64889,0.96

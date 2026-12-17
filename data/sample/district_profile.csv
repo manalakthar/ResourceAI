@@ -1,0 +1,31 @@
+district,region,basin,population_2011,urban_share,assumed_mean_annual_rain_mm,surface_water_share,cropped_area_ha,reservoir_capacity_ml,population_growth_rate
+Bagalkote,north,krishna,1890826,0.27,580,0.55,650000,47796.3,0.0103
+Ballari,north,krishna,2452595,0.37,600,0.5,600000,68471.5,0.0119
+Belagavi,north,krishna,4779661,0.25,1000,0.6,850000,118296.6,0.01
+Bengaluru Rural,south,cauvery,990923,0.35,850,0.35,80000,27141.4,0.0116
+Bengaluru Urban,south,cauvery,9621551,0.9,900,0.7,25000,403239.2,0.025
+Bidar,north,krishna,1703300,0.25,900,0.55,450000,42156.7,0.01
+Chamarajanagara,south,cauvery,1020791,0.19,700,0.45,230000,23647.6,0.009
+Chikkaballapura,south,own,1255104,0.25,750,0.3,200000,9883.9,0.01
+Chikkamagaluru,ghat,own,1137753,0.25,1900,0.55,200000,20479.6,0.01
+Chitradurga,north,krishna,1659456,0.23,600,0.4,420000,40195.3,0.0097
+Dakshina Kannada,coast,own,2089649,0.47,3800,0.55,140000,29025.2,0.0135
+Davanagere,north,krishna,1946905,0.33,650,0.5,400000,52297.8,0.0113
+Dharwad,north,krishna,1846993,0.5,800,0.55,330000,57903.2,0.014
+Gadag,north,krishna,1064570,0.37,600,0.5,370000,29720.7,0.0119
+Hassan,ghat,cauvery,1776221,0.25,1050,0.55,330000,43961.5,0.01
+Haveri,north,krishna,1597668,0.2,750,0.5,400000,37433.4,0.0092
+Kalaburagi,north,krishna,2566326,0.31,750,0.5,750000,67581.6,0.011
+Kodagu,ghat,own,554519,0.14,2700,0.6,110000,8810.2,0.0082
+Kolar,south,own,1536401,0.38,750,0.25,200000,13776.9,0.0121
+Koppal,north,krishna,1391292,0.2,600,0.5,380000,32598.0,0.0092
+Mandya,south,cauvery,1808680,0.2,700,0.7,260000,42377.4,0.0092
+Mysuru,south,cauvery,2994744,0.41,800,0.6,300000,86769.7,0.0126
+Raichur,north,krishna,1924773,0.25,600,0.6,650000,47638.1,0.01
+Ramanagara,south,cauvery,1082636,0.28,850,0.4,170000,27652.7,0.0105
+Shivamogga,ghat,own,1755512,0.35,1800,0.6,320000,34969.8,0.0116
+Tumakuru,south,own,2678980,0.22,700,0.35,500000,20421.9,0.0095
+Udupi,coast,own,1177361,0.28,4100,0.5,120000,13669.2,0.0105
+Uttara Kannada,coast,own,1436847,0.31,2900,0.5,160000,17199.1,0.011
+Vijayapura,north,krishna,2177331,0.22,600,0.5,700000,52164.5,0.0095
+Yadgir,north,krishna,1172985,0.19,700,0.55,380000,27173.4,0.009

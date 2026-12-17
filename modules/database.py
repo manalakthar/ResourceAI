@@ -8,7 +8,7 @@ SCHEMA = """
 CREATE TABLE locations (location_id INTEGER PRIMARY KEY, location TEXT UNIQUE, lat REAL, lng REAL);
 CREATE TABLE resource_data (
   record_id INTEGER PRIMARY KEY AUTOINCREMENT, location_id INTEGER, resource_type TEXT, category TEXT,
-  unit TEXT, date TEXT, available_quantity REAL, required_quantity REAL, rainfall_mm REAL, source TEXT,
+  unit TEXT, date TEXT, available_quantity REAL, required_quantity REAL, rainfall_mm REAL, reservoir_pct REAL, groundwater_level_m REAL, production_t REAL, source TEXT,
   FOREIGN KEY (location_id) REFERENCES locations(location_id));
 CREATE TABLE predictions (
   prediction_id INTEGER PRIMARY KEY AUTOINCREMENT, location_id INTEGER, resource_type TEXT, category TEXT,
@@ -17,6 +17,7 @@ CREATE TABLE allocations (
   allocation_id INTEGER PRIMARY KEY AUTOINCREMENT, source_location TEXT, destination_location TEXT,
   resource_type TEXT, category TEXT, quantity REAL, estimated_cost REAL, status TEXT DEFAULT 'proposed');
 """
+EXTRA_COLS = ["rainfall_mm", "reservoir_pct", "groundwater_level_m", "production_t"]
 REQUIRED = {"date", "location", "resource_type", "category", "unit",
             "available_quantity", "required_quantity", "source"}
 
@@ -30,8 +31,9 @@ def build_db(history_csv, locations_csv="data/processed/locations.csv"):
     missing = REQUIRED - set(hist.columns)
     if missing:
         raise ValueError(f"Missing columns: {missing}")
-    if "rainfall_mm" not in hist.columns:
-        hist["rainfall_mm"] = float("nan")
+    for c in EXTRA_COLS:
+        if c not in hist.columns:
+            hist[c] = float("nan")
     locs = pd.read_csv(locations_csv)
     locs.insert(0, "location_id", range(1, len(locs) + 1))
     unknown = set(hist["location"]) - set(locs["location"])
@@ -42,7 +44,7 @@ def build_db(history_csv, locations_csv="data/processed/locations.csv"):
         con.executescript("DROP TABLE IF EXISTS allocations; DROP TABLE IF EXISTS predictions; "
                           "DROP TABLE IF EXISTS resource_data; DROP TABLE IF EXISTS locations;" + SCHEMA)
         locs.to_sql("locations", con, if_exists="append", index=False)
-        hist.drop(columns="location").to_sql("resource_data", con, if_exists="append", index=False)
+        hist[["location_id", "resource_type", "category", "unit", "date", "available_quantity", "required_quantity"] + EXTRA_COLS + ["source"]].to_sql("resource_data", con, if_exists="append", index=False)
     return len(hist)
 
 
@@ -62,7 +64,7 @@ def get_history():
     with connect() as con:
         return pd.read_sql_query(
             "SELECT l.location, l.lat, l.lng, r.resource_type, r.category, r.unit, r.date, "
-            "r.available_quantity, r.required_quantity, r.rainfall_mm, r.source "
+            "r.available_quantity, r.required_quantity, r.rainfall_mm, r.reservoir_pct, r.groundwater_level_m, r.production_t, r.source "
             "FROM resource_data r JOIN locations l USING (location_id)", con)
 
 
