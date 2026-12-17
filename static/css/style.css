@@ -44,6 +44,14 @@ td{padding:11px 12px;border-bottom:1px solid #eef2f1}
 .chart-box.short{height:300px}
 .panel.warn[hidden],#content[hidden]{display:none}
 #msg{background:#fcf0da;color:#8a5a0a;border-color:#f0d9a8}
+.db-pill{display:inline-block;padding:2px 9px;border-radius:12px;font-size:.78rem;font-weight:600;background:#dfe8e7;color:var(--deep)}
+.upload-form{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.upload-form input[type="file"],.upload-form select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+.btn{border:0;background:var(--accent);color:#fff;padding:9px 18px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--deep)}
+.banner{padding:12px 16px;font-size:.9rem;font-weight:500}
+.banner.ok{background:#e6f3ee;color:#23684f;border-color:#b8decb}
+.banner.err{background:#fbe5e4;color:#a83a36;border-color:#f0beba}
 .admin-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
 .admin-actions button{font:inherit;font-weight:600;background:var(--deep);color:#fff;border:0;border-radius:8px;padding:8px 16px;cursor:pointer}
 .admin-actions button.secondary{background:#dfe8e7;color:var(--deep)}

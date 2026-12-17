@@ -1,5 +1,7 @@
 import json
-from flask import Flask, render_template, request, jsonify
+import pandas as pd
+from flask import Flask, render_template, request, jsonify, redirect, url_for
+from modules import database
 from modules.resource_analysis import load_data, calculate_balance
 from modules.redistribution import recommend_transfers
 from modules.prediction import train_for_resource
@@ -63,7 +65,30 @@ def resource_data():
     if rtype in ("food", "water"):
         df = df[df["resource_type"] == rtype]
     rows = json.loads(df.drop(columns=["lat", "lng"]).to_json(orient="records"))
-    return render_template("resource_data.html", rows=rows, selected=rtype)
+    return render_template(
+        "resource_data.html",
+        rows=rows,
+        selected=rtype,
+        db_backend=database.backend_label(),
+        msg=request.args.get("msg"),
+        err=request.args.get("err"),
+    )
+
+
+@app.route("/upload-data", methods=["POST"])
+def upload_data():
+    file = request.files.get("file")
+    mode = request.form.get("mode", "replace")
+    if not file or not file.filename:
+        return redirect(url_for("resource_data", err="Please choose a CSV file to upload."))
+    if not file.filename.lower().endswith(".csv"):
+        return redirect(url_for("resource_data", err="Only .csv files are supported."))
+    try:
+        df = pd.read_csv(file)
+        count = database.import_dataframe(df, mode=mode)
+        return redirect(url_for("resource_data", msg=f"Uploaded {count} rows to {database.backend_label()} ({mode})."))
+    except Exception as e:
+        return redirect(url_for("resource_data", err=str(e)))
 
 
 @app.route("/admin")
