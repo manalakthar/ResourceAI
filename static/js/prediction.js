@@ -2,13 +2,6 @@ let riskChart = null, impChart = null;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct = v => Math.round(Number(v) * 100) + '%';
 
-function shortageBand(probability) {
-  const p = Number(probability);
-  if (p >= 0.5) return {level: 'high', color: '#d9534f', label: 'Shortage likely'};
-  if (p >= 0.25) return {level: 'medium', color: '#e8a33d', label: 'Possible shortage'};
-  return {level: 'low', color: '#3f9d78', label: 'No shortage expected'};
-}
-
 async function load(type) {
   const res = await fetch('/api/prediction?type=' + type, {cache: 'no-store'});
   const d = await res.json();

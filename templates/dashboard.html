@@ -18,10 +18,10 @@
   <div class="panel map-panel">
     <div id="map"></div>
     <div class="legend">
-      <span><i style="background:#d9534f"></i>High risk</span>
-      <span><i style="background:#e8a33d"></i>Medium</span>
-      <span><i style="background:#3f9d78"></i>Low</span>
-      <span><i class="line"></i>Suggested transfer</span>
+      <span><i style="background:#d9534f"></i>Shortage likely</span>
+      <span><i style="background:#e8a33d"></i>Possible shortage</span>
+      <span><i style="background:#3f9d78"></i>No shortage expected</span>
+      <span><i class="line"></i>Route to the closest district</span>
       <label class="routes"><input type="checkbox" id="show-routes" checked> Show routes</label>
     </div>
   </div>
@@ -32,8 +32,8 @@
 </section>
 
 <section class="panel">
-  <h2>Suggested transfers</h2>
-  <p class="muted small">Calculated with Minimum-Cost Flow. Distance is straight-line. Road distance is the driving route.</p>
+  <h2>Closest district</h2>
+  <p class="muted small">Each red or orange district is linked to the district closest to it. The line follows the road when that route is available.</p>
   <div class="scroll"><table id="tbl"></table></div>
   <p class="small warn" id="unmet"></p>
 </section>
@@ -41,5 +41,6 @@
 {% block scripts %}
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+<script src="{{ url_for('static', filename='js/shortage.js', v=1) }}"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js', v=3) }}"></script>
 {% endblock %}

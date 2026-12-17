@@ -21,7 +21,7 @@ h2{margin:0 0 12px;font-size:1.05rem}
 .card,.panel{background:var(--card);border-radius:14px;padding:18px 20px;border:1px solid var(--line)}
 .card b{display:block;font-size:1.9rem;font-weight:700;margin-top:4px}
 .card span{color:var(--muted);font-size:.85rem}
-.card.red b{color:var(--high)}.card.green b{color:var(--low)}
+.card.red b{color:var(--high)}.card.medium b{color:var(--medium)}.card.green b{color:var(--low)}
 .grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px}
 .map-panel{padding:0;overflow:hidden;position:relative}
 #map{height:560px}

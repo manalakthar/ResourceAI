@@ -1,4 +1,3 @@
-const COLORS = {High: '#d9534f', Medium: '#e8a33d', Low: '#3f9d78'};
 const map = L.map('map', {scrollWheelZoom: true, zoomControl: true}).setView([14.7, 76.2], 7);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
   {attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom', maxZoom: 18}).addTo(map);
@@ -17,34 +16,60 @@ let current = null;
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-function riskRank(risk) {
-  return risk === 'High' ? 3 : risk === 'Medium' ? 2 : risk === 'Low' ? 1 : 0;
-}
-
 function lookupLocations(rows) {
   const byName = {};
   rows.forEach(r => {
     const prev = byName[r.location];
-    if (!prev || riskRank(r.risk) > riskRank(prev.risk)) byName[r.location] = r;
+    if (!prev || (r.probability || 0) > (prev.probability || 0)) byName[r.location] = r;
   });
   return byName;
 }
 
-function districtStyle(risk) {
-  return {color: '#fff', weight: 1.4, opacity: 1, fillColor: COLORS[risk] || '#c5d0cf', fillOpacity: 0.62};
+function districtStyle(row) {
+  return {color: '#fff', weight: 1.4, opacity: 1, fillColor: row && row.band ? row.band.color : '#c5d0cf', fillOpacity: 0.62};
+}
+
+function haversineKm(a, b) {
+  const rad = deg => deg * Math.PI / 180;
+  const p1 = rad(a.lat), p2 = rad(b.lat);
+  const h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(rad(b.lng - a.lng) / 2) ** 2;
+  return 6371 * 2 * Math.asin(Math.sqrt(h));
+}
+
+function closestSupplyRoutes(rows) {
+  const known = rows.filter(r => r.band && r.lat != null && r.lng != null);
+  return known.filter(r => r.band.level !== 'low').map(dest => {
+    let best = null, bestKm = Infinity;
+    known.forEach(src => {
+      if (src.location === dest.location) return;
+      const km = haversineKm(src, dest);
+      if (km < bestKm || (km === bestKm && best && src.location < best.location)) {
+        best = src;
+        bestKm = km;
+      }
+    });
+    if (!best) return null;
+    return {
+      from: dest.location, to: best.location,
+      from_lat: dest.lat, from_lng: dest.lng, to_lat: best.lat, to_lng: best.lng,
+      unit: dest.unit, distance_km: Math.round(bestKm),
+      label: dest.band.label, closestLabel: best.band.label,
+      color: dest.band.color, probability: dest.probability
+    };
+  }).filter(Boolean);
 }
 
 function popupHtml(r) {
-  return `<b>${esc(r.location)}</b><br>Available: ${r.available_quantity} ${esc(r.unit)}<br>` +
-    `Required: ${r.required_quantity} ${esc(r.unit)}<br>Balance: ${r.balance > 0 ? '+' : ''}${r.balance}<br>` +
-    `Coverage: ${Math.round(r.coverage * 100)}% (${esc(r.risk)} risk)`;
+  const chance = r.band ? `${esc(r.band.label)} (${Math.round(r.probability * 100)}%)` : 'No prediction';
+  return `<b>${esc(r.location)}</b><br>Prediction for next month: ${chance}<br>` +
+    `Available now: ${r.available_quantity} ${esc(r.unit)}<br>Required now: ${r.required_quantity} ${esc(r.unit)}`;
 }
 
 function drawDistricts(d) {
   districtLayer.clearLayers();
   const byName = lookupLocations(d.locations);
   shapes = L.geoJSON(geojson, {
-    style: f => districtStyle((byName[f.properties.name] || {}).risk),
+    style: f => districtStyle(byName[f.properties.name]),
     onEachFeature(f, lyr) {
       const r = byName[f.properties.name];
       lyr.bindTooltip(esc(f.properties.name), {sticky: true});
@@ -82,10 +107,10 @@ function drawRoute(t, route) {
   const road = route && route.coords;
   const latlngs = road ? route.coords : [[t.from_lat, t.from_lng], [t.to_lat, t.to_lng]];
   const tip = road
-    ? `${esc(t.from)} to ${esc(t.to)}: ${t.quantity} ${esc(t.unit)}, ${route.km} km by road`
-    : `${esc(t.from)} → ${esc(t.to)}: ${t.quantity} ${esc(t.unit)} (${t.distance_km} km)`;
+    ? `${esc(t.from)} (${esc(t.label)}) to closest district ${esc(t.to)} (${esc(t.closestLabel)}), ${route.km} km by road`
+    : `${esc(t.from)} (${esc(t.label)}) to closest district ${esc(t.to)} (${esc(t.closestLabel)}), ${t.distance_km} km`;
   L.polyline(latlngs, {
-    color: '#1f7a8c', weight: 2 + Math.min(t.quantity / 15, 6), opacity: .85, className: 'flow-line'
+    color: t.color || '#1f7a8c', weight: 3, opacity: .9, className: 'flow-line'
   }).bindTooltip(tip, {sticky: true}).addTo(routeLayer);
 }
 
@@ -149,8 +174,26 @@ function loadRoutes(transfers, token) {
 }
 
 async function load(type) {
-  const res = await fetch('/api/dashboard?type=' + type);
-  const d = await res.json();
+  const [dashRes, predRes] = await Promise.all([
+    fetch('/api/dashboard?type=' + type, {cache: 'no-store'}),
+    fetch('/api/prediction?type=' + type, {cache: 'no-store'})
+  ]);
+  const d = await dashRes.json();
+  const pred = await predRes.json();
+  if (!predRes.ok) {
+    document.getElementById('meta').textContent = pred.error || 'Prediction failed';
+    return;
+  }
+  const byLoc = {};
+  pred.predictions.forEach(row => { byLoc[row.location] = row; });
+  d.locations.forEach(loc => {
+    const row = byLoc[loc.location];
+    if (!row) return;
+    loc.probability = row.probability;
+    loc.band = shortageBand(row.probability);
+  });
+  d.transfers = closestSupplyRoutes(d.locations);
+  d.unmet = [];
   render(d);
 }
 
@@ -159,15 +202,15 @@ function render(d) {
   const token = ++renderToken;
   routeLayer.clearLayers();
   const L_ = d.locations, unit = L_.length ? L_[0].unit : '';
-  const deficits = L_.filter(r => r.status === 'Deficit').length;
-  const surplus = L_.filter(r => r.status === 'Surplus').length;
-  const moved = d.transfers.reduce((a, t) => a + t.quantity, 0);
+  const likely = L_.filter(r => r.band && r.band.level === 'high').length;
+  const possible = L_.filter(r => r.band && r.band.level === 'medium').length;
+  const clear = L_.filter(r => r.band && r.band.level === 'low').length;
   document.getElementById('meta').textContent =
-    `${d.type === 'water' ? 'Water' : 'Food'} · data from ${d.date} · source: ${d.sources.join(', ')}` +
+    `${d.type === 'water' ? 'Water' : 'Food'} · prediction for next month, from ${d.date} · source: ${d.sources.join(', ')}` +
     (d.sources.includes('SAMPLE') ? ' (demo data, not real observations)' : '');
   document.getElementById('cards').innerHTML = [
-    ['Locations tracked', L_.length, ''], ['In deficit', deficits, 'red'],
-    ['In surplus', surplus, 'green'], ['Suggested to move', `${moved} ${unit}`, '']
+    ['Shortage likely', likely, 'red'], ['Possible shortage', possible, 'medium'],
+    ['No shortage expected', clear, 'green'], ['Routes', d.transfers.length, '']
   ].map(c => `<div class="card ${c[2]}"><span>${c[0]}</span><b>${esc(c[1])}</b></div>`).join('');
 
   ensureGeo().then(() => {
@@ -189,18 +232,16 @@ function render(d) {
 
   const tbl = document.getElementById('tbl');
   tbl.innerHTML = d.transfers.length
-    ? '<tr><th>From</th><th>To</th><th>Category</th><th>Quantity</th><th>Distance</th><th>Road distance</th></tr>' +
+    ? '<tr><th>District</th><th>Prediction for next month</th><th>Closest district</th><th>Its prediction</th><th>Distance</th><th>Road distance</th></tr>' +
       d.transfers.map(t => {
         const key = routeKey(t);
         const cached = routeCache.get(key);
         const road = cached ? (cached.km != null ? cached.km + ' km' : '—') : '…';
-        return `<tr><td>${esc(t.from)}</td><td>${esc(t.to)}</td><td>${esc(t.category)}</td>` +
-          `<td>${t.quantity} ${esc(t.unit)}</td><td>${t.distance_km} km</td>` +
-          `<td class="road-km" data-key="${esc(key)}">${road}</td></tr>`;
+        return `<tr><td>${esc(t.from)}</td><td>${esc(t.label)}</td><td>${esc(t.to)}</td><td>${esc(t.closestLabel)}</td>` +
+          `<td>${t.distance_km} km</td><td class="road-km" data-key="${esc(key)}">${road}</td></tr>`;
       }).join('')
-    : '<tr><td>No transfers needed: there is no surplus or no deficit.</td></tr>';
-  document.getElementById('unmet').textContent = d.unmet.length
-    ? 'Still unmet after transfers: ' + d.unmet.map(u => `${u.location} (${u.quantity} ${u.unit})`).join(', ') : '';
+    : '<tr><td>No routes: no district is predicted to have a shortage.</td></tr>';
+  document.getElementById('unmet').textContent = '';
 
   if (d.transfers.length) loadRoutes(d.transfers, token);
 }
