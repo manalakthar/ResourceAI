@@ -4,7 +4,7 @@
 <header class="top">
   <div>
     <h1>Resource data</h1>
-    <p class="muted">Balance = available - required · <span class="db-pill">{{ db_backend }}</span></p>
+    <p class="muted">Balance = available - required</p>
   </div>
   <div class="seg">
     <a href="?type=all" class="{{ 'on' if selected == 'all' }}">All</a>
@@ -12,27 +12,6 @@
     <a href="?type=food" class="{{ 'on' if selected == 'food' }}">Food</a>
   </div>
 </header>
-
-{% if msg %}
-<div class="panel banner ok">{{ msg }}</div>
-{% endif %}
-{% if err %}
-<div class="panel banner err">{{ err }}</div>
-{% endif %}
-
-<section class="panel">
-  <h2>Upload shared dataset (CSV)</h2>
-  <form action="{{ url_for('upload_data') }}" method="post" enctype="multipart/form-data" class="upload-form">
-    <input type="file" name="file" accept=".csv" required>
-    <select name="mode">
-      <option value="replace">Replace existing dataset</option>
-      <option value="append">Append to existing dataset</option>
-    </select>
-    <button type="submit" class="btn">Upload CSV</button>
-  </form>
-  <p class="muted small">Required columns: <code>date, location, resource_type, category, unit, available_quantity, required_quantity, source</code> (optional: <code>rainfall_mm</code>).</p>
-</section>
-
 <section class="panel">
   <div class="scroll">
   <table>

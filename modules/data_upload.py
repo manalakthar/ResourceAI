@@ -37,6 +37,7 @@ def page_state():
         "total_rows": total,
         "districts": districts,
         "history": history,
+        "db_backend": database.backend_label(),
         "errors": None,
         "success": None,
         "preview": None,
@@ -82,8 +83,9 @@ def confirm_pending():
         con = database.connect()
         try:
             database.add_month_rows(con, result["records"])
+            p = database.ph()
             con.execute(
-                "INSERT INTO upload_log (filename, month, rows, uploaded_at, status) VALUES (?,?,?,?,?)",
+                f"INSERT INTO upload_log (filename, month, rows, uploaded_at, status) VALUES ({p},{p},{p},{p},{p})",
                 (name, result["month"], len(result["records"]), _now(), "applied"))
             con.commit()
         except Exception:
@@ -122,7 +124,8 @@ def undo_last():
         if deleted == 0:
             con.rollback()
             return {"errors": [f"No rows for {month} were found, so nothing was changed."], "message": None}
-        con.execute("UPDATE upload_log SET status = 'undone' WHERE id = ?", (log_id,))
+        p = database.ph()
+        con.execute(f"UPDATE upload_log SET status = 'undone' WHERE id = {p}", (log_id,))
         con.commit()
     except Exception as exc:
         con.rollback()
@@ -383,6 +386,8 @@ def _reference():
 
 
 def _backup_db():
+    if database.is_postgres():
+        return
     folder = Path("backups")
     folder.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
