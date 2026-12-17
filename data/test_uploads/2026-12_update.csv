@@ -1,0 +1,61 @@
+date,location,resource_type,category,unit,available_quantity,required_quantity,rainfall_mm,reservoir_pct,groundwater_level_m,production_t,source
+2026-12-01,Bagalkote,food,cereals,tonnes,58212.7,22407.3,5.8,,,148136.3,SAMPLE
+2026-12-01,Bagalkote,water,water supply,ML,7606.1,5697.4,14.9,45.5,14.56,,SAMPLE
+2026-12-01,Ballari,food,cereals,tonnes,45084.5,29874.0,7.4,,,149668.7,SAMPLE
+2026-12-01,Ballari,water,water supply,ML,8581.4,7667.6,22.7,49.8,17.68,,SAMPLE
+2026-12-01,Belagavi,food,cereals,tonnes,64283.4,54940.1,11.8,,,199957.8,SAMPLE
+2026-12-01,Belagavi,water,water supply,ML,15647.2,12449.7,17.6,48.7,15.47,,SAMPLE
+2026-12-01,Bengaluru Rural,food,cereals,tonnes,19908.8,11298.0,9.1,,,75846.8,SAMPLE
+2026-12-01,Bengaluru Rural,water,water supply,ML,3009.7,3033.3,35.5,45.9,23.39,,SAMPLE
+2026-12-01,Bengaluru Urban,food,cereals,tonnes,119089.5,122974.5,0.4,,,16572.8,SAMPLE
+2026-12-01,Bengaluru Urban,water,water supply,ML,67157.8,56309.3,72.2,51.2,47.74,,SAMPLE
+2026-12-01,Bidar,food,cereals,tonnes,43811.0,19732.4,10.8,,,90925.1,SAMPLE
+2026-12-01,Bidar,water,water supply,ML,7029.1,4790.1,9.5,49.2,15.69,,SAMPLE
+2026-12-01,Chamarajanagara,food,cereals,tonnes,30583.3,12666.7,22.9,,,156926.8,SAMPLE
+2026-12-01,Chamarajanagara,water,water supply,ML,2652.6,2733.0,24.4,40.4,18.05,,SAMPLE
+2026-12-01,Chikkaballapura,food,cereals,tonnes,19654.3,13799.4,15.0,,,128107.2,SAMPLE
+2026-12-01,Chikkaballapura,water,water supply,ML,2990.9,3714.5,10.4,67.9,26.23,,SAMPLE
+2026-12-01,Chikkamagaluru,food,cereals,tonnes,34995.1,13035.2,4.4,,,130159.2,SAMPLE
+2026-12-01,Chikkamagaluru,water,water supply,ML,3512.2,3279.6,1.5,42.4,8.12,,SAMPLE
+2026-12-01,Chitradurga,food,cereals,tonnes,60030.1,19055.5,0.6,,,89432.7,SAMPLE
+2026-12-01,Chitradurga,water,water supply,ML,5341.1,4317.2,4.2,51.0,15.57,,SAMPLE
+2026-12-01,Dakshina Kannada,food,cereals,tonnes,36862.7,25287.7,0.0,,,114186.4,SAMPLE
+2026-12-01,Dakshina Kannada,water,water supply,ML,8380.6,7377.4,0.0,40.7,5.28,,SAMPLE
+2026-12-01,Davanagere,food,cereals,tonnes,39553.2,22670.7,8.8,,,76027.3,SAMPLE
+2026-12-01,Davanagere,water,water supply,ML,7557.7,5863.7,8.0,50.1,11.15,,SAMPLE
+2026-12-01,Dharwad,food,cereals,tonnes,28327.6,20868.5,15.2,,,87427.5,SAMPLE
+2026-12-01,Dharwad,water,water supply,ML,8564.3,6729.2,5.3,42.1,14.98,,SAMPLE
+2026-12-01,Gadag,food,cereals,tonnes,43073.1,12439.4,3.9,,,90925.4,SAMPLE
+2026-12-01,Gadag,water,water supply,ML,3946.1,3316.2,17.2,49.1,19.98,,SAMPLE
+2026-12-01,Hassan,food,cereals,tonnes,49199.6,20210.8,0.7,,,315224.0,SAMPLE
+2026-12-01,Hassan,water,water supply,ML,7476.2,5032.3,1.9,43.5,3.73,,SAMPLE
+2026-12-01,Haveri,food,cereals,tonnes,52011.5,18709.0,11.2,,,79377.0,SAMPLE
+2026-12-01,Haveri,water,water supply,ML,5142.5,4010.0,2.9,45.3,17.07,,SAMPLE
+2026-12-01,Kalaburagi,food,cereals,tonnes,71012.4,30533.9,2.4,,,171152.5,SAMPLE
+2026-12-01,Kalaburagi,water,water supply,ML,9686.1,7012.8,7.8,47.1,18.9,,SAMPLE
+2026-12-01,Kodagu,food,cereals,tonnes,12099.6,6218.1,3.9,,,75477.2,SAMPLE
+2026-12-01,Kodagu,water,water supply,ML,1495.6,1345.4,2.4,35.3,8.2,,SAMPLE
+2026-12-01,Kolar,food,cereals,tonnes,34058.7,18513.4,2.9,,,180921.9,SAMPLE
+2026-12-01,Kolar,water,water supply,ML,3325.6,5064.7,4.7,61.7,28.01,,SAMPLE
+2026-12-01,Koppal,food,cereals,tonnes,32953.8,16273.7,4.9,,,107280.5,SAMPLE
+2026-12-01,Koppal,water,water supply,ML,4699.9,3423.4,3.7,45.7,18.24,,SAMPLE
+2026-12-01,Mandya,food,cereals,tonnes,56115.4,20520.0,24.2,,,179759.3,SAMPLE
+2026-12-01,Mandya,water,water supply,ML,6611.1,4509.7,11.3,47.4,21.63,,SAMPLE
+2026-12-01,Mysuru,food,cereals,tonnes,63783.9,33707.2,22.6,,,169471.7,SAMPLE
+2026-12-01,Mysuru,water,water supply,ML,9554.2,10506.7,8.4,44.2,22.6,,SAMPLE
+2026-12-01,Raichur,food,cereals,tonnes,46901.8,21027.7,11.0,,,125629.3,SAMPLE
+2026-12-01,Raichur,water,water supply,ML,6765.5,5202.4,4.2,45.2,21.31,,SAMPLE
+2026-12-01,Ramanagara,food,cereals,tonnes,30422.2,12657.2,41.2,,,120226.3,SAMPLE
+2026-12-01,Ramanagara,water,water supply,ML,2723.2,3234.9,8.9,43.4,21.55,,SAMPLE
+2026-12-01,Shivamogga,food,cereals,tonnes,48051.5,20780.2,1.2,,,180054.8,SAMPLE
+2026-12-01,Shivamogga,water,water supply,ML,5137.5,5396.5,0.9,54.3,6.87,,SAMPLE
+2026-12-01,Tumakuru,food,cereals,tonnes,30934.7,31011.4,8.5,,,307041.6,SAMPLE
+2026-12-01,Tumakuru,water,water supply,ML,6982.1,6649.2,19.7,58.9,23.9,,SAMPLE
+2026-12-01,Udupi,food,cereals,tonnes,32412.6,14073.1,0.0,,,111128.9,SAMPLE
+2026-12-01,Udupi,water,water supply,ML,3974.1,3317.3,0.0,44.5,5.32,,SAMPLE
+2026-12-01,Uttara Kannada,food,cereals,tonnes,22298.5,16736.8,0.0,,,68739.6,SAMPLE
+2026-12-01,Uttara Kannada,water,water supply,ML,5395.9,4240.2,0.0,47.3,5.08,,SAMPLE
+2026-12-01,Vijayapura,food,cereals,tonnes,60821.3,26018.1,11.6,,,180968.5,SAMPLE
+2026-12-01,Vijayapura,water,water supply,ML,5815.9,5683.4,6.4,47.1,20.73,,SAMPLE
+2026-12-01,Yadgir,food,cereals,tonnes,28702.9,14040.0,18.4,,,93765.9,SAMPLE
+2026-12-01,Yadgir,water,water supply,ML,3311.8,3130.5,11.4,50.3,20.04,,SAMPLE
