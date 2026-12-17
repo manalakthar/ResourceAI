@@ -77,6 +77,14 @@ def _clean_float(val):
     return None if pd.isna(val) else float(val)
 
 
+def _executemany(con, sql, params):
+    cur = con.cursor()
+    try:
+        cur.executemany(sql, params)
+    finally:
+        cur.close()
+
+
 def import_dataframe(hist: pd.DataFrame, locations_csv="data/processed/locations.csv", mode="replace") -> int:
     """Validate and load a resource DataFrame into the active database (Supabase or SQLite)."""
     if mode not in ("replace", "append"):
@@ -110,7 +118,8 @@ def import_dataframe(hist: pd.DataFrame, locations_csv="data/processed/locations
                 new_locs.append((next_id, row.location, float(row.lat), float(row.lng)))
                 next_id += 1
         if new_locs:
-            con.executemany(
+            _executemany(
+                con,
                 f"INSERT INTO locations (location_id, location, lat, lng) VALUES ({ph},{ph},{ph},{ph})",
                 new_locs,
             )
@@ -129,7 +138,8 @@ def import_dataframe(hist: pd.DataFrame, locations_csv="data/processed/locations
             )
             for r in hist.itertuples(index=False)
         ]
-        con.executemany(
+        _executemany(
+            con,
             f"INSERT INTO resource_data (location_id, resource_type, category, unit, date, "
             f"available_quantity, required_quantity, rainfall_mm, source) "
             f"VALUES ({ph},{ph},{ph},{ph},{ph},{ph},{ph},{ph},{ph})",
@@ -178,7 +188,8 @@ def save_predictions(resource_type, rows, model, horizon):
         _ensure_schema(con)
         ids = dict(con.execute("SELECT location, location_id FROM locations").fetchall())
         con.execute(f"DELETE FROM predictions WHERE resource_type = {ph}", (resource_type,))
-        con.executemany(
+        _executemany(
+            con,
             f"INSERT INTO predictions (location_id, resource_type, category, data_date, horizon, model, "
             f"shortage_probability, predicted_shortage) VALUES ({ph},{ph},{ph},{ph},{ph},{ph},{ph},{ph})",
             [(ids[r["location"]], resource_type, r["category"], r["data_date"], horizon, model,
