@@ -10,6 +10,18 @@ except ImportError:
 
 DB_PATH = "database.db"
 
+_SQLITE_PREDICTIONS = (
+    "CREATE TABLE IF NOT EXISTS predictions ("
+    "prediction_id INTEGER PRIMARY KEY AUTOINCREMENT, location_id INTEGER, resource_type TEXT, category TEXT, "
+    "data_date TEXT, horizon TEXT, model TEXT, shortage_probability REAL, predicted_shortage INTEGER)"
+)
+
+_PG_PREDICTIONS = (
+    "CREATE TABLE IF NOT EXISTS predictions ("
+    "prediction_id SERIAL PRIMARY KEY, location_id INTEGER, resource_type TEXT, category TEXT, "
+    "data_date TEXT, horizon TEXT, model TEXT, shortage_probability DOUBLE PRECISION, predicted_shortage INTEGER)"
+)
+
 _SQLITE_DDL = [
     "CREATE TABLE IF NOT EXISTS locations (location_id INTEGER PRIMARY KEY, location TEXT UNIQUE, lat REAL, lng REAL)",
     "CREATE TABLE IF NOT EXISTS resource_data ("
@@ -17,9 +29,7 @@ _SQLITE_DDL = [
     "unit TEXT, date TEXT, available_quantity REAL, required_quantity REAL, rainfall_mm REAL, "
     "reservoir_pct REAL, groundwater_level_m REAL, production_t REAL, source TEXT, "
     "FOREIGN KEY (location_id) REFERENCES locations(location_id))",
-    "CREATE TABLE IF NOT EXISTS predictions ("
-    "prediction_id INTEGER PRIMARY KEY AUTOINCREMENT, location_id INTEGER, resource_type TEXT, category TEXT, "
-    "data_date TEXT, horizon TEXT, model TEXT, shortage_probability REAL, predicted_shortage INTEGER)",
+    _SQLITE_PREDICTIONS,
     "CREATE TABLE IF NOT EXISTS allocations ("
     "allocation_id INTEGER PRIMARY KEY AUTOINCREMENT, source_location TEXT, destination_location TEXT, "
     "resource_type TEXT, category TEXT, quantity REAL, estimated_cost REAL, status TEXT DEFAULT 'proposed')",
@@ -33,9 +43,7 @@ _PG_DDL = [
     "record_id SERIAL PRIMARY KEY, location_id INTEGER REFERENCES locations(location_id), resource_type TEXT, category TEXT, "
     "unit TEXT, date TEXT, available_quantity DOUBLE PRECISION, required_quantity DOUBLE PRECISION, "
     "rainfall_mm DOUBLE PRECISION, reservoir_pct DOUBLE PRECISION, groundwater_level_m DOUBLE PRECISION, production_t DOUBLE PRECISION, source TEXT)",
-    "CREATE TABLE IF NOT EXISTS predictions ("
-    "prediction_id SERIAL PRIMARY KEY, location_id INTEGER, resource_type TEXT, category TEXT, "
-    "data_date TEXT, horizon TEXT, model TEXT, shortage_probability DOUBLE PRECISION, predicted_shortage INTEGER)",
+    _PG_PREDICTIONS,
     "CREATE TABLE IF NOT EXISTS allocations ("
     "allocation_id SERIAL PRIMARY KEY, source_location TEXT, destination_location TEXT, "
     "resource_type TEXT, category TEXT, quantity DOUBLE PRECISION, estimated_cost DOUBLE PRECISION, status TEXT DEFAULT 'proposed')",
@@ -60,13 +68,16 @@ def ph() -> str:
     return "%s" if is_postgres() else "?"
 
 
-def connect():
+def connect(autocommit=False):
     url = get_database_url()
     if url:
         if psycopg is None:
             raise RuntimeError("psycopg is required for Supabase/PostgreSQL. Run: pip install psycopg[binary]")
-        return psycopg.connect(url)
-    return sqlite3.connect(DB_PATH)
+        return psycopg.connect(url, autocommit=autocommit, connect_timeout=10)
+    con = sqlite3.connect(DB_PATH)
+    if autocommit:
+        con.isolation_level = None
+    return con
 
 
 def _ensure_schema(con):
@@ -74,8 +85,16 @@ def _ensure_schema(con):
     for stmt in ddl:
         con.execute(stmt)
     if is_postgres():
+        existing_cols = {
+            r[0]
+            for r in con.execute(
+                "SELECT column_name FROM information_schema.columns "
+                "WHERE table_schema = 'public' AND table_name = 'resource_data'"
+            ).fetchall()
+        }
         for col in EXTRA_COLS:
-            con.execute(f"ALTER TABLE resource_data ADD COLUMN IF NOT EXISTS {col} DOUBLE PRECISION")
+            if col not in existing_cols:
+                con.execute(f"ALTER TABLE resource_data ADD COLUMN IF NOT EXISTS {col} DOUBLE PRECISION")
 
 
 def _drop_tables(con):
@@ -192,7 +211,7 @@ def db_has_data():
     if not is_postgres() and not os.path.exists(DB_PATH):
         return False
     try:
-        with connect() as con:
+        with connect(autocommit=True) as con:
             return con.execute("SELECT COUNT(*) FROM resource_data").fetchone()[0] > 0
     except Exception:
         return False
@@ -201,7 +220,7 @@ def db_has_data():
 def get_history():
     if not db_has_data():
         raise RuntimeError("No database yet. Upload a CSV on /admin or run: python scripts/build_db.py")
-    with connect() as con:
+    with connect(autocommit=True) as con:
         cur = con.execute(
             "SELECT l.location, l.lat, l.lng, r.resource_type, r.category, r.unit, r.date, "
             "r.available_quantity, r.required_quantity, r.rainfall_mm, r.reservoir_pct, "
@@ -220,7 +239,8 @@ def get_latest_snapshot():
 def save_predictions(resource_type, rows, model, horizon):
     p = ph()
     with connect() as con:
-        _ensure_schema(con)
+        # Ensure only the predictions table so concurrent prediction requests never lock resource_data.
+        con.execute(_PG_PREDICTIONS if is_postgres() else _SQLITE_PREDICTIONS)
         ids = dict(con.execute("SELECT location, location_id FROM locations").fetchall())
         con.execute(f"DELETE FROM predictions WHERE resource_type = {p}", (resource_type,))
         _executemany(

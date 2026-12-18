@@ -1,4 +1,7 @@
 const map = L.map('map', {scrollWheelZoom: true, zoomControl: true}).setView([14.7, 76.2], 7);
+if (typeof ResizeObserver !== 'undefined') {
+  new ResizeObserver(() => map.invalidateSize({animate: false})).observe(document.getElementById('map'));
+}
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
   {attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom', maxZoom: 18}).addTo(map);
 const districtLayer = L.layerGroup().addTo(map);
@@ -221,6 +224,7 @@ function render(d) {
 
   const box = document.getElementById('chart').parentElement;
   box.style.height = Math.max(400, L_.length * 32) + 'px';
+  map.invalidateSize({animate: false});
   if (chart) chart.destroy();
   chart = new Chart(document.getElementById('chart'), {
     type: 'bar',

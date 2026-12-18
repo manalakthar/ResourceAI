@@ -4,15 +4,15 @@
 <header class="top">
   <div>
     <h1>Add a month</h1>
-    <p class="muted">Check a file, then confirm it. Public pages stay read-only. · <span class="db-pill">{{ db_backend }}</span></p>
+    <p class="muted">Check a file, then confirm it. Public pages stay read-only.</p>
   </div>
+  <span class="db-pill">{{ db_backend }}</span>
 </header>
 
-<section class="panel">
-  <h2>Status</h2>
-  <p>Latest month: <b>{{ latest }}</b></p>
-  <p>Total rows: <b>{{ total_rows }}</b></p>
-  <p>Districts: <b>{{ districts }}</b></p>
+<section class="cards admin-stats">
+  <div class="card"><span>Latest month</span><b>{{ latest }}</b></div>
+  <div class="card"><span>Total rows</span><b>{{ total_rows }}</b></div>
+  <div class="card"><span>Districts</span><b>{{ districts }}</b></div>
 </section>
 
 {% if success %}
@@ -20,7 +20,7 @@
 {% endif %}
 
 {% if errors %}
-<section class="panel">
+<section class="panel msg-err">
   <h2>Problems</h2>
   <ul class="problems">
     {% for error in errors %}<li>{{ error }}</li>{% endfor %}
@@ -30,8 +30,10 @@
 
 {% if preview %}
 <section class="panel">
-  <h2>Preview</h2>
-  <p>{{ preview.filename }}: month {{ preview.month }}, {{ preview.rows }} rows.</p>
+  <div class="panel-head">
+    <h2>Preview</h2>
+    <span class="muted small">{{ preview.filename }} · month {{ preview.month }} · {{ preview.rows }} rows</span>
+  </div>
   <div class="scroll">
     <table>
       <tr>{% for col in preview.columns %}<th>{{ col }}</th>{% endfor %}</tr>
@@ -42,49 +44,62 @@
   </div>
   <div class="admin-actions">
     <form method="post" action="{{ url_for('admin_confirm') }}">
-      <button type="submit">Confirm and add</button>
+      <button type="submit" class="btn">Confirm and add</button>
     </form>
     <form method="post" action="{{ url_for('admin_cancel') }}">
-      <button type="submit" class="secondary">Cancel</button>
+      <button type="submit" class="btn secondary">Cancel</button>
     </form>
   </div>
 </section>
-{% else %}
-<section class="panel">
-  <h2>Upload</h2>
-  <form method="post" action="{{ url_for('admin_check') }}" enctype="multipart/form-data" class="admin-actions">
-    <input type="file" name="file" accept=".csv" required>
-    <button type="submit">Check file</button>
-  </form>
-</section>
 {% endif %}
 
-<section class="panel">
-  <h2>Bulk import / Replace dataset (CSV)</h2>
-  <p class="muted">Upload any multi-month or full-history CSV directly to {{ db_backend }}.</p>
-  <form method="post" action="{{ url_for('admin_bulk_upload') }}" enctype="multipart/form-data" class="upload-form">
-    <input type="file" name="file" accept=".csv" required>
-    <select name="mode">
-      <option value="replace">Replace existing dataset</option>
-      <option value="append">Append to existing dataset</option>
-    </select>
-    <button type="submit" class="btn">Import CSV</button>
-  </form>
-  <p class="muted small">Required columns: <code>date, location, resource_type, category, unit, available_quantity, required_quantity, source</code> (other columns optional).</p>
+<section class="admin-grid">
+  {% if not preview %}
+  <div class="panel admin-card">
+    <div>
+      <h2>Upload</h2>
+      <p class="muted small">Check a single-month CSV file before confirming the update.</p>
+    </div>
+    <form method="post" action="{{ url_for('admin_check') }}" enctype="multipart/form-data" class="upload-form">
+      <input type="file" name="file" accept=".csv" required class="file-input">
+      <button type="submit" class="btn">Check file</button>
+    </form>
+  </div>
+  {% endif %}
+
+  <div class="panel admin-card">
+    <div>
+      <h2>Bulk import / Replace dataset (CSV)</h2>
+      <p class="muted small">Upload any multi-month or full-history CSV directly to {{ db_backend }}.</p>
+    </div>
+    <form method="post" action="{{ url_for('admin_bulk_upload') }}" enctype="multipart/form-data" class="upload-form">
+      <input type="file" name="file" accept=".csv" required class="file-input">
+      <div class="upload-controls">
+        <select name="mode" class="select-input">
+          <option value="replace">Replace existing dataset</option>
+          <option value="append">Append to existing dataset</option>
+        </select>
+        <button type="submit" class="btn btn-accent">Import CSV</button>
+      </div>
+    </form>
+    <p class="muted small col-note">Required columns: <span class="col-list"><span>date</span><span>location</span><span>resource_type</span><span>category</span><span>unit</span><span>available_quantity</span><span>required_quantity</span><span>source</span></span> (other columns optional).</p>
+  </div>
 </section>
 
-<section class="panel">
-  <h2>Undo last upload</h2>
-  <p class="muted">Removes the most recent upload that is still applied. The original data is left as it is.</p>
-  <form method="post" action="{{ url_for('admin_undo') }}" class="admin-actions">
-    <button type="submit">Undo last upload</button>
+<section class="panel admin-row">
+  <div>
+    <h2>Undo last upload</h2>
+    <p class="muted small">Removes the most recent upload that is still applied. The original data is left as it is.</p>
+  </div>
+  <form method="post" action="{{ url_for('admin_undo') }}">
+    <button type="submit" class="btn secondary">Undo last upload</button>
   </form>
 </section>
 
 <section class="panel">
   <h2>Upload history</h2>
   <div class="scroll">
-    <table>
+    <table class="history-table">
       <tr><th>Filename</th><th>Month</th><th>Rows</th><th>Time</th><th>Status</th></tr>
       {% for item in history %}
       <tr>
@@ -92,10 +107,10 @@
         <td>{{ item.month }}</td>
         <td>{{ item.rows }}</td>
         <td>{{ item.uploaded_at }}</td>
-        <td>{{ item.status }}</td>
+        <td><span class="badge {{ 'low' if item.status == 'applied' else 'neutral' }}">{{ item.status }}</span></td>
       </tr>
       {% else %}
-      <tr><td colspan="5">No uploads yet.</td></tr>
+      <tr><td colspan="5" class="muted">No uploads yet.</td></tr>
       {% endfor %}
     </table>
   </div>
